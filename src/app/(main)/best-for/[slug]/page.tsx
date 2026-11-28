@@ -21,6 +21,7 @@ import { breadcrumbSchema, ENTITIES, faqSchema, orgRef, productEntity, WEBSITE_I
 import { AAFCO, kcalPerDayForLb, type LifeStage } from "@/lib/nutrition";
 import { pageMeta, programmaticIndexable } from "@/lib/seo";
 import { pageReviewSchema } from "@/data/reviewers";
+import { articlePath, articlesFor } from "@/content/articles";
 
 export const revalidate = 3600;
 export const dynamicParams = false;
@@ -126,6 +127,13 @@ export default async function BestForPage({ params }: { params: Promise<{ slug: 
         ]}
       />
 
+      {articlesFor(path).slice(0, 1).map((g) => (
+        <Callout key={g.slug}>
+          <strong>Full guide:</strong>{" "}
+          <Link href={articlePath(g.slug)} className="font-semibold text-[#A16207] hover:underline">{g.title}</Link>
+        </Callout>
+      ))}
+
       <H2 id="calories">How much should a {br.name} eat?</H2>
       <P>Daily energy needs scale with metabolic body weight (kg^0.75), not linearly with weight, so a {br.maxLb} lb {br.name} needs far less than {(br.maxLb / br.minLb).toFixed(1)}x the calories of a {br.minLb} lb one. To turn calories into grams of food, see <Link href={"/articles/how-much-fresh-food-to-feed-a-dog"} className="font-semibold text-[#A16207] hover:underline">how much fresh food to feed a dog</Link>.</P>
       <CalorieTable weights={weights} stages={stages} />
@@ -176,6 +184,9 @@ export default async function BestForPage({ params }: { params: Promise<{ slug: 
       </div>
 
       <FaqAccordion bare title={`${br.name} feeding FAQs`} items={faqs} />
+      {articlesFor(path).length > 0 && (
+        <LinkGrid title="Related guides" items={articlesFor(path).map((g) => ({ href: articlePath(g.slug), label: g.title }))} />
+      )}
       <LinkGrid title="Similar breeds" columns={3} items={links.siblings} />
       <LinkGrid title="Keep exploring" items={[links.sizeHub, links.puppy, ...links.comparisons]} />
     </PageShell>

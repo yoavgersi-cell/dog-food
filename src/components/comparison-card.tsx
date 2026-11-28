@@ -13,7 +13,7 @@ interface ComparisonCardProps {
   /** Body weight (lb) used for the cost-per-day cell. */
   refLb?: number;
   pageType?: "listing" | "review" | "battle" | "quiz_results" | "article";
-  sourceFlow?: "main_comparison" | "provider_review" | "battle_page" | "matching_flow" | "article_inline";
+  sourceFlow?: "main_comparison" | "provider_review" | "battle_page" | "matching_flow" | "article_inline" | "article_top3";
 }
 
 const arrowSvg = <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>;

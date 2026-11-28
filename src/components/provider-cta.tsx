@@ -8,7 +8,7 @@ interface ProviderCtaProps {
   providerSlug: string;
   position?: number;
   pageType: "listing" | "review" | "battle" | "quiz_results" | "article";
-  sourceFlow: "main_comparison" | "provider_review" | "battle_page" | "matching_flow" | "article_inline";
+  sourceFlow: "main_comparison" | "provider_review" | "battle_page" | "matching_flow" | "article_inline" | "article_top3";
   className: string;
   children: React.ReactNode;
 }

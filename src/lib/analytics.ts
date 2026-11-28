@@ -56,7 +56,7 @@ export function trackProviderClick(params: {
   provider_slug: string;
   provider_position?: number;
   page_type: "listing" | "review" | "battle" | "quiz_results" | "article";
-  source_flow: "main_comparison" | "provider_review" | "battle_page" | "matching_flow" | "article_inline";
+  source_flow: "main_comparison" | "provider_review" | "battle_page" | "matching_flow" | "article_inline" | "article_top3";
 }) {
   trackEvent("ProviderClick", {
     ...params,
