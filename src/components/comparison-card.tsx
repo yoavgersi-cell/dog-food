@@ -47,7 +47,7 @@ function dataStrip(brand: Brand, refLb: number): StripItem[] {
 /** One row of 3 facts, icon and label inline on the same line. */
 function StripRow({ items, className = "" }: { items: StripItem[]; className?: string }) {
   return (
-    <ul className={`flex flex-nowrap items-center justify-between gap-x-1.5 max-[400px]:flex-wrap max-[400px]:justify-start max-[400px]:gap-x-3 max-[400px]:gap-y-1.5 sm:justify-start sm:gap-x-4 ${className}`}>
+    <ul className={`flex flex-nowrap items-center justify-between gap-x-1.5 max-[400px]:flex-wrap max-[400px]:justify-start max-[400px]:gap-x-3 max-[400px]:gap-y-1.5 sm:flex-wrap sm:justify-start sm:gap-x-4 sm:gap-y-1.5 ${className}`}>
       {items.map(({ icon: Icon, text }) => (
         <li key={text} className="flex min-w-0 items-center gap-1 whitespace-nowrap text-[12px] font-semibold text-[#191919]">
           <Icon className="h-3.5 w-3.5 shrink-0 text-[#A16207]" strokeWidth={2} />
@@ -86,12 +86,12 @@ export function ComparisonCard({ brand, rank = brand.rank, hideRank, refLb = 25,
 
       {/* ===== DESKTOP ===== */}
       <div className="hidden sm:flex sm:min-h-[196px] sm:flex-row">
-        <div className="flex items-center justify-center px-6 sm:w-[220px] sm:shrink-0">
+        <div className="flex items-center justify-center px-4 sm:w-[150px] sm:shrink-0 xl:w-[220px] xl:px-6">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={brand.logo} alt={`${brand.name} logo`} width={160} height={44} className="mx-auto block w-auto max-w-[170px] object-contain" style={{ maxHeight: brand.logoMaxH ?? 80 }} />
+          <img src={brand.logo} alt={`${brand.name} logo`} width={160} height={44} className="mx-auto block h-auto w-auto max-w-full object-contain xl:max-w-[170px]" style={{ maxHeight: brand.logoMaxH ?? 80 }} />
         </div>
 
-        <div className="flex-1 px-6 py-5">
+        <div className="min-w-0 flex-1 px-4 py-5 xl:px-6">
           <h3 className="text-[12px] font-semibold text-[#1A1A1A]">
             {brand.name} <span className="font-normal text-gray-500">- {brand.verdict}</span>
           </h3>
@@ -114,7 +114,7 @@ export function ComparisonCard({ brand, rank = brand.rank, hideRank, refLb = 25,
           <StripRow items={strip} className="mt-3 border-t border-dashed border-gray-200 pt-2.5" />
         </div>
 
-        <div className="flex flex-col items-center justify-center gap-4 px-6 py-5 sm:w-[200px] sm:shrink-0">
+        <div className="flex flex-col items-center justify-center gap-4 px-4 py-5 sm:w-[180px] sm:shrink-0 xl:w-[200px] xl:px-6">
           <RatingBadge rating={brand.score} label={brand.scoreLabel} starRating={brand.stars} />
           {cta("flex h-[42px] w-full items-center justify-center gap-2 rounded-lg bg-[#A16207] text-[15px] font-bold text-white transition-colors hover:bg-[#854D0E]")}
         </div>
