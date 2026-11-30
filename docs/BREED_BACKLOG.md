@@ -50,7 +50,7 @@ Re-check the order when Search Console data for breed queries is available
 
 ## Queue (in order)
 
-- [ ] French Bulldog - `best-fresh-dog-food-for-french-bulldogs`
+- [x] French Bulldog - `best-fresh-dog-food-for-french-bulldogs` (2026-11-30)
 - [ ] German Shepherd - `best-fresh-dog-food-for-german-shepherds`
 - [ ] Golden Retriever - `best-fresh-dog-food-for-golden-retrievers`
 - [ ] Labrador Retriever - `best-fresh-dog-food-for-labs`

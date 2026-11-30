@@ -118,7 +118,7 @@ export function Body() {
       </ul>
 
       <H2 id="by-breed">Daily calories for popular breeds</H2>
-      <P>For a neutered adult at a normal activity level, across each breed&apos;s typical adult weight range:</P>
+      <P>For a neutered adult at a normal activity level, across each breed&apos;s typical adult weight range. For a worked example with grams per day by recipe, see our <Link href="/articles/best-fresh-dog-food-for-french-bulldogs" className="font-semibold text-[#A16207] hover:underline">French Bulldog food guide</Link>.</P>
       <ul className="mb-4 grid gap-2 sm:grid-cols-2">
         {breeds.map((b) => (
           <li key={b.slug}>

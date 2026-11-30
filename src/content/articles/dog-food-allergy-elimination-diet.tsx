@@ -135,7 +135,7 @@ export function Body() {
         note="Ranges across studies in Olivry & Mueller (2017), BMC Veterinary Research."
       />
       <P>
-        So an itchy dog has a real chance of a food allergy, but environmental allergy is often in the mix. That&apos;s why the trial is a diagnostic step your vet plans alongside other causes. See <A href={dietPath("itchy-skin")}>itchy skin</A>, <A href={dietPath("ear-infections")}>ear infections</A> and <A href={dietPath("environmental-allergies")}>environmental allergies</A>.
+        So an itchy dog has a real chance of a food allergy, but environmental allergy is often in the mix. That&apos;s why the trial is a diagnostic step your vet plans alongside other causes. See <A href={dietPath("itchy-skin")}>itchy skin</A>, <A href={dietPath("ear-infections")}>ear infections</A> and <A href={dietPath("environmental-allergies")}>environmental allergies</A>. Breeds with frequent skin and ear problems, such as French Bulldogs, are covered in our <A href="/articles/best-fresh-dog-food-for-french-bulldogs">French Bulldog food guide</A>.
       </P>
 
       <H2 id="common-allergens">Which foods are dogs most often allergic to?</H2>
