@@ -9,6 +9,7 @@ import { TrustpilotBlock } from "@/components/trustpilot-block";
 import { REVIEW_CONTENT } from "@/content/reviews";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { Byline } from "@/components/byline";
+import { ReviewerBox } from "@/components/reviewer-box";
 import { ComparisonCard } from "@/components/comparison-card";
 import { CostTable, FeatureTable, NutritionSpecTable } from "@/components/data-tables";
 import { FaqAccordion } from "@/components/faq-accordion";
@@ -180,6 +181,9 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
       {b.nutrition && (
         <>
           <H2 id="nutrition">Nutrition analysis (dry-matter basis)</H2>
+          <P>
+            These figures are for one representative recipe, {b.nutrition.recipe}, read from {b.name}&apos;s own label. Other {b.name} recipes differ. Protein and fat levels alone don&apos;t confirm a food is nutritionally adequate: check the AAFCO statement for the life stage you&apos;re feeding.
+          </P>
           <NutritionSpecTable brands={[b]} />
         </>
       )}
@@ -196,6 +200,9 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
         <>
           <H2 id="compare">{b.name} vs. its closest alternatives</H2>
           <FeatureTable brands={[b, ...alts]} />
+          <p className="mt-2 text-[13px] leading-relaxed text-gray-500">
+            &quot;Human-grade&quot; is each brand&apos;s own claim; we haven&apos;t audited their facilities. The term should only be used when every ingredient and the finished food are edible for people and handled under human-food rules (see <Link href="/articles/how-to-read-a-dog-food-label#human-grade" className="font-semibold text-[#A16207] hover:underline">our label guide</Link>).
+          </p>
         </>
       )}
 
@@ -245,6 +252,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
           </ul>
         </section>
       )}
+      <ReviewerBox path={path} />
       <LinkGrid title={`Compare ${b.name}`} items={links.comparisons} />
       <LinkGrid title="Diets this brand fits" columns={3} items={links.diets} />
       <LinkGrid title="By life stage and size" columns={3} items={links.lifeStages} />

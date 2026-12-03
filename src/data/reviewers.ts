@@ -65,6 +65,7 @@ export const REVIEWERS: Reviewer[] = [
 /** path -> reviewer slug + ISO date reviewed. Add a line only once the reviewer has confirmed the review. */
 export const REVIEW_LOG: Record<string, { reviewer: string; reviewedAt: string }> = {
   "/": { reviewer: "margarette-prudente", reviewedAt: "2026-11-11" }, // homepage ranking; confirmed by owner 2026-11-11
+  "/reviews/spot-and-tango": { reviewer: "margarette-prudente", reviewedAt: "2026-12-03" }, // Spot & Tango review; confirmed by owner 2026-12-03
 };
 
 export const reviewerPath = (slug: string) => `/reviewers/${slug}`;
