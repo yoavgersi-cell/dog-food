@@ -135,7 +135,7 @@ export function FeatureTable({ brands }: { brands: Brand[] }) {
         {row("Subscription required", (b) => yesNo(b.subscriptionRequired))}
         {row("Pause / skip online", (b) => yesNo(b.pauseSkipOnline))}
         {row("Calorie-targeted portions", (b) => yesNo(b.customPortions))}
-        {row("Human-grade (AAFCO-defined)", (b) => yesNo(b.humanGrade))}
+        {row("Human-grade claim (brand-stated)", (b) => yesNo(b.humanGrade))}
         {row("Delivery", (b) => b.delivery ?? pending)}
         {row("Current offer", (b) => b.offer)}
       </tbody>
