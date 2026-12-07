@@ -275,7 +275,7 @@ export function Body() {
       <ArticleBrandCard slug={TFD.slug} />
 
       <P>
-        See every brand compared on our <A href={bestForPath("french-bulldog")}>French Bulldog hub</A> and in our <A href="/">2026 ranking</A>.
+        See every brand compared on our <A href={bestForPath("french-bulldog")}>French Bulldog hub</A> and in our <A href="/">2026 ranking</A>. Have a bigger dog too? See our <A href="/articles/best-fresh-dog-food-for-german-shepherds">German Shepherd food guide</A>.
       </P>
     </>
   );

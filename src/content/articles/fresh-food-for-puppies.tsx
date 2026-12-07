@@ -175,7 +175,7 @@ export function Body() {
         Calcium matters too. AAFCO&apos;s growth profile for dogs expected to reach 70 lb or more caps calcium at {AAFCO.largeBreedGrowthCaMaxDM}% on a dry-matter basis. So for a Lab, German Shepherd or Great Dane puppy, look for &ldquo;including growth of large size dogs&rdquo; on the label, measure every meal, and don&apos;t add calcium supplements.
       </P>
       <Callout>
-        <strong>Large-breed checklist:</strong> a statement that covers large-size growth, measured meals rather than a full bowl, a lean body condition (4 out of 9), and no added calcium. See our <A href={bestForPath("large-breed-puppy")}>large-breed puppy guide</A>.
+        <strong>Large-breed checklist:</strong> a statement that covers large-size growth, measured meals rather than a full bowl, a lean body condition (4 out of 9), and no added calcium. See our <A href={bestForPath("large-breed-puppy")}>large-breed puppy guide</A>. For a breed example with each brand&apos;s statement checked, see our <A href="/articles/best-fresh-dog-food-for-german-shepherds">German Shepherd food guide</A>.
       </Callout>
 
       <H2 id="small-breed">What about small-breed and toy puppies?</H2>
