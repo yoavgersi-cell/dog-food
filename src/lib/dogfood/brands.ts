@@ -167,7 +167,7 @@ export const BRANDS: Brand[] = [
     name: "The Farmer's Dog",
     officialSite: "https://www.thefarmersdog.com",
     logo: "/logos/the-farmers-dog.webp",
-    affiliateUrl: "https://www.thefarmersdog.com",
+    affiliateUrl: "https://thefarmersdog.otegtm.net/c/7430587/594211/9488",
     rank: 1,
     score: 9.7,
     scoreLabel: "Outstanding",
