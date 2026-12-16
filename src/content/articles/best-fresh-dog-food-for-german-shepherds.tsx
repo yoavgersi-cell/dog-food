@@ -250,7 +250,7 @@ export function Body() {
       <ArticleBrandCard slug="ollie" />
 
       <P>
-        See every brand compared on our <A href={bestForPath("german-shepherd")}>German Shepherd hub</A> and in our <A href="/">2026 ranking</A>. Older dogs: see <A href="/articles/senior-dog-nutrition">senior dog nutrition</A>.
+        See every brand compared on our <A href={bestForPath("german-shepherd")}>German Shepherd hub</A> and in our <A href="/">2026 ranking</A>. Older dogs: see <A href="/articles/senior-dog-nutrition">senior dog nutrition</A>. Another large breed: our <A href="/articles/best-fresh-dog-food-for-labs">Labrador food guide</A>.
       </P>
     </>
   );

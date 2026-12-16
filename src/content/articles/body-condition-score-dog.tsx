@@ -124,7 +124,7 @@ export function Body() {
 
       <H2 id="how-many">How many dogs are overweight?</H2>
       <P>
-        Most of them. In the 2022 APOP survey, veterinary teams scored 59% of dogs as overweight or obese, up from 56% in 2018 (<Ext href={APOP_2022}>APOP</Ext>).
+        Most of them. In the 2022 APOP survey, veterinary teams scored 59% of dogs as overweight or obese, up from 56% in 2018 (<Ext href={APOP_2022}>APOP</Ext>). Some breeds need extra care; see our <A href="/articles/best-fresh-dog-food-for-labs">Labrador food guide</A>.
       </P>
       <Table
         caption="Body condition of US dogs scored by vets, 2022"
