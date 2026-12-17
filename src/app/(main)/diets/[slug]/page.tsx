@@ -18,7 +18,7 @@ import { breadcrumbSchema, citations, ENTITIES, faqSchema, orgRef, productEntity
 import { AAFCO } from "@/lib/nutrition";
 import { pageMeta, programmaticIndexable } from "@/lib/seo";
 import { pageReviewSchema } from "@/data/reviewers";
-import { articlesFor, articlePath } from "@/content/articles";
+import { guidesForDiet } from "@/lib/dogfood/guides";
 
 export const revalidate = 3600;
 export const dynamicParams = false;
@@ -27,15 +27,48 @@ export function generateStaticParams() {
   return DIETS.map((d) => ({ slug: d.slug }));
 }
 
+// Titles follow how people search (Google Autocomplete, Dec 2026):
+// "best raw dog food", "best dog food for sensitive stomach". Conditions where
+// a vet sets the diet never get a "best" title: the page helps owners prepare
+// for that conversation. Diet "types" that are practices, not products, get
+// their own wording. Everything stays within 60 characters.
+const CUSTOM_TITLE: Record<string, string> = {
+  "mixed-feeding": "Mixing Fresh Food and Kibble: Best Brands & Portions",
+  "transitioning-to-fresh": "Best Fresh Dog Food to Switch From Kibble (2026)",
+  "rotational-feeding": "Rotational Feeding for Dogs: Best Brands to Rotate",
+  "subscription-vs-retail": "Dog Food Subscription vs Retail: Cost Compared",
+  "homemade-vs-fresh-delivery": "Homemade vs Fresh Dog Food Delivery: Which Is Better?",
+  barf: "Best BARF Raw Dog Food (2026): Brands Compared",
+  "prey-model-raw": "Prey-Model Raw for Dogs: Ratios, Risks & Brands",
+  "keto-style": "Keto Dog Food: Best Low-Carb Raw Options (2026)",
+  "fresh-topper": "Best Fresh Dog Food Toppers (2026): Brands Compared",
+  "dcm-concerns": "Dog Food Without Legumes: DCM-Conscious Picks (2026)",
+  "fresh-dry": "Best Fresh-Dry (UnKibble-Style) Dog Food (2026)",
+  ibd: "Dog Food for IBD: What to Ask Your Vet",
+  coprophagia: "Dog Food for Coprophagia (Poop Eating): Does Diet Help?",
+};
+const fit = (...options: string[]) => options.find((t) => t.length <= 60) ?? options.at(-1)!;
 const titleFor = (d: Diet) =>
-  d.kind === "diet-type" ? `${d.name}: Best Brands Compared on Real Data (2026)` : `Best Fresh & Raw Dog Food for ${d.name} (2026)`;
+  CUSTOM_TITLE[d.slug] ??
+  (d.therapeutic
+    ? d.kind === "diet-type"
+      ? `${d.name}: What to Ask Your Vet`
+      : fit(`Dog Food for ${d.name}: What to Ask Your Vet`, `${d.name}: What to Ask Your Vet`, `Dog Food for ${d.name}`)
+    : d.kind === "diet-type"
+      ? fit(`Best ${d.name} (2026): Brands Compared`, `Best ${d.name} (2026)`, `Best ${d.name}`)
+      : fit(`Best Fresh Dog Food for ${d.name} (2026)`, `Best Fresh Dog Food for ${d.name}`, `Fresh Dog Food for ${d.name}`));
 
 const fitting = (d: Diet) => (d.formats ? RANKED_BRANDS.filter((b) => b.formats.some((f) => d.formats!.includes(f))) : RANKED_BRANDS);
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const d = DIET_BY_SLUG.get((await params).slug);
   if (!d) return {};
-  return pageMeta({ title: titleFor(d), description: `${d.focus} We compare ${fitting(d).length} brands on dry-matter nutrition and cost.`, path: dietPath(d.slug), index: programmaticIndexable() });
+  const n = fitting(d).length;
+  // Longest version that fits Google's ~160-character snippet.
+  const description = [` We compare ${n} brands on dry-matter nutrition and cost.`, ` ${n} brands compared on nutrition and cost.`, ""]
+    .map((tail) => `${d.focus}${tail}`)
+    .find((x) => x.length <= 160) ?? d.focus;
+  return pageMeta({ title: titleFor(d), description, path: dietPath(d.slug), index: programmaticIndexable() });
 }
 
 /** Standard checks every diet page lists, plus the page's own focus. */
@@ -119,7 +152,7 @@ export default async function DietPage({ params }: { params: Promise<{ slug: str
       <FaqAccordion bare title="FAQs" items={faqs} />
       <LinkGrid title="Breeds where this comes up most" columns={3} items={links.breeds} />
       <LinkGrid title="Related comparisons" items={links.comparisons} />
-      <LinkGrid title="Related guides" items={articlesFor(path).map((a) => ({ href: articlePath(a.slug), label: a.title }))} />
+      <LinkGrid title={`Guides on ${d.name.toLowerCase()}`} items={guidesForDiet(d.slug)} />
       <LinkGrid title={d.kind === "diet-type" ? "Other diet types" : "Related health topics"} columns={3} items={links.related} />
     </PageShell>
   );
