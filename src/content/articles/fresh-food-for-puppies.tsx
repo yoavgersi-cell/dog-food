@@ -124,7 +124,7 @@ export function Body() {
           ["Adult maintenance", "No", "Meets adult minimums only"],
           ["Intermittent or supplemental feeding only", "No, as a meal", "Toppers and treats; the WSAVA suggests 10% of the diet or less"],
         ]}
-        note={<>A statement can also say whether it was proven by feeding trials or formulated to meet the profile. Our <A href="/articles/how-to-read-a-dog-food-label">label guide</A> explains the difference.</>}
+        note={<>A statement can also say whether it was proven by feeding trials or formulated to meet the profile. Our <A href="/articles/how-to-read-a-dog-food-label">label guide</A> explains the difference, and <A href="/articles/aafco-statement-feeding-trials-vs-formulated">AAFCO statements decoded</A> checks 7 brands.</>}
       />
 
       <H2 id="nutrients">How are a puppy&apos;s nutrient needs different from an adult&apos;s?</H2>
