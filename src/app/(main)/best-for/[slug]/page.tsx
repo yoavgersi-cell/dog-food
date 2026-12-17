@@ -14,7 +14,7 @@ import { RANKED_BRANDS, getBrand } from "@/lib/dogfood/brands";
 import { breedFaqs, demographicFaqs } from "@/lib/dogfood/faqs";
 import { breedLinks } from "@/lib/dogfood/links";
 import {
-  BEST_FOR_SUFFIX, BREEDS, BREED_BY_SLUG, DEMOGRAPHICS, DEMOGRAPHIC_BY_SLUG, DIET_BY_SLUG, bestForPath, breedMidLb, type Breed, type Demographic,
+  BEST_FOR_SUFFIX, BREEDS, BREED_BY_SLUG, DEMOGRAPHICS, DEMOGRAPHIC_BY_SLUG, DIET_BY_SLUG, bestForPath, breedMidLb, breedPlural, type Breed, type Demographic,
 } from "@/lib/dogfood/taxonomy";
 import { CONTENT_LAST_UPDATED, LAUNCH_DATE, SITE_URL } from "@/lib/config";
 import { breadcrumbSchema, ENTITIES, faqSchema, orgRef, productEntity, WEBSITE_ID } from "@/lib/geo";
@@ -22,6 +22,7 @@ import { AAFCO, kcalPerDayForLb, type LifeStage } from "@/lib/nutrition";
 import { pageMeta, programmaticIndexable } from "@/lib/seo";
 import { pageReviewSchema } from "@/data/reviewers";
 import { articlePath, articlesFor } from "@/content/articles";
+import { guidesForBreed, guidesForDemographic, riskGuide } from "@/lib/dogfood/guides";
 
 export const revalidate = 3600;
 export const dynamicParams = false;
@@ -41,16 +42,29 @@ export function generateStaticParams() {
   return [...BREEDS, ...DEMOGRAPHICS].map((x) => ({ slug: `${x.slug}${BEST_FOR_SUFFIX}` }));
 }
 
+// A breed with its own "Best Fresh Dog Food for X" article: the hub takes the
+// feeding-amount query instead ("how much to feed a golden retriever"), so the
+// two pages don't compete. Otherwise the hub targets "best fresh dog food for
+// <breed>s" (Google Autocomplete, Dec 2026); the year is dropped past 60 chars.
+const hasBreedGuide = (b: Breed) => articlesFor(bestForPath(b.slug)).some((a) => a.slug.startsWith("best-fresh-dog-food-for-"));
+const withYear = (s: string) => (s.length + 7 <= 60 ? `${s} (2026)` : s);
 const titleFor = (t: Target) =>
-  t.kind === "breed" ? `Best Fresh & Raw Dog Food for ${t.breed.name}s (2026)` : `Best Fresh & Raw Dog Food for ${t.demo.name} (2026)`;
+  t.kind === "demo"
+    ? withYear(`Best Fresh Dog Food for ${t.demo.name}`)
+    : hasBreedGuide(t.breed)
+      ? `How Much to Feed a ${t.breed.name}: Calories & Cost`
+      : withYear(`Best Fresh Dog Food for ${breedPlural(t.breed.name)}`);
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const t = resolve((await params).slug);
   if (!t) return {};
   const description =
     t.kind === "breed"
-      ? `${t.breed.name} feeding data: ${kcalPerDayForLb(t.breed.minLb).toLocaleString("en-US")}-${kcalPerDayForLb(t.breed.maxLb).toLocaleString("en-US")} kcal/day for a ${t.breed.minLb}-${t.breed.maxLb} lb adult, cost per day for 7 fresh and raw brands, and the health issues that shape the choice.`
-      : `${t.demo.focus} Calories, cost per day and our ranked picks across 7 fresh and raw brands.`;
+      ? `How much to feed a ${t.breed.name}: ${kcalPerDayForLb(t.breed.minLb).toLocaleString("en-US")}-${kcalPerDayForLb(t.breed.maxLb).toLocaleString("en-US")} kcal a day for a ${t.breed.minLb}-${t.breed.maxLb} lb adult, cost per day for 7 fresh and raw brands, and ${t.breed.name.length > 18 ? "health risks" : "the health issues to plan for"}.`
+      : // Longest version that fits Google's ~160-character snippet.
+        [" Calories, cost per day and ranked picks for 7 brands.", " Ranked picks across 7 fresh and raw brands.", ""]
+          .map((tail) => `${t.demo.focus}${tail}`)
+          .find((x) => x.length <= 160) ?? t.demo.focus;
   const slug = t.kind === "breed" ? t.breed.slug : t.demo.slug;
   return pageMeta({ title: titleFor(t), description, path: bestForPath(slug), index: programmaticIndexable() });
 }
@@ -104,20 +118,20 @@ export default async function BestForPage({ params }: { params: Promise<{ slug: 
       mentions: [ENTITIES.aafco],
       mainEntity: { "@type": "ItemList", itemListElement: RANKED_BRANDS.map((b, i) => ({ "@type": "ListItem", position: i + 1, item: productEntity(b) })) },
     },
-    breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Best for", path: "/best-for" }, { name: `${br.name}s`, path }]),
+    breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Best for", path: "/best-for" }, { name: breedPlural(br.name), path }]),
     faqSchema(faqs),
   ];
 
   return (
     <PageShell>
       <JsonLd data={schema} />
-      <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Breeds", href: "/best-for" }, { label: `${br.name}s` }]} />
+      <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Breeds", href: "/best-for" }, { label: breedPlural(br.name) }]} />
       <h1 className="text-[28px] font-extrabold leading-tight text-[#191919] sm:text-[34px]">{titleFor(t)}</h1>
       <div className="mb-5 mt-2"><Byline path={path} /></div>
 
       <QuickAnswer
         question={`What is the best fresh dog food for a ${br.name}?`}
-        answer={`${top.name} is our top pick for most ${br.name}s because its packs are portioned to a calorie target - and a ${mid} lb neutered adult ${br.name} needs about ${kcalPerDayForLb(mid).toLocaleString("en-US")} kcal a day. Choose ${raw.name} for raw, or ${flex.name} to add fresh food on a part-fresh budget.`}
+        answer={`${top.name} is our top pick for most ${breedPlural(br.name)} because its packs are portioned to a calorie target - and a ${mid} lb neutered adult ${br.name} needs about ${kcalPerDayForLb(mid).toLocaleString("en-US")} kcal a day. Choose ${raw.name} for raw, or ${flex.name} to add fresh food on a part-fresh budget.`}
         rows={[
           { label: "Adult weight range", value: `${br.minLb}-${br.maxLb} lb (${br.size})` },
           { label: "Calories/day, neutered adult", value: `${kcalPerDayForLb(br.minLb).toLocaleString("en-US")}-${kcalPerDayForLb(br.maxLb).toLocaleString("en-US")} kcal` },
@@ -138,7 +152,7 @@ export default async function BestForPage({ params }: { params: Promise<{ slug: 
       <P>Daily energy needs scale with metabolic body weight (kg^0.75), not linearly with weight, so a {br.maxLb} lb {br.name} needs far less than {(br.maxLb / br.minLb).toFixed(1)}x the calories of a {br.minLb} lb one. To turn calories into grams of food, see <Link href={"/articles/how-much-fresh-food-to-feed-a-dog"} className="font-semibold text-[#A16207] hover:underline">how much fresh food to feed a dog</Link>.</P>
       <CalorieTable weights={weights} stages={stages} />
 
-      <H2 id="ranking">Ranked for {br.name}s</H2>
+      <H2 id="ranking">Ranked for {breedPlural(br.name)}</H2>
       <P>Same Scout Scores as our main ranking; cost per day is shown at {mid} lb, the middle of the breed&apos;s adult range.</P>
       <div className="space-y-4">
         {RANKED_BRANDS.map((b) => <ComparisonCard key={b.slug} brand={b} refLb={mid} />)}
@@ -156,6 +170,11 @@ export default async function BestForPage({ params }: { params: Promise<{ slug: 
             <li key={slug} className="rounded-xl border border-[#F3E3A3] bg-white p-4">
               {link ? <Link href={link.href} className="font-bold text-[#A16207] hover:underline">{link.label}</Link> : <span className="font-bold">{slug}</span>}
               {d && <p className="mt-1 text-[15px] text-gray-700">{d.focus}</p>}
+              {riskGuide(slug) && (
+                <p className="mt-1 text-[14px] text-gray-600">
+                  Read: <Link href={riskGuide(slug)!.href} className="font-semibold text-[#A16207] hover:underline">{riskGuide(slug)!.label}</Link>
+                </p>
+              )}
             </li>
           );
         })}
@@ -165,7 +184,7 @@ export default async function BestForPage({ params }: { params: Promise<{ slug: 
       <H2 id="puppies">Feeding {br.name} puppies</H2>
       <P>
         Puppies need a recipe that meets AAFCO&apos;s growth or all-life-stages profile: at least {AAFCO.growth.proteinPer1000} g protein and {AAFCO.growth.fatPer1000} g fat per 1,000 kcal.
-        {largeGrowth ? ` Because adult ${br.name}s can exceed 70 lb, the label must also cover "growth of large size dogs", which caps calcium at ${AAFCO.largeBreedGrowthCaMaxDM}% DM to protect developing joints.` : ""}
+        {largeGrowth ? ` Because adult ${breedPlural(br.name)} can exceed 70 lb, the label must also cover "growth of large size dogs", which caps calcium at ${AAFCO.largeBreedGrowthCaMaxDM}% DM to protect developing joints.` : ""}
       </P>
 
       <H2 id="how">How to feed fresh food to a {br.name}</H2>
@@ -184,9 +203,7 @@ export default async function BestForPage({ params }: { params: Promise<{ slug: 
       </div>
 
       <FaqAccordion bare title={`${br.name} feeding FAQs`} items={faqs} />
-      {articlesFor(path).length > 0 && (
-        <LinkGrid title="Related guides" items={articlesFor(path).map((g) => ({ href: articlePath(g.slug), label: g.title }))} />
-      )}
+      <LinkGrid title={`Guides for ${br.name} owners`} items={guidesForBreed(br)} />
       <LinkGrid title="Similar breeds" columns={3} items={links.siblings} />
       <LinkGrid title="Keep exploring" items={[links.sizeHub, links.puppy, ...links.comparisons]} />
     </PageShell>
@@ -241,6 +258,7 @@ function DemographicView({ d }: { d: Demographic }) {
       <H2 id="cost">Cost per day</H2>
       <CostTable brands={RANKED_BRANDS} weights={weights} stage={d.stage} />
       <FaqAccordion bare title="FAQs" items={faqs} />
+      <LinkGrid title="Guides" items={guidesForDemographic(d.slug)} />
       <LinkGrid
         title="Other life stages and sizes"
         columns={3}

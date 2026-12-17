@@ -10,7 +10,7 @@
 import { BRANDS, getBrand, type Brand } from "./brands";
 import { PAIRS, comparePath, pairsForBrand, type Pair } from "./pairs";
 import {
-  BREEDS, DEMOGRAPHICS, DIETS, INGREDIENTS, bestForPath, breedsForRisk, dietPath, ingredientPath, riskLink,
+  BREEDS, DEMOGRAPHICS, DIETS, INGREDIENTS, bestForPath, breedPlural, breedsForRisk, dietPath, ingredientPath, riskLink,
   type Breed, type Diet, type Ingredient, type SizeClass,
 } from "./taxonomy";
 import type { LinkItem } from "@/components/link-grid";
@@ -51,7 +51,7 @@ export function breedLinks(br: Breed) {
   const risks = br.risks.map(riskLink).filter((x): x is NonNullable<typeof x> => !!x);
   const siblings = BREEDS.filter((x) => x.size === br.size && x.slug !== br.slug)
     .slice(0, 6)
-    .map((x) => ({ href: bestForPath(x.slug), label: `${x.name}s`, note: `${x.minLb}-${x.maxLb} lb` }));
+    .map((x) => ({ href: bestForPath(x.slug), label: breedPlural(x.name), note: `${x.minLb}-${x.maxLb} lb` }));
   const demo = DEMOGRAPHICS.find((d) => d.slug === SIZE_TO_DEMO[br.size])!;
   return {
     risks,
@@ -67,7 +67,7 @@ export function dietLinks(d: Diet) {
   const i = DIETS.indexOf(d);
   // Deterministic neighbours: the next 6 of the same kind, wrapping around.
   const related = Array.from({ length: Math.min(6, sameKind.length) }, (_, k) => sameKind[(i + k) % sameKind.length]);
-  const breeds = breedsForRisk(d.slug).map((b) => ({ href: bestForPath(b.slug), label: `${b.name}s` }));
+  const breeds = breedsForRisk(d.slug).map((b) => ({ href: bestForPath(b.slug), label: breedPlural(b.name) }));
   const fits = d.formats ? BRANDS.filter((b) => b.formats.some((f) => d.formats!.includes(f))) : [];
   const pairs = fits.length >= 2 ? PAIRS.filter((p) => fits.some((b) => b.slug === p.a) && fits.some((b) => b.slug === p.b)) : PAIRS.slice(0, 3);
   return {
