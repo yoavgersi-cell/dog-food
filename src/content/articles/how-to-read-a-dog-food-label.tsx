@@ -113,7 +113,7 @@ export function Body() {
         <li><strong>Large-breed puppies</strong> (expected adult weight 70 lb / 32 kg or more) need the extra wording &quot;including growth of large size dogs&quot;, which caps calcium at {AAFCO.largeBreedGrowthCaMaxDM}% DM.</li>
       </ul>
       <P>
-        Puppy owners can go straight to <A href={bestForPath("puppy")}>best fresh food for puppies</A> or <A href={bestForPath("large-breed-puppy")}>large-breed puppies</A>.
+        Puppy owners can go straight to <A href={bestForPath("puppy")}>best fresh food for puppies</A> or <A href={bestForPath("large-breed-puppy")}>large-breed puppies</A>. For every brand&apos;s statement checked side by side, see <A href="/articles/aafco-statement-feeding-trials-vs-formulated">AAFCO statements decoded</A>.
       </P>
 
       <H2 id="guaranteed-analysis">Why is the guaranteed analysis misleading?</H2>
