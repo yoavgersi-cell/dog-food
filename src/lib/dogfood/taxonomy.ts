@@ -117,6 +117,11 @@ export const BREEDS: Breed[] = BREED_ROWS.map((row) => {
   return { slug: slugify(name), name, minLb: Number(min), maxLb: Number(max), size: size as SizeClass, risks: risks.split(";") };
 });
 
+/** "Beagle" -> "Beagles", "Siberian Husky" -> "Siberian Huskies", "Great Pyrenees" unchanged. */
+const PLURAL_EXCEPTIONS: Record<string, string> = { Brittany: "Brittanys" };
+export const breedPlural = (name: string) =>
+  PLURAL_EXCEPTIONS[name] ?? (/s$/.test(name) ? name : /[^aeiou]y$/.test(name) ? `${name.slice(0, -1)}ies` : `${name}s`);
+
 /** Representative adult weight used for the breed's headline numbers. */
 export const breedMidLb = (b: Breed) => Math.round((b.minLb + b.maxLb) / 2);
 

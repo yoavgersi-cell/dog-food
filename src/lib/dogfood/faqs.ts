@@ -3,7 +3,7 @@
 import { FORMAT_LABEL, getBrand, type Brand } from "./brands";
 import type { Pair } from "./pairs";
 import type { Breed, Demographic, Diet } from "./taxonomy";
-import { breedMidLb } from "./taxonomy";
+import { breedMidLb, breedPlural } from "./taxonomy";
 import { AAFCO, costPerDay, fmtUsd, kcalPerDayForLb } from "@/lib/nutrition";
 import type { FaqItem } from "@/lib/config";
 
@@ -59,8 +59,8 @@ export function breedFaqs(br: Breed): FaqItem[] {
       answer: `A neutered adult ${br.name} at ${mid} lb needs about ${kcalPerDayForLb(mid).toLocaleString("en-US")} kcal a day (RER x 1.6). At the breed's range of ${br.minLb}-${br.maxLb} lb that is ${kcalPerDayForLb(br.minLb).toLocaleString("en-US")}-${kcalPerDayForLb(br.maxLb).toLocaleString("en-US")} kcal. Adjust by body condition.`,
     },
     {
-      question: `Is fresh food good for ${br.name}s?`,
-      answer: `Fresh food is a good fit for ${br.name}s when it is complete and balanced (AAFCO) and portioned to their calorie needs. Portion accuracy matters most because ${br.name}s are commonly linked with ${br.risks.map((r) => r.replace(/-/g, " ")).join(" and ")} concerns.`,
+      question: `Is fresh food good for ${breedPlural(br.name)}?`,
+      answer: `Fresh food is a good fit for ${breedPlural(br.name)} when it is complete and balanced (AAFCO) and portioned to their calorie needs. Portion accuracy matters most because ${breedPlural(br.name)} are commonly linked with ${br.risks.map((r) => r.replace(/-/g, " ")).join(" and ")} concerns.`,
     },
     {
       question: `Can a ${br.name} puppy eat fresh dog food?`,
