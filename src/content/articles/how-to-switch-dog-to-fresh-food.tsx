@@ -189,7 +189,7 @@ export function Body() {
         Never swap out a prescription diet without your vet&apos;s agreement.
       </P>
       <P>
-        For dogs with delicate digestion, see <A href={dietPath("sensitive-stomach")}>fresh food for sensitive stomachs</A>. If your vet suspects a food allergy, follow their <A href="/articles/dog-food-allergy-elimination-diet">elimination diet plan</A> instead of a routine switch. For older dogs, our <A href={bestForPath("senior-dog")}>senior dog guide</A> covers lower calorie needs.
+        For dogs with delicate digestion, see <A href={dietPath("sensitive-stomach")}>fresh food for sensitive stomachs</A>. If your vet suspects a food allergy, follow their <A href="/articles/dog-food-allergy-elimination-diet">elimination diet plan</A> instead of a routine switch. For older dogs, our <A href="/articles/senior-dog-nutrition">senior dog guide</A> covers lower calorie needs.
       </P>
 
       <H2 id="puppies">How should puppies switch to fresh food?</H2>
@@ -222,7 +222,7 @@ export function Body() {
         Weigh your dog and check its body condition two to four weeks in. If it&apos;s gaining or losing, adjust the daily calories in small steps and re-check after a couple of weeks. Fresh plans portion to a starting estimate, not a guarantee.
       </P>
       <P>
-        You don&apos;t have to go 100% fresh. Many owners stop at a <A href={dietPath("fresh-topper")}>fresh topper</A> or a <A href={dietPath("mixed-feeding")}>mixed plan</A> to control cost; <A href="/articles/is-fresh-dog-food-worth-it">is fresh dog food worth it?</A> covers the trade-off.
+        You don&apos;t have to go 100% fresh. Many owners stop at a <A href="/articles/fresh-dog-food-topper-vs-full-meal">fresh topper</A> or a <A href={dietPath("mixed-feeding")}>mixed plan</A> to control cost; <A href="/articles/is-fresh-dog-food-worth-it">is fresh dog food worth it?</A> covers the trade-off.
         To choose a brand, start with our <A href="/">2026 ranking</A> or <A href="/compare/the-farmers-dog-vs-ollie">The Farmer&apos;s Dog vs Ollie</A>.
       </P>
 

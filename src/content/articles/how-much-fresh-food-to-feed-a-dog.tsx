@@ -99,18 +99,17 @@ export function Body() {
       <ul className="mb-4 list-disc space-y-2 pl-5 text-[16px] leading-[1.7] text-gray-700">
         <li>
           <strong>Puppies</strong> need about 3x RER until 4 months and 2x RER until adulthood, and a recipe that meets AAFCO&apos;s growth or all-life-stages profile.
-          Large breeds need controlled calcium. See <Link href={bestForPath("puppy")} className="font-semibold text-[#A16207] hover:underline">best food for puppies</Link> and{" "}
-          <Link href={bestForPath("large-breed-puppy")} className="font-semibold text-[#A16207] hover:underline">large-breed puppies</Link>.
+          Large breeds need controlled calcium. See <Link href="/articles/fresh-food-for-puppies" className="font-semibold text-[#A16207] hover:underline">fresh food for puppies</Link>, including large-breed growth rules.
         </li>
         <li>
-          <strong>Seniors</strong> often need fewer calories but not less protein. See <Link href={bestForPath("senior-dog")} className="font-semibold text-[#A16207] hover:underline">senior dogs</Link>.
+          <strong>Seniors</strong> often need fewer calories but not less protein. See <Link href="/articles/senior-dog-nutrition" className="font-semibold text-[#A16207] hover:underline">senior dogs</Link>.
         </li>
         <li>
-          <strong>Weight loss:</strong> feed RER for the <em>target</em> weight and keep protein high. See <Link href={dietPath("weight-loss")} className="font-semibold text-[#A16207] hover:underline">fresh food for weight loss</Link>.
+          <strong>Weight loss:</strong> feed RER for the <em>target</em> weight and keep protein high. See <Link href="/articles/dog-food-for-weight-loss" className="font-semibold text-[#A16207] hover:underline">fresh food for weight loss</Link>.
         </li>
         <li>
           <strong>Mixing fresh with kibble:</strong> subtract the fresh calories from the kibble portion, or your dog will gain weight. Weighing up the cost first? See <Link href="/articles/is-fresh-dog-food-worth-it" className="font-semibold text-[#A16207] hover:underline">is fresh dog food worth it?</Link> See <Link href={dietPath("mixed-feeding")} className="font-semibold text-[#A16207] hover:underline">mixed feeding</Link> and{" "}
-          <Link href={dietPath("fresh-topper")} className="font-semibold text-[#A16207] hover:underline">fresh toppers</Link>.
+          <Link href="/articles/fresh-dog-food-topper-vs-full-meal" className="font-semibold text-[#A16207] hover:underline">fresh toppers</Link>.
         </li>
         <li>
           <strong>Treats</strong> should stay under about 10% of daily calories.

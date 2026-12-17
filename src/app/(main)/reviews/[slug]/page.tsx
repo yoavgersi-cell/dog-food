@@ -17,9 +17,10 @@ import { JsonLd } from "@/components/json-ld";
 import { LinkGrid } from "@/components/link-grid";
 import { Callout, H2, P, PageShell } from "@/components/page-shell";
 import { QuickAnswer } from "@/components/quick-answer";
-import { BRANDS, FORMAT_LABEL, RANKED_BRANDS, getBrand } from "@/lib/dogfood/brands";
+import { BRANDS, FORMAT_LABEL, RANKED_BRANDS, dogFoodName, getBrand } from "@/lib/dogfood/brands";
 import { brandFaqs } from "@/lib/dogfood/faqs";
 import { brandLinks } from "@/lib/dogfood/links";
+import { guidesForBrand } from "@/lib/dogfood/guides";
 import { pairsForBrand } from "@/lib/dogfood/pairs";
 import { RUBRIC } from "@/lib/dogfood/rubric";
 import { CONTENT_LAST_UPDATED, LAUNCH_DATE, SITE_URL } from "@/lib/config";
@@ -39,8 +40,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const b = getBrand((await params).slug);
   if (!b) return {};
   return pageMeta({
-    title: `${b.name} Review (2026): Honest Pros, Cons & Verdict`,
-    description: `Is ${b.name} worth it? Our ${b.score.toFixed(1)}/10 verdict, the real pros and cons${b.trustpilot ? ", what customers say" : ""}, and who should (and shouldn't) buy it vs ${pairsForBrand(b.slug).length} rivals.`,
+    // Searches are "<brand> dog food reviews" / "<brand> prices" (Google Autocomplete, Dec 2026).
+    title: `${dogFoodName(b.name)} Review (2026): Prices, Pros & Cons`,
+    description: `Is ${dogFoodName(b.name)} worth it? Our ${b.score.toFixed(1)}/10 verdict, prices, the real pros and cons${b.trustpilot ? ", what customers say" : ""}, and who should (and shouldn't) buy it vs ${pairsForBrand(b.slug).length} rivals.`,
     path: `/reviews/${b.slug}`,
   });
 }
@@ -253,6 +255,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
         </section>
       )}
       <ReviewerBox path={path} />
+      <LinkGrid title={`Guides for ${b.name} buyers`} items={guidesForBrand(b)} />
       <LinkGrid title={`Compare ${b.name}`} items={links.comparisons} />
       <LinkGrid title="Diets this brand fits" columns={3} items={links.diets} />
       <LinkGrid title="By life stage and size" columns={3} items={links.lifeStages} />

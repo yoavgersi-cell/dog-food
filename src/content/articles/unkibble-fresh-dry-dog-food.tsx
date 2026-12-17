@@ -170,7 +170,7 @@ export function Body() {
       </P>
       <List
         items={[
-          <><strong>Puppies:</strong> labelled for all life stages, including <A key="lp" href={bestForPath("large-breed-puppy")}>large-breed growth</A>, by formulation.</>,
+          <><strong>Puppies:</strong> labelled for all life stages, including <A key="lp" href="/articles/fresh-food-for-puppies">large-breed growth</A>, by formulation.</>,
           <><strong>Allergies:</strong> Cod + Salmon is grain- and poultry-free, but every recipe contains fish or fish oil. See <A key="fa" href={dietPath("food-allergies")}>food allergies</A>.</>,
           <><strong>Weight or pancreatitis:</strong> it isn&apos;t a low-fat food. Pick Cod + Salmon (15% fat) over Beef (27%), and ask your vet first after pancreatitis.</>,
           <><strong>Evidence:</strong> the &ldquo;50% more digestible than kibble&rdquo; claim cites an unpublished 2024 lab study, so we treat it as marketing.</>,
@@ -182,7 +182,7 @@ export function Body() {
 
       <H2 id="comparisons">How does UnKibble compare with air-dried food, fresh food and kibble?</H2>
       <P>
-        It sits between kibble and fresh food: kibble&apos;s convenience with ingredients closer to fresh. The air-dried brand Sundays, a common comparison, is higher in protein but costs more.
+        It sits between kibble and fresh food: kibble&apos;s convenience with ingredients closer to fresh. The air-dried brand Sundays, a common comparison, is higher in protein but costs more. For how each process works, see <A href="/articles/freeze-dried-vs-air-dried-vs-fresh-frozen-dog-food">freeze-dried vs air-dried vs fresh-frozen dog food</A>.
       </P>
       <Table
         caption="UnKibble vs air-dried, fresh frozen and kibble"

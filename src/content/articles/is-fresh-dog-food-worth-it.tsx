@@ -133,7 +133,7 @@ export function Body() {
       </P>
       <P>
         Most fresh subscriptions portion each pack to a daily calorie target set from your dog&apos;s weight and activity. That takes the guesswork out of scooping, which is where most extra calories sneak in.
-        If weight is your reason for switching, read <A href={dietPath("weight-loss")}>fresh food for weight loss</A> and our guide to <A href="/articles/how-much-fresh-food-to-feed-a-dog">how much fresh food to feed</A>.
+        If weight is your reason for switching, read <A href="/articles/dog-food-for-weight-loss">fresh food for weight loss</A> and our guide to <A href="/articles/how-much-fresh-food-to-feed-a-dog">how much fresh food to feed</A>.
       </P>
 
       <H2 id="cost">How much more does fresh dog food cost?</H2>
@@ -156,7 +156,7 @@ export function Body() {
       </P>
       <P>
         We&apos;re verifying each brand&apos;s current non-introductory prices against their own quote flows, and every <A href="/">ranking card</A> and brand page, such as <A href="/brands/the-farmers-dog">The Farmer&apos;s Dog specs &amp; prices</A>, will show cost per day at your dog&apos;s weight as soon as they&apos;re confirmed.
-        We won&apos;t publish a price we haven&apos;t checked.
+        We won&apos;t publish a price we haven&apos;t checked. For published per-day prices by dog size, see <A href="/articles/how-much-does-the-farmers-dog-cost">The Farmer&apos;s Dog cost breakdown</A> and <A href="/articles/how-much-does-ollie-cost">Ollie cost per day, week and month</A>.
       </P>
 
       <H2 id="top-picks">Which fresh dog food is worth paying for?</H2>
@@ -180,7 +180,7 @@ export function Body() {
         rows={[
           [<A key="s" href={bestForPath("small-breed")}>Small dog (under 20 lb)</A>, "Yes", `Needs only ~${fmt(k10)}-${fmt(kcalPerDayForLb(20))} kcal a day, so the premium is smallest`],
           [<A key="p" href={bestForPath("picky-eater")}>Picky eater</A>, "Yes", "Palatability is where fresh food is strongest"],
-          [<A key="w" href={dietPath("weight-management")}>Needs to lose or hold weight</A>, "Yes", "Calorie-targeted packs remove portion guesswork"],
+          [<A key="w" href="/articles/dog-food-for-weight-loss">Needs to lose or hold weight</A>, "Yes", "Calorie-targeted packs remove portion guesswork"],
           [<A key="g" href={bestForPath("large-breed")}>Large dog on a budget</A>, "Partly", "Use fresh as a 25% topper instead of a full diet"],
           [<A key="r" href={dietPath("kidney-support")}>On a prescription diet</A>, "No", "Keep the vet diet; ask your vet before adding anything"],
         ]}
@@ -210,7 +210,7 @@ export function Body() {
         <li>Find your dog&apos;s daily calories in the table above, or in your <A href="/best-for">breed guide</A>.</li>
         <li>Decide full fresh or topper based on what that costs per day.</li>
         <li>Pick a brand from the top three above, and check its AAFCO statement covers your dog&apos;s life stage (<A href="/articles/how-to-read-a-dog-food-label">how to read the label</A>).</li>
-        <li>Switch over 10 days with our <A href={dietPath("transitioning-to-fresh")}>transition plan</A>, then check body condition after 2-4 weeks.</li>
+        <li>Switch over 10 days with our <A href="/articles/how-to-switch-dog-to-fresh-food">transition plan</A>, then check body condition after 2-4 weeks.</li>
       </ol>
     </>
   );

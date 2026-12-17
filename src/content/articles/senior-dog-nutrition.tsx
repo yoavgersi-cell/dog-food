@@ -136,7 +136,7 @@ export function Body() {
         Because extra weight adds load to ageing joints. Overweight is already common: 59% of dogs were overweight or obese in the 2022 APOP survey (<Ext href={APOP_2022}>APOP</Ext>). A veterinary nutritionist quoted by The Farmer&apos;s Dog says added weight can increase the pain arthritic dogs feel (<Ext href={TFD_FEED}>The Farmer&apos;s Dog</Ext>).
       </P>
       <P>
-        Fat is the densest source of calories, so a leaner recipe makes portions easier to control; see <A href="/articles/fat-in-dog-food">fat in dog food</A> and <A href={dietPath("weight-management")}>weight management</A>.
+        Fat is the densest source of calories, so a leaner recipe makes portions easier to control; see <A href="/articles/fat-in-dog-food">fat in dog food</A> and <A href="/articles/dog-food-for-weight-loss">weight management</A>.
       </P>
 
       <H2 id="joints">What helps a senior dog&apos;s joints?</H2>

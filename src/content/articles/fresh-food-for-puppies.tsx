@@ -215,7 +215,7 @@ export function Body() {
       </P>
       <P>
         Start with our <A href={bestForPath("puppy")}>best food for puppies</A> guide and the brand reviews for <A href="/reviews/the-farmers-dog">The Farmer&apos;s Dog</A>, <A href="/reviews/ollie">Ollie</A> and <A href="/reviews/spot-and-tango">Spot &amp; Tango</A>.
-        Every brand is scored the same way in our <A href="/">2026 ranking</A> (<A href="/how-we-rank">how we rank</A>), and <A href={dietPath("fresh")}>fresh dog food explained</A> covers the format itself.
+        Every brand is scored the same way in our <A href="/">2026 ranking</A> (<A href="/how-we-rank">how we rank</A>), and <A href="/articles/fresh-dog-food-guide">fresh dog food explained</A> covers the format itself.
       </P>
 
       <ArticleBrandCard slug="the-farmers-dog" />
