@@ -11,8 +11,9 @@ import { JsonLd } from "@/components/json-ld";
 import { LinkGrid } from "@/components/link-grid";
 import { H2, P, PageShell } from "@/components/page-shell";
 import { QuickAnswer } from "@/components/quick-answer";
-import { BRANDS, FORMAT_LABEL, getBrand } from "@/lib/dogfood/brands";
+import { BRANDS, FORMAT_LABEL, dogFoodName, getBrand } from "@/lib/dogfood/brands";
 import { brandLinks } from "@/lib/dogfood/links";
+import { guidesForBrand } from "@/lib/dogfood/guides";
 import { pairsForBrand } from "@/lib/dogfood/pairs";
 import { CONTENT_LAST_UPDATED, LAUNCH_DATE, SITE_URL } from "@/lib/config";
 import { breadcrumbSchema, orgRef, productEntity, WEBSITE_ID } from "@/lib/geo";
@@ -30,8 +31,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const b = getBrand((await params).slug);
   if (!b) return {};
   return pageMeta({
-    title: `${b.name} Recipes, Ingredients & Nutrition (2026)`,
-    description: `What is in ${b.name}: every recipe and product we track, main proteins, nutrition on a dry-matter basis and per 1,000 kcal, and listed prices.`,
+    // Searches are "<brand> dog food ingredients" (Google Autocomplete, Dec 2026).
+    title: `${dogFoodName(b.name)} Ingredients & Nutrition (2026)`,
+    description: `What is in ${dogFoodName(b.name)}: every recipe and product we track, main proteins, nutrition on a dry-matter basis and per 1,000 kcal, and listed prices.`,
     path: `/brands/${b.slug}`,
   });
 }
@@ -99,6 +101,7 @@ export default async function BrandHubPage({ params }: { params: Promise<{ slug:
       <H2 id="features">Plan features</H2>
       <FeatureTable brands={[b]} />
 
+      <LinkGrid title={`Guides for ${b.name} buyers`} items={guidesForBrand(b)} />
       <LinkGrid title={`${b.name} vs. the competition`} items={links.comparisons} />
       <LinkGrid title="Diets this brand fits" columns={3} items={links.diets} />
       <LinkGrid title="By protein" columns={3} items={links.proteins} />

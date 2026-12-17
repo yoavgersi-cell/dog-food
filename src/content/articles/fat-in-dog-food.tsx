@@ -166,7 +166,7 @@ export function Body() {
         ]}
       />
       <P>
-        For weight goals, see <A href={dietPath("weight-management")}>weight management</A> and our <A href={bestForPath("senior-dog")}>senior dog guide</A>, as older dogs often need fewer calories.
+        For weight goals, see <A href="/articles/dog-food-for-weight-loss">weight management</A> and our <A href="/articles/senior-dog-nutrition">senior dog guide</A>, as older dogs often need fewer calories.
       </P>
 
       <ArticleBrandCard slug="the-farmers-dog" />

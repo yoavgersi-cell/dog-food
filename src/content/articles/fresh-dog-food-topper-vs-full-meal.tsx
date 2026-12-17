@@ -169,7 +169,7 @@ export function Body() {
         note="Neutered adults, 70 x kg^0.75 x 1.6. Surplus calories are the topper's own calories when nothing is taken away."
       />
       <P>
-        Calorie formulas are only a starting point anyway. The WSAVA notes individual dogs can need up to 50% more or less than the estimate, and advises adjusting amounts every 2 weeks at first to reach an ideal weight and body condition (<Ext href={WSAVA_FAQ}>WSAVA</Ext>). If weight is already a concern, see <A href={dietPath("weight-management")}>weight management</A>.
+        Calorie formulas are only a starting point anyway. The WSAVA notes individual dogs can need up to 50% more or less than the estimate, and advises adjusting amounts every 2 weeks at first to reach an ideal weight and body condition (<Ext href={WSAVA_FAQ}>WSAVA</Ext>). If weight is already a concern, see <A href="/articles/dog-food-for-weight-loss">weight management</A>.
       </P>
       <ArticleBrandCard slug="the-pets-table" />
 
@@ -217,7 +217,7 @@ export function Body() {
           [<A key="p" href={bestForPath("picky-eater")}>Picky eater on kibble</A>, "10-25%", "Taste is the goal; a small share may be all it takes"],
           [<A key="l" href={bestForPath("large-breed")}>Large dog on a budget</A>, "25%", `At ${fmt(kcalPerDayForLb(75))} kcal a day for 75 lb, a full fresh diet is a major cost`],
           [<A key="s" href={bestForPath("small-breed")}>Small dog</A>, "50-100%", `Needs only about ${fmt(kcalPerDayForLb(10))}-${fmt(kcalPerDayForLb(20))} kcal a day, so full fresh costs least here`],
-          [<A key="w" href={dietPath("weight-loss")}>Needs to lose weight</A>, "100% (portioned)", "Pre-portioned packs make the calorie target easier to hit"],
+          [<A key="w" href="/articles/dog-food-for-weight-loss">Needs to lose weight</A>, "100% (portioned)", "Pre-portioned packs make the calorie target easier to hit"],
           [<A key="pu" href={bestForPath("puppy")}>Growing puppy</A>, "Any, if both are complete for growth", "Both foods must meet AAFCO growth or all-life-stages"],
           ["Prescription diet", "None without your vet", "Adding food dilutes a therapeutic diet"],
         ]}

@@ -46,12 +46,13 @@ export default function HowWeRank() {
         <li>Adult maintenance: protein &ge; {AAFCO.adult.proteinDM}% DM ({AAFCO.adult.proteinPer1000} g/1,000 kcal), fat &ge; {AAFCO.adult.fatDM}% DM ({AAFCO.adult.fatPer1000} g/1,000 kcal).</li>
         <li>Growth &amp; reproduction: protein &ge; {AAFCO.growth.proteinDM}% DM ({AAFCO.growth.proteinPer1000} g), fat &ge; {AAFCO.growth.fatDM}% DM ({AAFCO.growth.fatPer1000} g).</li>
         <li>Calcium:phosphorus between {AAFCO.caToPRatio.min}:1 and {AAFCO.caToPRatio.max}:1; large-breed growth calcium &le; {AAFCO.largeBreedGrowthCaMaxDM}% DM.</li>
-        <li>We record whether a recipe was <em>formulated to meet</em> the profiles or <em>substantiated by animal feeding trials</em> - they are different claims.</li>
+        <li>We record whether a recipe was <em>formulated to meet</em> the profiles or <em>substantiated by animal feeding trials</em> - they are different claims (see <Link href="/articles/aafco-statement-feeding-trials-vs-formulated">AAFCO statements explained</Link>).</li>
       </ul>
 
       <h2>How brand data is verified</h2>
       <ul>
-        <li>Guaranteed analysis and kcal/kg: read from the brand&apos;s own recipe page or label; we store the URL and date.</li>
+        <li>Guaranteed analysis and kcal/kg: read from the brand&apos;s own recipe page or label (<Link href="/articles/how-to-read-a-dog-food-label">how to read a dog food label</Link>); we store the URL and date.</li>
+        <li>Legume-heavy recipes are flagged because of the FDA&apos;s DCM reports; <Link href="/articles/grain-free-dog-food-and-dcm">what the grain-free DCM investigation found</Link>.</li>
         <li>Prices: the brand&apos;s quote flow for 25 lb and 50 lb neutered adults, converted to USD per 1,000 kcal.</li>
         <li>Re-checked every 30 days (last check: {BRAND_DATA_CHECKED}). Anything unconfirmed displays &quot;Verifying&quot; - we never estimate.</li>
       </ul>

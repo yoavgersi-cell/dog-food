@@ -240,7 +240,7 @@ export function Body() {
       <P>Skip raw food in any of these situations:</P>
       <ul className="mb-4 list-disc space-y-2 pl-5 text-[16px] leading-[1.7] text-gray-700">
         <li>Anyone in the home is a small child, an older adult, pregnant or immunocompromised (see the table above).</li>
-        <li>Your dog is a puppy: an unbalanced raw diet can cause painful skeletal problems in growing dogs, the WSAVA warns. See <A href={bestForPath("puppy")}>food for puppies</A>.</li>
+        <li>Your dog is a puppy: an unbalanced raw diet can cause painful skeletal problems in growing dogs, the WSAVA warns. See <A href="/articles/fresh-food-for-puppies">food for puppies</A>.</li>
         <li>Your dog has a history of pancreatitis or a <A href={dietPath("sensitive-stomach")}>sensitive stomach</A>, given the high fat content of many raw diets.</li>
         <li>Your dog visits hospitals, schools or care homes as a therapy dog, or lives with cats who might share bowls.</li>
         <li>Your dog is on immune-suppressing medication. Ask your vet first.</li>
@@ -272,7 +272,7 @@ export function Body() {
       </P>
       <P>
         Our top-rated cooked options are <A href="/reviews/the-farmers-dog">The Farmer&apos;s Dog</A> and <A href="/reviews/ollie">Ollie</A>; the <A href="/compare/the-farmers-dog-vs-ollie">head-to-head</A> covers the differences.
-        If freezer space is the issue, <A href="/reviews/spot-and-tango">Spot &amp; Tango</A> makes a shelf-stable cooked option. Every brand is scored in our <A href="/">2026 ranking</A> using our <A href="/how-we-rank">published method</A>, and our <A href={dietPath("transitioning-to-fresh")}>transition plan</A> covers the switch.
+        If freezer space is the issue, <A href="/reviews/spot-and-tango">Spot &amp; Tango</A> makes a shelf-stable cooked option. Every brand is scored in our <A href="/">2026 ranking</A> using our <A href="/how-we-rank">published method</A>, and our <A href="/articles/how-to-switch-dog-to-fresh-food">transition plan</A> covers the switch.
       </P>
 
       <ArticleBrandCard slug="the-farmers-dog" />

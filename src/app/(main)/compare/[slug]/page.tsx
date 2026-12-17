@@ -10,6 +10,7 @@ import { CostTable, FeatureTable, NutritionSpecTable } from "@/components/data-t
 import { FaqAccordion } from "@/components/faq-accordion";
 import { JsonLd } from "@/components/json-ld";
 import { LinkGrid } from "@/components/link-grid";
+import { guidesForPair } from "@/lib/dogfood/guides";
 import { H2, P, PageShell } from "@/components/page-shell";
 import { QuickAnswer } from "@/components/quick-answer";
 import { getBrand } from "@/lib/dogfood/brands";
@@ -166,6 +167,7 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
           ...dietsForBrand(a).filter((d) => dietsForBrand(b).some((x) => x.slug === d.slug)).slice(0, 4).map((d) => ({ href: dietPath(d.slug), label: d.name })),
         ]}
       />
+      <LinkGrid title="Guides before you choose" items={guidesForPair(a, b)} />
       <LinkGrid title="More comparisons" items={others.slice(0, 8).map((p) => ({ href: comparePath(p.slug), label: pairLabel(p), note: p.angle }))} />
       <p className="mt-8 text-[14px] text-gray-600">
         Full reviews: <Link href={`/reviews/${a.slug}`} className="font-semibold text-[#A16207] hover:underline">{a.name}</Link> ·{" "}

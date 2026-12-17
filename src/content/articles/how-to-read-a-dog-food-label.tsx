@@ -113,7 +113,7 @@ export function Body() {
         <li><strong>Large-breed puppies</strong> (expected adult weight 70 lb / 32 kg or more) need the extra wording &quot;including growth of large size dogs&quot;, which caps calcium at {AAFCO.largeBreedGrowthCaMaxDM}% DM.</li>
       </ul>
       <P>
-        Puppy owners can go straight to <A href={bestForPath("puppy")}>best fresh food for puppies</A> or <A href={bestForPath("large-breed-puppy")}>large-breed puppies</A>. For every brand&apos;s statement checked side by side, see <A href="/articles/aafco-statement-feeding-trials-vs-formulated">AAFCO statements decoded</A>.
+        Puppy owners can go straight to <A href="/articles/fresh-food-for-puppies">fresh food for puppies</A>, which covers large-breed growth. For every brand&apos;s statement checked side by side, see <A href="/articles/aafco-statement-feeding-trials-vs-formulated">AAFCO statements decoded</A>.
       </P>
 
       <H2 id="guaranteed-analysis">Why is the guaranteed analysis misleading?</H2>
@@ -163,7 +163,7 @@ export function Body() {
         ]}
       />
       <P>
-        If you want the most protein per calorie, see <A href={dietPath("high-protein")}>high-protein dog food</A>. If your vet has asked you to limit fat, see <A href={dietPath("low-fat")}>low-fat dog food</A>.
+        If you want the most protein per calorie, see <A href={dietPath("high-protein")}>high-protein dog food</A>. If your vet has asked you to limit fat, see <A href="/articles/fat-in-dog-food">how much fat is too much</A>.
       </P>
       <ArticleBrandCard slug="the-farmers-dog" />
 

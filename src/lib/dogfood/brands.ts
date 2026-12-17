@@ -519,6 +519,9 @@ for (const b of BRANDS) {
 export const BRAND_BY_SLUG = new Map(BRANDS.map((b) => [b.slug, b]));
 export const getBrand = (slug: string) => BRAND_BY_SLUG.get(slug);
 
+/** "Ollie" -> "Ollie Dog Food", "The Farmer's Dog" unchanged: matches how people search brand names. */
+export const dogFoodName = (name: string) => (/\bdog\b/i.test(name) ? name : `${name} Dog Food`);
+
 /** Homepage rank order (score-descending - a lower score can never rank higher). */
 export const RANKED_BRANDS = [...BRANDS].sort((a, b) => a.rank - b.rank);
 

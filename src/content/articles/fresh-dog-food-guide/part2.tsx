@@ -29,7 +29,7 @@ export function Part2() {
       <H2 id="cost-overview">How much does fresh dog food cost?</H2>
       <P>
         It depends almost entirely on how many calories your dog needs. For The Farmer&apos;s Dog, Petful&apos;s February 2026 survey testing found prices from about <strong>{usd(PETFUL_LOW)} to {usd(PETFUL_HIGH)} a day</strong>, from small dogs to giant breeds (<Ext href={SRC.petfulCost}>Petful, 2026</Ext>).
-        That is roughly {usd(PETFUL_LOW * 30)} to {usd(PETFUL_HIGH * 30)} for a 30-day month.
+        That is roughly {usd(PETFUL_LOW * 30)} to {usd(PETFUL_HIGH * 30)} for a 30-day month. Brand by brand: <A href="/articles/how-much-does-the-farmers-dog-cost">how much The Farmer&apos;s Dog costs</A> and <A href="/articles/how-much-does-ollie-cost">how much Ollie costs</A>.
       </P>
       <P>
         The spread looks extreme, but it follows a simple rule: you pay per calorie, and calories rise more slowly than body weight. Energy needs scale with weight to the power of 0.75, so a dog four times heavier needs only about 2.8 times the food.
