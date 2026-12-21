@@ -119,6 +119,9 @@ export const BREEDS: Breed[] = BREED_ROWS.map((row) => {
 
 /** "Beagle" -> "Beagles", "Siberian Husky" -> "Siberian Huskies", "Great Pyrenees" unchanged. */
 const PLURAL_EXCEPTIONS: Record<string, string> = { Brittany: "Brittanys" };
+/** "a" or "an" before a breed name (vowel-initial names take "an"). */
+export const withArticle = (name: string) => `${/^[AEIOU]/i.test(name) ? "an" : "a"} ${name}`;
+
 export const breedPlural = (name: string) =>
   PLURAL_EXCEPTIONS[name] ?? (/s$/.test(name) ? name : /[^aeiou]y$/.test(name) ? `${name.slice(0, -1)}ies` : `${name}s`);
 

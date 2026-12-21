@@ -14,7 +14,7 @@ import { RANKED_BRANDS, getBrand } from "@/lib/dogfood/brands";
 import { breedFaqs, demographicFaqs } from "@/lib/dogfood/faqs";
 import { breedLinks } from "@/lib/dogfood/links";
 import {
-  BEST_FOR_SUFFIX, BREEDS, BREED_BY_SLUG, DEMOGRAPHICS, DEMOGRAPHIC_BY_SLUG, DIET_BY_SLUG, bestForPath, breedMidLb, breedPlural, type Breed, type Demographic,
+  BEST_FOR_SUFFIX, BREEDS, BREED_BY_SLUG, DEMOGRAPHICS, DEMOGRAPHIC_BY_SLUG, DIET_BY_SLUG, bestForPath, breedMidLb, breedPlural, withArticle, type Breed, type Demographic,
 } from "@/lib/dogfood/taxonomy";
 import { CONTENT_LAST_UPDATED, LAUNCH_DATE, SITE_URL } from "@/lib/config";
 import { breadcrumbSchema, ENTITIES, faqSchema, orgRef, productEntity, WEBSITE_ID } from "@/lib/geo";
@@ -52,7 +52,7 @@ const titleFor = (t: Target) =>
   t.kind === "demo"
     ? withYear(`Best Fresh Dog Food for ${t.demo.name}`)
     : hasBreedGuide(t.breed)
-      ? `How Much to Feed a ${t.breed.name}: Calories & Cost`
+      ? `How Much to Feed ${withArticle(t.breed.name)}: Calories & Cost`
       : withYear(`Best Fresh Dog Food for ${breedPlural(t.breed.name)}`);
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
@@ -60,7 +60,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!t) return {};
   const description =
     t.kind === "breed"
-      ? `How much to feed a ${t.breed.name}: ${kcalPerDayForLb(t.breed.minLb).toLocaleString("en-US")}-${kcalPerDayForLb(t.breed.maxLb).toLocaleString("en-US")} kcal a day for a ${t.breed.minLb}-${t.breed.maxLb} lb adult, cost per day for 7 fresh and raw brands, and ${t.breed.name.length > 18 ? "health risks" : "the health issues to plan for"}.`
+      ? `How much to feed ${withArticle(t.breed.name)}: ${kcalPerDayForLb(t.breed.minLb).toLocaleString("en-US")}-${kcalPerDayForLb(t.breed.maxLb).toLocaleString("en-US")} kcal a day for a ${t.breed.minLb}-${t.breed.maxLb} lb adult, cost per day for 7 fresh and raw brands, and ${t.breed.name.length > 18 ? "health risks" : "the health issues to plan for"}.`
       : // Longest version that fits Google's ~160-character snippet.
         [" Calories, cost per day and ranked picks for 7 brands.", " Ranked picks across 7 fresh and raw brands.", ""]
           .map((tail) => `${t.demo.focus}${tail}`)
@@ -130,7 +130,7 @@ export default async function BestForPage({ params }: { params: Promise<{ slug: 
       <div className="mb-5 mt-2"><Byline path={path} /></div>
 
       <QuickAnswer
-        question={`What is the best fresh dog food for a ${br.name}?`}
+        question={`What is the best fresh dog food for ${withArticle(br.name)}?`}
         answer={`${top.name} is our top pick for most ${breedPlural(br.name)} because its packs are portioned to a calorie target - and a ${mid} lb neutered adult ${br.name} needs about ${kcalPerDayForLb(mid).toLocaleString("en-US")} kcal a day. Choose ${raw.name} for raw, or ${flex.name} to add fresh food on a part-fresh budget.`}
         rows={[
           { label: "Adult weight range", value: `${br.minLb}-${br.maxLb} lb (${br.size})` },
