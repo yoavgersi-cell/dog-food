@@ -23,6 +23,7 @@ const ALT: Record<string, string> = {
   "dog-food-for-weight-loss": "A white bowl of fresh dog food with turkey, green beans and carrots on a digital kitchen scale on a wooden counter, a beagle sitting below looking up hopefully",
   "body-condition-score-dog": "An owner's hands resting on the ribcage and side of a lean tan mixed-breed dog in a bright kitchen, checking its body condition by touch, with a tape measure and white bowl on a wooden bench",
   "senior-dog-nutrition": "An elderly golden retriever with a grey muzzle resting on a cream dog bed by a sunny window, looking at a raised white bowl of fresh dog food with turkey, carrots and green beans",
+  "best-fresh-dog-food-for-pitbulls": "A brindle pit bull-type dog sitting on a light wood kitchen floor beside a white bowl of fresh dog food with beef, carrots and green beans",
   "fat-in-dog-food": "A bowl of fresh dog food beside a small glass jug of golden oil and a teaspoon on a wooden counter, a border collie resting its chin on the counter",
 };
 
