@@ -259,7 +259,7 @@ export function Body() {
       <ArticleBrandCard slug="ollie" />
 
       <P>
-        See every brand compared on our <A href={bestForPath("labrador-retriever")}>Labrador hub</A>, in our <A href="/">2026 ranking</A>, and our <A href="/articles/best-fresh-dog-food-for-german-shepherds">German Shepherd guide</A> for another large breed.
+        See every brand compared on our <A href={bestForPath("labrador-retriever")}>Labrador hub</A>, in our <A href="/">2026 ranking</A>, and our <A href="/articles/best-fresh-dog-food-for-german-shepherds">German Shepherd guide</A> for another large breed, or our <A href="/articles/best-fresh-dog-food-for-pitbulls">pit bull guide</A> for a muscular medium breed.
       </P>
     </>
   );

@@ -14,6 +14,7 @@ import * as rawSafety from "./is-raw-dog-food-safe";
 import * as topperVsFull from "./fresh-dog-food-topper-vs-full-meal";
 import * as unkibble from "./unkibble-fresh-dry-dog-food";
 import * as aafco from "./aafco-statement-feeding-trials-vs-formulated";
+import * as pitbulls from "./best-fresh-dog-food-for-pitbulls";
 import * as labs from "./best-fresh-dog-food-for-labs";
 import * as gsd from "./best-fresh-dog-food-for-german-shepherds";
 import * as frenchie from "./best-fresh-dog-food-for-french-bulldogs";
@@ -34,7 +35,7 @@ export interface Article {
   Body: ComponentType;
 }
 
-export const ARTICLES: Article[] = [aafco, labs, gsd, frenchie, elimination, weightLoss, bcs, senior, fat, ollieCost, tfdCost, protein, dryVsFrozen, unkibble, topperVsFull, guide, puppies, grainFreeDcm, switchToFresh, rawSafety, freshVsKibble, worthIt, readLabel, howMuchToFeed];
+export const ARTICLES: Article[] = [pitbulls, aafco, labs, gsd, frenchie, elimination, weightLoss, bcs, senior, fat, ollieCost, tfdCost, protein, dryVsFrozen, unkibble, topperVsFull, guide, puppies, grainFreeDcm, switchToFresh, rawSafety, freshVsKibble, worthIt, readLabel, howMuchToFeed];
 
 export const ARTICLE_BY_SLUG = new Map(ARTICLES.map((a) => [a.meta.slug, a]));
 export const articlePath = (slug: string) => `/articles/${slug}`;
