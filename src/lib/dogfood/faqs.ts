@@ -3,7 +3,7 @@
 import { FORMAT_LABEL, getBrand, type Brand } from "./brands";
 import type { Pair } from "./pairs";
 import type { Breed, Demographic, Diet } from "./taxonomy";
-import { breedMidLb, breedPlural } from "./taxonomy";
+import { breedMidLb, breedPlural, withArticle } from "./taxonomy";
 import { AAFCO, costPerDay, fmtUsd, kcalPerDayForLb } from "@/lib/nutrition";
 import type { FaqItem } from "@/lib/config";
 
@@ -55,7 +55,7 @@ export function breedFaqs(br: Breed): FaqItem[] {
   const mid = breedMidLb(br);
   return [
     {
-      question: `How many calories does a ${br.name} need per day?`,
+      question: `How many calories does ${withArticle(br.name)} need per day?`,
       answer: `A neutered adult ${br.name} at ${mid} lb needs about ${kcalPerDayForLb(mid).toLocaleString("en-US")} kcal a day (RER x 1.6). At the breed's range of ${br.minLb}-${br.maxLb} lb that is ${kcalPerDayForLb(br.minLb).toLocaleString("en-US")}-${kcalPerDayForLb(br.maxLb).toLocaleString("en-US")} kcal. Adjust by body condition.`,
     },
     {
@@ -63,7 +63,7 @@ export function breedFaqs(br: Breed): FaqItem[] {
       answer: `Fresh food is a good fit for ${breedPlural(br.name)} when it is complete and balanced (AAFCO) and portioned to their calorie needs. Portion accuracy matters most because ${breedPlural(br.name)} are commonly linked with ${br.risks.map((r) => r.replace(/-/g, " ")).join(" and ")} concerns.`,
     },
     {
-      question: `Can a ${br.name} puppy eat fresh dog food?`,
+      question: `Can ${withArticle(br.name)} puppy eat fresh dog food?`,
       answer: `Yes, if the recipe meets AAFCO's growth or all-life-stages profile (at least ${AAFCO.growth.proteinPer1000} g protein per 1,000 kcal)${br.maxLb >= 70 ? `, including growth of large-size dogs (calcium at or under ${AAFCO.largeBreedGrowthCaMaxDM}% DM)` : ""}.`,
     },
   ];
