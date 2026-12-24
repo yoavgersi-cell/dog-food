@@ -100,7 +100,7 @@ export function Body() {
 
       <H2 id="calories">Why does fat matter so much for calories?</H2>
       <P>
-        Because a gram of fat carries about 8.5 kcal, against about 3.5 kcal for protein or carbohydrate, using the modified Atwater factors standard for pet food. A small change in fat moves a food&apos;s calories a lot.
+        Because a gram of fat carries about 8.5 kcal, against about 3.5 kcal for protein or carbohydrate, using the modified Atwater factors standard for pet food. A small change in fat moves a food&apos;s calories a lot, including added fish oil; see our <A href="/articles/omega-3-for-dogs">omega-3 for dogs</A> guide for EPA and DHA doses.
       </P>
       <P>
         Sundays shows this on its own labels, listing calories per cup by source (<Ext href={SUN_BEEF}>Sundays</Ext>):
