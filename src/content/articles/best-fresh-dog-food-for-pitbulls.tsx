@@ -191,7 +191,7 @@ export function Body() {
         items={[
           <><strong>See your vet first.</strong> Fleas, mites and infections cause itch too; the study notes Staffies have a known predisposition to juvenile-onset demodicosis.</>,
           <><strong>Test food properly.</strong> If your vet suspects a food allergy, a single new protein for about 8 weeks is the only reliable test; see our <A key="e" href="/articles/dog-food-allergy-elimination-diet">elimination diet guide</A>.</>,
-          <><strong>Look at the fat.</strong> Omega-3s (EPA and DHA) from fish oil support the skin barrier; see <A key="f" href="/articles/fat-in-dog-food">fat in dog food</A> and <A key="s" href={dietPath("skin-and-coat")}>skin and coat diets</A>.</>,
+          <><strong>Look at the fat.</strong> Omega-3s (EPA and DHA) from fish oil support the skin barrier; see our <A key="o" href="/articles/omega-3-for-dogs">omega-3 dosing guide</A>, <A key="f" href="/articles/fat-in-dog-food">fat in dog food</A> and <A key="s" href={dietPath("skin-and-coat")}>skin and coat diets</A>.</>,
           <><strong>Keep one food at a time.</strong> Rotating proteins makes a later elimination trial harder; see <A key="a" href={dietPath("allergies")}>diets for dogs with allergies</A>.</>,
         ]}
       />

@@ -67,8 +67,8 @@ until the site owner approves it.**
 - [x] Body condition score: how to tell if your dog is overweight - `body-condition-score-dog` (2026-11-18)
 - [x] Dog food for weight loss: the calorie math that works - `dog-food-for-weight-loss` (2026-11-20)
 - [x] Food allergies in dogs: how an elimination diet works - `dog-food-allergy-elimination-diet` (2026-11-26)
-- [ ] Novel proteins: duck, venison, rabbit and kangaroo compared (blocked: needs fdc.nal.usda.gov)
-- [ ] Omega-3 for dogs: EPA, DHA and fish oil explained (blocked: key sources on mdpi.com / PMC)
+- [ ] Novel proteins: duck, venison, rabbit and kangaroo compared (blocked: needs fdc.nal.usda.gov / api.nal.usda.gov; still blocked 2026-12-24)
+- [x] Omega-3 for dogs: EPA, DHA and fish oil explained - `omega-3-for-dogs` (2026-12-24; sources read via NCBI PMC API)
 - [ ] Calcium and phosphorus: why the ratio matters for puppies
 - [ ] What "human-grade" dog food really means
 - [x] Feeding trials vs "formulated to meet": AAFCO statements decoded - `aafco-statement-feeding-trials-vs-formulated` (2026-12-17)

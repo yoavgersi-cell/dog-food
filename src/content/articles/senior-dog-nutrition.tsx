@@ -153,7 +153,7 @@ export function Body() {
         ]}
       />
       <P>
-        The omega-3 point comes from The Farmer&apos;s Dog&apos;s senior guide (<Ext href={TFD_BEST}>The Farmer&apos;s Dog</Ext>). See <A href={dietPath("joint-health")}>joint-health diets</A> for what to look for on a label.
+        The omega-3 point comes from The Farmer&apos;s Dog&apos;s senior guide (<Ext href={TFD_BEST}>The Farmer&apos;s Dog</Ext>). See <A href={dietPath("joint-health")}>joint-health diets</A> for what to look for on a label, and our <A href="/articles/omega-3-for-dogs">omega-3 guide</A> for what joint studies found and the NRC safe upper limit.
       </P>
 
       <H2 id="how-to-feed">How should you feed a senior dog day to day?</H2>
