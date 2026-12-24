@@ -73,7 +73,7 @@ export function Body() {
 
       <H2 id="step-2">Step 2: Convert calories into grams of fresh food</H2>
       <P>
-        Every complete dog food must state its calorie content, usually as <strong>kcal per kg</strong> (and sometimes per cup or per pack). Not sure where to find it? See <Link href="/articles/how-to-read-a-dog-food-label" className="font-semibold text-[#A16207] hover:underline">how to read a dog food label</Link>. Then:
+        Every complete dog food must state its calorie content, usually as <strong>kcal per kg</strong>{" "}(and sometimes per cup or per pack). Not sure where to find it? See <Link href="/articles/how-to-read-a-dog-food-label" className="font-semibold text-[#A16207] hover:underline">how to read a dog food label</Link>. Then:
         <strong> grams per day = daily kcal / kcal per kg x 1,000</strong>.
       </P>
       <P>
@@ -82,9 +82,9 @@ export function Body() {
       </P>
       <P>
         Pre-portioned subscriptions do this conversion for you: <Link href="/reviews/the-farmers-dog" className="font-semibold text-[#A16207] hover:underline">The Farmer&apos;s Dog</Link>,{" "}
-        <Link href="/reviews/ollie" className="font-semibold text-[#A16207] hover:underline">Ollie</Link> and{" "}
-        <Link href="/reviews/spot-and-tango" className="font-semibold text-[#A16207] hover:underline">Spot &amp; Tango</Link> portion packs to a daily calorie target from your dog&apos;s profile.
-        See <Link href={comparePath("the-farmers-dog-vs-ollie")} className="font-semibold text-[#A16207] hover:underline">The Farmer&apos;s Dog vs Ollie</Link> for how their plans differ.
+        <Link href="/reviews/ollie" className="font-semibold text-[#A16207] hover:underline">Ollie</Link>{" "}and{" "}
+        <Link href="/reviews/spot-and-tango" className="font-semibold text-[#A16207] hover:underline">Spot &amp; Tango</Link>{" "}portion packs to a daily calorie target from your dog&apos;s profile.
+        See <Link href={comparePath("the-farmers-dog-vs-ollie")} className="font-semibold text-[#A16207] hover:underline">The Farmer&apos;s Dog vs Ollie</Link>{" "}for how their plans differ.
       </P>
 
       <H2 id="step-3">Step 3: Adjust with body condition, not the bag</H2>
@@ -98,21 +98,21 @@ export function Body() {
       <H2 id="special-cases">Special cases</H2>
       <ul className="mb-4 list-disc space-y-2 pl-5 text-[16px] leading-[1.7] text-gray-700">
         <li>
-          <strong>Puppies</strong> need about 3x RER until 4 months and 2x RER until adulthood, and a recipe that meets AAFCO&apos;s growth or all-life-stages profile.
+          <strong>Puppies</strong>{" "}need about 3x RER until 4 months and 2x RER until adulthood, and a recipe that meets AAFCO&apos;s growth or all-life-stages profile.
           Large breeds need controlled calcium. See <Link href="/articles/fresh-food-for-puppies" className="font-semibold text-[#A16207] hover:underline">fresh food for puppies</Link>, including large-breed growth rules.
         </li>
         <li>
-          <strong>Seniors</strong> often need fewer calories but not less protein. See <Link href="/articles/senior-dog-nutrition" className="font-semibold text-[#A16207] hover:underline">senior dogs</Link>.
+          <strong>Seniors</strong>{" "}often need fewer calories but not less protein. See <Link href="/articles/senior-dog-nutrition" className="font-semibold text-[#A16207] hover:underline">senior dogs</Link>.
         </li>
         <li>
-          <strong>Weight loss:</strong> feed RER for the <em>target</em> weight and keep protein high. See <Link href="/articles/dog-food-for-weight-loss" className="font-semibold text-[#A16207] hover:underline">fresh food for weight loss</Link>.
+          <strong>Weight loss:</strong>{" "}feed RER for the <em>target</em>{" "}weight and keep protein high. See <Link href="/articles/dog-food-for-weight-loss" className="font-semibold text-[#A16207] hover:underline">fresh food for weight loss</Link>.
         </li>
         <li>
-          <strong>Mixing fresh with kibble:</strong> subtract the fresh calories from the kibble portion, or your dog will gain weight. Weighing up the cost first? See <Link href="/articles/is-fresh-dog-food-worth-it" className="font-semibold text-[#A16207] hover:underline">is fresh dog food worth it?</Link> See <Link href={dietPath("mixed-feeding")} className="font-semibold text-[#A16207] hover:underline">mixed feeding</Link> and{" "}
+          <strong>Mixing fresh with kibble:</strong>{" "}subtract the fresh calories from the kibble portion, or your dog will gain weight. Weighing up the cost first? See <Link href="/articles/is-fresh-dog-food-worth-it" className="font-semibold text-[#A16207] hover:underline">is fresh dog food worth it?</Link>{" "}See <Link href={dietPath("mixed-feeding")} className="font-semibold text-[#A16207] hover:underline">mixed feeding</Link>{" "}and{" "}
           <Link href="/articles/fresh-dog-food-topper-vs-full-meal" className="font-semibold text-[#A16207] hover:underline">fresh toppers</Link>.
         </li>
         <li>
-          <strong>Treats</strong> should stay under about 10% of daily calories.
+          <strong>Treats</strong>{" "}should stay under about 10% of daily calories.
         </li>
       </ul>
 
@@ -136,7 +136,7 @@ export function Body() {
 
       <H2 id="switching">Switching to fresh food</H2>
       <P>
-        Move over about 10 days: 25% fresh for days 1-3, 50% for days 4-6, 75% for days 7-9, then 100%. Keep the total calories the same throughout. Our <Link href="/articles/how-to-switch-dog-to-fresh-food" className="font-semibold text-[#A16207] hover:underline">10-day switching plan</Link> has the gram amounts and what&apos;s normal along the way.
+        Move over about 10 days: 25% fresh for days 1-3, 50% for days 4-6, 75% for days 7-9, then 100%. Keep the total calories the same throughout. Our <Link href="/articles/how-to-switch-dog-to-fresh-food" className="font-semibold text-[#A16207] hover:underline">10-day switching plan</Link>{" "}has the gram amounts and what&apos;s normal along the way.
         More in our <Link href={dietPath("transitioning-to-fresh")} className="font-semibold text-[#A16207] hover:underline">transition guide</Link>, and for a sensitive dog see{" "}
         <Link href={dietPath("sensitive-stomach")} className="font-semibold text-[#A16207] hover:underline">fresh food for sensitive stomachs</Link>.
       </P>

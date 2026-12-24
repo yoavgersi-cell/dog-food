@@ -100,7 +100,7 @@ export function Body() {
       <List
         ordered
         items={[
-          <>Estimate daily calories: 70 x (weight in kg to the power 0.75), times 1.6 for a typical neutered adult. A 25 lb (11.3 kg) dog comes to about {fmt(k25)} kcal. Our <A href="/articles/how-much-fresh-food-to-feed-a-dog">feeding guide</A> covers other life stages.</>,
+          <>Estimate daily calories: 70 x (weight in kg to the power 0.75), times 1.6 for a typical neutered adult. A 25 lb (11.3 kg) dog comes to about {fmt(k25)} kcal. Our <A href="/articles/how-much-fresh-food-to-feed-a-dog">feeding guide</A>{" "}covers other life stages.</>,
           <>Pick the fresh share: 10%, 25%, 50% or 100%. At 25%, that&apos;s {fmt(k25 * 0.25)} kcal of fresh food and {fmt(k25 * 0.75)} kcal of kibble.</>,
           <>Convert to grams: kcal divided by the label&apos;s kcal per kg, times 1,000. At {fmt(FRESH_KCAL_PER_KG)} kcal/kg, {fmt(k25 * 0.25)} kcal of fresh food is about {fmt(grams(k25 * 0.25, FRESH_KCAL_PER_KG))} g.</>,
           <>Cut the kibble by the same calories. At {fmt(KIBBLE_KCAL_PER_KG)} kcal/kg, the remaining {fmt(k25 * 0.75)} kcal is about {fmt(grams(k25 * 0.75, KIBBLE_KCAL_PER_KG))} g, down from {fmt(grams(k25, KIBBLE_KCAL_PER_KG))} g.</>,
@@ -129,7 +129,7 @@ export function Body() {
         Because fresh food is mostly water, so the same volume carries far fewer calories. With our example labels, a gram of kibble has about {(KIBBLE_KCAL_PER_KG / FRESH_KCAL_PER_KG).toFixed(1)} times the calories of a gram of fresh food.
       </P>
       <P>
-        Replace a scoop of kibble with a scoop of fresh food and the bowl looks just as full but holds fewer calories, so your dog ends up underfed. By weight, 100 g of fresh food stands in for only about {fmt(100 * FRESH_KCAL_PER_KG / KIBBLE_KCAL_PER_KG)} g of kibble. Our <A href="/articles/fresh-vs-kibble">fresh vs kibble guide</A> explains the water difference.
+        Replace a scoop of kibble with a scoop of fresh food and the bowl looks just as full but holds fewer calories, so your dog ends up underfed. By weight, 100 g of fresh food stands in for only about {fmt(100 * FRESH_KCAL_PER_KG / KIBBLE_KCAL_PER_KG)} g of kibble. Our <A href="/articles/fresh-vs-kibble">fresh vs kibble guide</A>{" "}explains the water difference.
       </P>
 
       <H2 id="ten-percent">When does the 10% rule apply to a topper?</H2>
@@ -137,7 +137,7 @@ export function Body() {
         When the topper isn&apos;t complete and balanced. The WSAVA says foods labelled for &ldquo;short-term&rdquo;, &ldquo;intermittent&rdquo; or &ldquo;complementary&rdquo; feeding should be &ldquo;a small portion of the diet (10% or less)&rdquo; (<Ext href={WSAVA_SELECT}>WSAVA, 2021</Ext>).
       </P>
       <P>
-        In the US, that&apos;s the AAFCO statement reading &ldquo;for intermittent or supplemental feeding only&rdquo;. Many topper-only products, broths and mix-ins carry it. Our <A href="/articles/how-to-read-a-dog-food-label">label guide</A> shows where to find the statement.
+        In the US, that&apos;s the AAFCO statement reading &ldquo;for intermittent or supplemental feeding only&rdquo;. Many topper-only products, broths and mix-ins carry it. Our <A href="/articles/how-to-read-a-dog-food-label">label guide</A>{" "}shows where to find the statement.
       </P>
       <P>
         The reason is dilution. A complete kibble is formulated to deliver its vitamins and minerals at the calories it was designed to be fed at. Replace part of those calories with an incomplete food and the base delivers proportionally less.
@@ -149,7 +149,7 @@ export function Body() {
         note="Simplified illustration: assumes the topper adds no meaningful vitamins or minerals and total calories stay the same. A complete and balanced topper doesn't dilute the diet in this way."
       />
       <Callout>
-        <strong>The rule of thumb:</strong> if the fresh food says &ldquo;complete and balanced&rdquo; for your dog&apos;s life stage, any split works as long as total calories are right. If it doesn&apos;t, keep it at 10% or less and count it with treats.
+        <strong>The rule of thumb:</strong>{" "}if the fresh food says &ldquo;complete and balanced&rdquo; for your dog&apos;s life stage, any split works as long as total calories are right. If it doesn&apos;t, keep it at 10% or less and count it with treats.
       </Callout>
       <P>
         Treats share the same 10% budget. The WSAVA says treats should be &ldquo;no more than about 10%&rdquo; of a dog&apos;s daily calories (<Ext href={WSAVA_FAQ}>WSAVA</Ext>). An incomplete topper plus a handful of training treats can pass that line quickly.
@@ -223,7 +223,7 @@ export function Body() {
         ]}
       />
       <P>
-        Puppies need extra care with any split, because an incomplete topper dilutes the calcium and phosphorus a growth formula is built around. See <A href="/articles/fresh-food-for-puppies">fresh food for puppies</A>, and our <A href={bestForPath("budget")}>budget guide</A> for the cost side.
+        Puppies need extra care with any split, because an incomplete topper dilutes the calcium and phosphorus a growth formula is built around. See <A href="/articles/fresh-food-for-puppies">fresh food for puppies</A>, and our <A href={bestForPath("budget")}>budget guide</A>{" "}for the cost side.
       </P>
 
       <H2 id="start">How do you start a topper or mixed plan?</H2>
@@ -236,13 +236,13 @@ export function Body() {
 
       <H2 id="brands">Which fresh dog food brands sell topper or mixed plans?</H2>
       <P>
-        Among the seven brands we review, plan menus differ more than recipes do. <A href="/reviews/the-pets-table">The Pets Table</A> sells an explicit topper plan alongside fresh, air-dried and mixed plans.
+        Among the seven brands we review, plan menus differ more than recipes do. <A href="/reviews/the-pets-table">The Pets Table</A>{" "}sells an explicit topper plan alongside fresh, air-dried and mixed plans.
       </P>
       <P>
-        <A href="/reviews/ollie">Ollie</A> mixes fresh and baked food in one subscription, and <A href="/reviews/spot-and-tango">Spot &amp; Tango</A> pairs fresh with its <A href="/articles/unkibble-fresh-dry-dog-food">fresh-dry UnKibble</A>. <A href="/reviews/the-farmers-dog">The Farmer&apos;s Dog</A> is full-meal fresh only, though you can still feed part of a plan and cut the kibble yourself.
+        <A href="/reviews/ollie">Ollie</A>{" "}mixes fresh and baked food in one subscription, and <A href="/reviews/spot-and-tango">Spot &amp; Tango</A>{" "}pairs fresh with its <A href="/articles/unkibble-fresh-dry-dog-food">fresh-dry UnKibble</A>. <A href="/reviews/the-farmers-dog">The Farmer&apos;s Dog</A>{" "}is full-meal fresh only, though you can still feed part of a plan and cut the kibble yourself.
       </P>
       <P>
-        Compare plan menus head to head in <A href="/compare/the-farmers-dog-vs-the-pets-table">The Farmer&apos;s Dog vs The Pets Table</A> and <A href="/compare/ollie-vs-the-pets-table">Ollie vs The Pets Table</A>. Our hubs on <A href={dietPath("fresh-topper")}>fresh toppers</A> and <A href={dietPath("mixed-feeding")}>mixed feeding</A> list the options, and <A href="/articles/is-fresh-dog-food-worth-it">is fresh dog food worth it?</A> covers the cost decision.
+        Compare plan menus head to head in <A href="/compare/the-farmers-dog-vs-the-pets-table">The Farmer&apos;s Dog vs The Pets Table</A>{" "}and <A href="/compare/ollie-vs-the-pets-table">Ollie vs The Pets Table</A>. Our hubs on <A href={dietPath("fresh-topper")}>fresh toppers</A>{" "}and <A href={dietPath("mixed-feeding")}>mixed feeding</A>{" "}list the options, and <A href="/articles/is-fresh-dog-food-worth-it">is fresh dog food worth it?</A>{" "}covers the cost decision.
       </P>
 
       <ArticleBrandCard slug="ollie" />

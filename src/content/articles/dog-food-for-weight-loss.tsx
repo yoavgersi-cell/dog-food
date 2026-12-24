@@ -132,29 +132,29 @@ export function Body() {
         A complete and balanced food that still meets nutrient needs at the reduced calories. APOP notes vets may recommend a therapeutic weight-management diet, especially when substantial restriction is needed (<Ext href={APOP_DOGS}>APOP</Ext>).
       </P>
       <P>
-        Few owners use one: only about one in five owners of overweight pets reported trying a therapeutic weight-loss diet, which APOP calls the primary evidence-based treatment (<Ext href={APOP_2022}>APOP, 2022</Ext>). For everyday food, compare calories per kg and fat per 1,000 kcal; see our <A href="/articles/fat-in-dog-food">fat guide</A> and <A href="/articles/how-much-protein-does-a-dog-need">protein guide</A>.
+        Few owners use one: only about one in five owners of overweight pets reported trying a therapeutic weight-loss diet, which APOP calls the primary evidence-based treatment (<Ext href={APOP_2022}>APOP, 2022</Ext>). For everyday food, compare calories per kg and fat per 1,000 kcal; see our <A href="/articles/fat-in-dog-food">fat guide</A>{" "}and <A href="/articles/how-much-protein-does-a-dog-need">protein guide</A>.
       </P>
       <Callout>
-        <strong>Medical first.</strong> APOP advises a vet exam before any weight-loss plan, to check for pain, arthritis, thyroid disease and medications that change the plan (<Ext href={APOP_DOGS}>APOP</Ext>).
+        <strong>Medical first.</strong>{" "}APOP advises a vet exam before any weight-loss plan, to check for pain, arthritis, thyroid disease and medications that change the plan (<Ext href={APOP_DOGS}>APOP</Ext>).
       </Callout>
 
       <H2 id="measure">How do you measure food so the plan works?</H2>
       <List
         items={[
-          <><strong>Weigh food in grams.</strong> APOP says a digital kitchen scale gives the most consistent portions; scoops and cups vary (<Ext key="a" href={APOP_DOGS}>APOP</Ext>).</>,
-          <><strong>Count every extra.</strong> Treats, chews, table food and pill-pockets stay within 10% of the day&apos;s calories.</>,
-          <><strong>Split meals.</strong> Smaller meals can help with hunger and routine.</>,
-          <><strong>Keep the household consistent.</strong> Everyone follows the same feeding and treat plan.</>,
-          <><strong>Avoid free-feeding.</strong> APOP warns self-feeders work like an all-you-can-eat buffet.</>,
+          <><strong>Weigh food in grams.</strong>{" "}APOP says a digital kitchen scale gives the most consistent portions; scoops and cups vary (<Ext key="a" href={APOP_DOGS}>APOP</Ext>).</>,
+          <><strong>Count every extra.</strong>{" "}Treats, chews, table food and pill-pockets stay within 10% of the day&apos;s calories.</>,
+          <><strong>Split meals.</strong>{" "}Smaller meals can help with hunger and routine.</>,
+          <><strong>Keep the household consistent.</strong>{" "}Everyone follows the same feeding and treat plan.</>,
+          <><strong>Avoid free-feeding.</strong>{" "}APOP warns self-feeders work like an all-you-can-eat buffet.</>,
         ]}
       />
       <P>
-        Pre-portioned fresh plans do the weighing for you; see <A href="/articles/how-much-fresh-food-to-feed-a-dog">how much fresh food to feed</A> and <A href="/articles/fresh-dog-food-topper-vs-full-meal">toppers vs full meals</A>, since toppers add calories too.
+        Pre-portioned fresh plans do the weighing for you; see <A href="/articles/how-much-fresh-food-to-feed-a-dog">how much fresh food to feed</A>{" "}and <A href="/articles/fresh-dog-food-topper-vs-full-meal">toppers vs full meals</A>, since toppers add calories too.
       </P>
 
       <H2 id="track">How do you know if the weight-loss plan is working?</H2>
       <P>
-        Weigh your dog every 2 to 4 weeks on the same scale, at about the same time and before a meal (<Ext href={APOP_CALC}>APOP</Ext>). Check the <A href="/articles/body-condition-score-dog">body condition score</A> as well as the number.
+        Weigh your dog every 2 to 4 weeks on the same scale, at about the same time and before a meal (<Ext href={APOP_CALC}>APOP</Ext>). Check the <A href="/articles/body-condition-score-dog">body condition score</A>{" "}as well as the number.
       </P>
       <P>
         Expect some bumps. In APOP&apos;s 2022 survey, 34% of dog owners who tried reported success, 26% some success, 23% no success and 12% said their dog regained the weight (<Ext href={APOP_2022}>APOP, 2022</Ext>). If progress stalls, review actual intake, portions and activity with your vet before cutting further.
@@ -163,7 +163,7 @@ export function Body() {
       <ArticleBrandCard slug="ollie" />
 
       <P>
-        For food options, see <A href={dietPath("weight-management")}>weight management</A>, <A href={dietPath("low-fat")}>low-fat</A> and <A href={dietPath("lean-muscle")}>lean muscle</A> diets, and our <A href="/">2026 ranking</A>.
+        For food options, see <A href={dietPath("weight-management")}>weight management</A>, <A href={dietPath("low-fat")}>low-fat</A>{" "}and <A href={dietPath("lean-muscle")}>lean muscle</A>{" "}diets, and our <A href="/">2026 ranking</A>.
       </P>
     </>
   );

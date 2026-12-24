@@ -105,12 +105,12 @@ export function Body() {
       <P>
         Look for the words &quot;complete and balanced&quot; plus a life stage that matches your dog. Anything labelled &quot;for intermittent or supplemental feeding only&quot; is a topper or treat, not a full diet.
       </P>
-      <P>The statement also tells you <strong>how</strong> the claim was earned, and the two routes are not equal:</P>
+      <P>The statement also tells you <strong>how</strong>{" "}the claim was earned, and the two routes are not equal:</P>
       <ul className="mb-4 list-disc space-y-2 pl-5 text-[16px] leading-[1.7] text-gray-700">
-        <li><strong>&quot;Formulated to meet the nutrient levels established by the AAFCO Dog Food Nutrient Profiles&quot;</strong> means the recipe was checked on paper (and usually by lab analysis) against the minimums.</li>
-        <li><strong>&quot;Animal feeding tests using AAFCO procedures substantiate…&quot;</strong> means the food was also fed to dogs under a standard protocol. This is the stronger claim.</li>
-        <li><strong>Life stage:</strong> &quot;adult maintenance&quot;, &quot;growth and reproduction&quot; or &quot;all life stages&quot;. Puppies need growth or all life stages.</li>
-        <li><strong>Large-breed puppies</strong> (expected adult weight 70 lb / 32 kg or more) need the extra wording &quot;including growth of large size dogs&quot;, which caps calcium at {AAFCO.largeBreedGrowthCaMaxDM}% DM.</li>
+        <li><strong>&quot;Formulated to meet the nutrient levels established by the AAFCO Dog Food Nutrient Profiles&quot;</strong>{" "}means the recipe was checked on paper (and usually by lab analysis) against the minimums.</li>
+        <li><strong>&quot;Animal feeding tests using AAFCO procedures substantiate…&quot;</strong>{" "}means the food was also fed to dogs under a standard protocol. This is the stronger claim.</li>
+        <li><strong>Life stage:</strong>{" "}&quot;adult maintenance&quot;, &quot;growth and reproduction&quot; or &quot;all life stages&quot;. Puppies need growth or all life stages.</li>
+        <li><strong>Large-breed puppies</strong>{" "}(expected adult weight 70 lb / 32 kg or more) need the extra wording &quot;including growth of large size dogs&quot;, which caps calcium at {AAFCO.largeBreedGrowthCaMaxDM}% DM.</li>
       </ul>
       <P>
         Puppy owners can go straight to <A href="/articles/fresh-food-for-puppies">fresh food for puppies</A>, which covers large-breed growth. For every brand&apos;s statement checked side by side, see <A href="/articles/aafco-statement-feeding-trials-vs-formulated">AAFCO statements decoded</A>.
@@ -142,7 +142,7 @@ export function Body() {
       />
       <P>
         The fresh food looks like it has less than half the protein of the kibble. Once the water is removed it has {(dryMatter(FRESH.protein, FRESH.moisture) - dryMatter(KIBBLE.protein, KIBBLE.moisture)).toFixed(1)} percentage points <em>more</em>.
-        We run this conversion on every brand&apos;s spec sheet, for example <A href="/brands/the-farmers-dog">The Farmer&apos;s Dog</A> and <A href="/brands/we-feed-raw">We Feed Raw</A>.
+        We run this conversion on every brand&apos;s spec sheet, for example <A href="/brands/the-farmers-dog">The Farmer&apos;s Dog</A>{" "}and <A href="/brands/we-feed-raw">We Feed Raw</A>.
       </P>
 
       <H2 id="per-1000-kcal">What does protein per 1,000 kcal tell you that dry matter doesn&apos;t?</H2>
@@ -188,15 +188,15 @@ export function Body() {
 
       <H2 id="ingredient-list">How do you read the ingredient list?</H2>
       <P>
-        Ingredients are listed in descending order by weight <em>before</em> cooking. Fresh meat is about 70% water, so it ranks higher than its protein contribution, while dry ingredients rank lower.
+        Ingredients are listed in descending order by weight <em>before</em>{" "}cooking. Fresh meat is about 70% water, so it ranks higher than its protein contribution, while dry ingredients rank lower.
       </P>
       <ul className="mb-4 list-disc space-y-2 pl-5 text-[16px] leading-[1.7] text-gray-700">
-        <li><strong>Look at the first five ingredients.</strong> They usually make up most of the recipe by weight.</li>
-        <li><strong>Check for named proteins.</strong> &quot;Beef&quot; or &quot;chicken liver&quot; tells you the species; &quot;meat by-products&quot; does not. Labels can still miss ingredients, which matters for allergic dogs; see <A href="/articles/dog-food-allergy-elimination-diet">how an elimination diet works</A>.</li>
+        <li><strong>Look at the first five ingredients.</strong>{" "}They usually make up most of the recipe by weight.</li>
+        <li><strong>Check for named proteins.</strong>{" "}&quot;Beef&quot; or &quot;chicken liver&quot; tells you the species; &quot;meat by-products&quot; does not. Labels can still miss ingredients, which matters for allergic dogs; see <A href="/articles/dog-food-allergy-elimination-diet">how an elimination diet works</A>.</li>
         <li>
-          <strong>Watch for ingredient splitting.</strong> Peas, pea protein and pea fiber listed separately can add up to more than the meat. Legume-heavy recipes are the ones flagged in the FDA&apos;s DCM investigation. See <A href={ingredientPath("peas")}>peas</A>, <A href={ingredientPath("lentils")}>lentils</A> and <A href={dietPath("dcm-concerns")}>DCM concerns</A>, or read <A href="/articles/grain-free-dog-food-and-dcm">what the FDA&apos;s DCM investigation found</A>.
+          <strong>Watch for ingredient splitting.</strong>{" "}Peas, pea protein and pea fiber listed separately can add up to more than the meat. Legume-heavy recipes are the ones flagged in the FDA&apos;s DCM investigation. See <A href={ingredientPath("peas")}>peas</A>, <A href={ingredientPath("lentils")}>lentils</A>{" "}and <A href={dietPath("dcm-concerns")}>DCM concerns</A>, or read <A href="/articles/grain-free-dog-food-and-dcm">what the FDA&apos;s DCM investigation found</A>.
         </li>
-        <li><strong>Find the vitamin and mineral premix.</strong> Near the end of the list in almost every complete fresh recipe. Its absence in a &quot;complete&quot; food is a red flag.</li>
+        <li><strong>Find the vitamin and mineral premix.</strong>{" "}Near the end of the list in almost every complete fresh recipe. Its absence in a &quot;complete&quot; food is a red flag.</li>
       </ul>
 
       <H2 id="carbohydrates">How do you estimate carbohydrates?</H2>
@@ -209,10 +209,10 @@ export function Body() {
 
       <H2 id="human-grade">What does &quot;human-grade&quot; mean on a dog food label?</H2>
       <P>
-        &quot;Human-grade&quot; is only allowed when every ingredient <em>and</em> the finished food are edible for people and are made, stored and transported under human-food rules. A single non-human-grade ingredient or facility disqualifies the claim.
+        &quot;Human-grade&quot; is only allowed when every ingredient <em>and</em>{" "}the finished food are edible for people and are made, stored and transported under human-food rules. A single non-human-grade ingredient or facility disqualifies the claim.
       </P>
       <P>
-        It is a safety and handling standard, not a nutrition score. A human-grade food can still be poorly balanced. See <A href={dietPath("human-grade")}>human-grade dog food</A> for the brands that make the claim.
+        It is a safety and handling standard, not a nutrition score. A human-grade food can still be poorly balanced. See <A href={dietPath("human-grade")}>human-grade dog food</A>{" "}for the brands that make the claim.
       </P>
 
       <H2 id="how-we-use-labels">How do we use labels to score brands?</H2>
@@ -221,8 +221,8 @@ export function Body() {
         The full method is on <A href="/how-we-rank">How We Rank</A>.
       </P>
       <P>
-        To see the method applied, start with <A href={comparePath("the-farmers-dog-vs-ollie")}>The Farmer&apos;s Dog vs Ollie</A> or <A href={comparePath("the-farmers-dog-vs-we-feed-raw")}>The Farmer&apos;s Dog vs We Feed Raw</A>.
-        Once you know your dog&apos;s calorie needs, our guide to <A href="/articles/how-much-fresh-food-to-feed-a-dog">how much fresh food to feed</A> turns the label&apos;s kcal/kg into grams per day.
+        To see the method applied, start with <A href={comparePath("the-farmers-dog-vs-ollie")}>The Farmer&apos;s Dog vs Ollie</A>{" "}or <A href={comparePath("the-farmers-dog-vs-we-feed-raw")}>The Farmer&apos;s Dog vs We Feed Raw</A>.
+        Once you know your dog&apos;s calorie needs, our guide to <A href="/articles/how-much-fresh-food-to-feed-a-dog">how much fresh food to feed</A>{" "}turns the label&apos;s kcal/kg into grams per day.
       </P>
 
       <ArticleBrandCard slug="spot-and-tango" />

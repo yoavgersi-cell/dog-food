@@ -135,7 +135,7 @@ export function Body() {
         note="Ranges across studies in Olivry & Mueller (2017), BMC Veterinary Research."
       />
       <P>
-        So an itchy dog has a real chance of a food allergy, but environmental allergy is often in the mix. That&apos;s why the trial is a diagnostic step your vet plans alongside other causes. See <A href={dietPath("itchy-skin")}>itchy skin</A>, <A href={dietPath("ear-infections")}>ear infections</A> and <A href={dietPath("environmental-allergies")}>environmental allergies</A>. Breeds with frequent skin and ear problems, such as French Bulldogs, are covered in our <A href="/articles/best-fresh-dog-food-for-french-bulldogs">French Bulldog food guide</A> and our <A href="/articles/best-fresh-dog-food-for-pitbulls">pit bull food guide</A>.
+        So an itchy dog has a real chance of a food allergy, but environmental allergy is often in the mix. That&apos;s why the trial is a diagnostic step your vet plans alongside other causes. See <A href={dietPath("itchy-skin")}>itchy skin</A>, <A href={dietPath("ear-infections")}>ear infections</A>{" "}and <A href={dietPath("environmental-allergies")}>environmental allergies</A>. Breeds with frequent skin and ear problems, such as French Bulldogs, are covered in our <A href="/articles/best-fresh-dog-food-for-french-bulldogs">French Bulldog food guide</A>{" "}and our <A href="/articles/best-fresh-dog-food-for-pitbulls">pit bull food guide</A>.
       </P>
 
       <H2 id="common-allergens">Which foods are dogs most often allergic to?</H2>
@@ -188,10 +188,10 @@ export function Body() {
         note="Olivry & Mueller (2018): 17 articles and one abstract; methods were mainly PCR (DNA) or ELISA (protein)."
       />
       <P>
-        A trace of chicken in a &ldquo;duck&rdquo; food can keep an allergic dog itching and wreck eight weeks of effort. That&apos;s why vets often choose a prescription diet or a home-cooked recipe for the trial. Our <A href="/articles/how-to-read-a-dog-food-label">label guide</A> explains what a label can and can&apos;t tell you.
+        A trace of chicken in a &ldquo;duck&rdquo; food can keep an allergic dog itching and wreck eight weeks of effort. That&apos;s why vets often choose a prescription diet or a home-cooked recipe for the trial. Our <A href="/articles/how-to-read-a-dog-food-label">label guide</A>{" "}explains what a label can and can&apos;t tell you.
       </P>
       <Callout>
-        <strong>Home-cooked needs a recipe.</strong> The Farmer&apos;s Dog&apos;s guide notes a trial diet usually pairs one protein with one carbohydrate, and warns it shouldn&apos;t continue long term because of deficiency risk (<Ext href={TFD_ELIM}>The Farmer&apos;s Dog</Ext>). Ask your vet for a balanced recipe if the trial runs longer.
+        <strong>Home-cooked needs a recipe.</strong>{" "}The Farmer&apos;s Dog&apos;s guide notes a trial diet usually pairs one protein with one carbohydrate, and warns it shouldn&apos;t continue long term because of deficiency risk (<Ext href={TFD_ELIM}>The Farmer&apos;s Dog</Ext>). Ask your vet for a balanced recipe if the trial runs longer.
       </Callout>
 
       <H2 id="cut-out">What must you cut out during the trial?</H2>
@@ -215,9 +215,9 @@ export function Body() {
       />
       <List
         items={[
-          <><strong>Brief the whole household.</strong> Tufts suggests a note on the fridge, and warning dog walkers and visitors.</>,
-          <><strong>Block other pets&apos; bowls.</strong> Feed pets apart so your dog can&apos;t steal food.</>,
-          <><strong>Keep a symptom diary.</strong> Rate itch weekly so you can see the trend, not just bad days.</>,
+          <><strong>Brief the whole household.</strong>{" "}Tufts suggests a note on the fridge, and warning dog walkers and visitors.</>,
+          <><strong>Block other pets&apos; bowls.</strong>{" "}Feed pets apart so your dog can&apos;t steal food.</>,
+          <><strong>Keep a symptom diary.</strong>{" "}Rate itch weekly so you can see the trend, not just bad days.</>,
         ]}
       />
 
@@ -235,7 +235,7 @@ export function Body() {
         note="From product names in our November 2026 listings only. A name is not a full ingredient check: read the complete ingredient list, and use a vet-chosen diet for the trial itself."
       />
       <P>
-        Compare more options on <A href={dietPath("novel-protein")}>novel-protein</A>, <A href={dietPath("single-protein")}>single-protein</A> and <A href={dietPath("limited-ingredient")}>limited-ingredient</A> diets, and <A href={comparePath("the-farmers-dog-vs-ollie")}>The Farmer&apos;s Dog vs Ollie</A>.
+        Compare more options on <A href={dietPath("novel-protein")}>novel-protein</A>, <A href={dietPath("single-protein")}>single-protein</A>{" "}and <A href={dietPath("limited-ingredient")}>limited-ingredient</A>{" "}diets, and <A href={comparePath("the-farmers-dog-vs-ollie")}>The Farmer&apos;s Dog vs Ollie</A>.
       </P>
 
       <H2 id="calories">How much should you feed during the trial?</H2>
@@ -249,7 +249,7 @@ export function Body() {
         note="Estimates only; weigh your dog every 2 weeks and adjust. See our feeding guide for converting calories to portions."
       />
       <P>
-        Use our <A href="/articles/how-much-fresh-food-to-feed-a-dog">feeding guide</A> to turn calories into portions, and switch gradually with our <A href="/articles/how-to-switch-dog-to-fresh-food">10-day plan</A>. If the trial diet is home-cooked, check protein per 1,000 kcal too (<A href="/articles/how-much-protein-does-a-dog-need">protein guide</A>).
+        Use our <A href="/articles/how-much-fresh-food-to-feed-a-dog">feeding guide</A>{" "}to turn calories into portions, and switch gradually with our <A href="/articles/how-to-switch-dog-to-fresh-food">10-day plan</A>. If the trial diet is home-cooked, check protein per 1,000 kcal too (<A href="/articles/how-much-protein-does-a-dog-need">protein guide</A>).
       </P>
 
       <H2 id="rechallenge">How do you reintroduce foods after the trial?</H2>
@@ -289,13 +289,13 @@ export function Body() {
         note="Illustrative. Challenges stop early if a flare appears, and a flare adds recovery time before the next one."
       />
       <P>
-        It&apos;s slow, but it ends with a list of safe foods instead of a guess. If you&apos;re choosing a fresh food afterwards, compare recipes in our <A href="/">2026 ranking</A> and see our <A href={dietPath("food-allergies")}>food allergies</A> hub.
+        It&apos;s slow, but it ends with a list of safe foods instead of a guess. If you&apos;re choosing a fresh food afterwards, compare recipes in our <A href="/">2026 ranking</A>{" "}and see our <A href={dietPath("food-allergies")}>food allergies</A>{" "}hub.
       </P>
 
       <ArticleBrandCard slug="the-farmers-dog" />
 
       <P>
-        Considering raw for the long-term diet? Read <A href="/articles/is-raw-dog-food-safe">is raw dog food safe</A> first.
+        Considering raw for the long-term diet? Read <A href="/articles/is-raw-dog-food-safe">is raw dog food safe</A>{" "}first.
       </P>
     </>
   );

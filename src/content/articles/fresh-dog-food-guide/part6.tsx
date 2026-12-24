@@ -30,7 +30,7 @@ export function Part6() {
         ]}
       />
       <P>
-        Our dedicated <A href="/articles/is-fresh-dog-food-worth-it">is fresh dog food worth it?</A> guide works through the same question with the cost math for each dog size.
+        Our dedicated <A href="/articles/is-fresh-dog-food-worth-it">is fresh dog food worth it?</A>{" "}guide works through the same question with the cost math for each dog size.
       </P>
 
       <H2 id="thawed-box">What should you do if a fresh dog food box arrives thawed?</H2>
@@ -49,7 +49,7 @@ export function Part6() {
         ]}
       />
       <Callout>
-        <strong>Handle it like any perishable food.</strong> The FDA&apos;s pet food guidance is to keep food frozen until use, thaw it in the fridge and refrigerate or discard leftovers (<Ext href={SRC.fdaRawStudy}>FDA</Ext>). When in doubt, throw it out and ask for a replacement.
+        <strong>Handle it like any perishable food.</strong>{" "}The FDA&apos;s pet food guidance is to keep food frozen until use, thaw it in the fridge and refrigerate or discard leftovers (<Ext href={SRC.fdaRawStudy}>FDA</Ext>). When in doubt, throw it out and ask for a replacement.
       </Callout>
 
       <H2 id="multiple-dogs">How does fresh dog food work for more than one dog?</H2>
@@ -122,7 +122,7 @@ export function Part6() {
         ]}
       />
       <P>
-        We ask the same questions in every brand review and score the answers in our <A href="/how-we-rank">rubric</A>. Where a brand hasn&apos;t published something yet, our pages say &ldquo;Verifying&rdquo; rather than guessing. Our <A href="/articles/how-to-read-a-dog-food-label">label guide</A> shows where to find most of these answers on the pack.
+        We ask the same questions in every brand review and score the answers in our <A href="/how-we-rank">rubric</A>. Where a brand hasn&apos;t published something yet, our pages say &ldquo;Verifying&rdquo; rather than guessing. Our <A href="/articles/how-to-read-a-dog-food-label">label guide</A>{" "}shows where to find most of these answers on the pack.
       </P>
     </>
   );

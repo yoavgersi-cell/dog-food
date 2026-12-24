@@ -97,7 +97,7 @@ export function Body() {
         ]}
       />
       <P>
-        Our overall ranking uses the same <A href="/how-we-rank">scoring method</A> for every breed. Below we show how the numbers work out for a Frenchie.
+        Our overall ranking uses the same <A href="/how-we-rank">scoring method</A>{" "}for every breed. Below we show how the numbers work out for a Frenchie.
       </P>
 
       <H2 id="calories">How many calories does a French Bulldog need?</H2>
@@ -116,7 +116,7 @@ export function Body() {
         note="Resting energy = 70 x kg^0.75; factors 1.6 (neutered adult), 1.4 (senior), 1.0 at target weight (weight loss). Starting estimates: weigh your dog and adjust."
       />
       <P>
-        Calories don&apos;t scale in a straight line with weight, so a 28 lb Frenchie needs about {Math.round((kcalPerDayForLb(28) / kcalPerDayForLb(16) - 1) * 100)}% more than a 16 lb one, not 75% more. Use our <A href="/articles/how-much-fresh-food-to-feed-a-dog">feeding guide</A> to turn calories into portions.
+        Calories don&apos;t scale in a straight line with weight, so a 28 lb Frenchie needs about {Math.round((kcalPerDayForLb(28) / kcalPerDayForLb(16) - 1) * 100)}% more than a 16 lb one, not 75% more. Use our <A href="/articles/how-much-fresh-food-to-feed-a-dog">feeding guide</A>{" "}to turn calories into portions.
       </P>
 
       <H2 id="health">What health problems should a French Bulldog&apos;s diet account for?</H2>
@@ -138,7 +138,7 @@ export function Body() {
         note="O'Neill et al. (2018), Canine Genetics and Epidemiology. 'Can diet play a part?' is our summary, not a finding of the study."
       />
       <P>
-        Diet can&apos;t change a Frenchie&apos;s airway or skin folds. Where it matters is the gut and, in some dogs, allergic skin and ear disease. Our <A href={dietPath("sensitive-stomach")}>sensitive stomach</A> and <A href={dietPath("itchy-skin")}>itchy skin</A> guides cover those choices.
+        Diet can&apos;t change a Frenchie&apos;s airway or skin folds. Where it matters is the gut and, in some dogs, allergic skin and ear disease. Our <A href={dietPath("sensitive-stomach")}>sensitive stomach</A>{" "}and <A href={dietPath("itchy-skin")}>itchy skin</A>{" "}guides cover those choices.
       </P>
 
       <H2 id="predispositions">Which disorders are French Bulldogs most predisposed to?</H2>
@@ -160,7 +160,7 @@ export function Body() {
         note="O'Neill et al. (2021), Canine Medicine and Genetics: 2016 VetCompass cohort. The French Bulldogs were young (median 1.51 years vs 4.48 for other dogs)."
       />
       <P>
-        The obesity figure is reassuring but comes from young dogs. Weight tends to matter more with age, so check your Frenchie&apos;s <A href="/articles/body-condition-score-dog">body condition score</A> every few weeks.
+        The obesity figure is reassuring but comes from young dogs. Weight tends to matter more with age, so check your Frenchie&apos;s <A href="/articles/body-condition-score-dog">body condition score</A>{" "}every few weeks.
       </P>
 
       <TopProviders
@@ -211,7 +211,7 @@ export function Body() {
         note={`Guaranteed-analysis minimums from each brand's label. AAFCO adult minimums: ${AAFCO.adult.proteinPer1000} g protein, ${AAFCO.adult.fatPer1000} g fat per 1,000 kcal.`}
       />
       <P>
-        Every recipe clears the protein minimum comfortably, so for most Frenchies the deciding factor is fat and calories, not protein. See <A href="/articles/how-much-protein-does-a-dog-need">protein per 1,000 kcal</A> and <A href="/articles/fat-in-dog-food">fat in dog food</A>.
+        Every recipe clears the protein minimum comfortably, so for most Frenchies the deciding factor is fat and calories, not protein. See <A href="/articles/how-much-protein-does-a-dog-need">protein per 1,000 kcal</A>{" "}and <A href="/articles/fat-in-dog-food">fat in dog food</A>.
       </P>
 
       <H2 id="allergies">Can fresh food help a French Bulldog with itchy skin or loose stools?</H2>
@@ -220,14 +220,14 @@ export function Body() {
       </P>
       <List
         items={[
-          <><strong>Ask your vet first.</strong> Ear, skin and gut problems in Frenchies have many causes besides food.</>,
-          <><strong>Run the trial for 8 weeks.</strong> Feed only the vet-chosen diet; no treats or flavored chews.</>,
-          <><strong>Reintroduce foods one at a time.</strong> Watch each for up to 14 days.</>,
-          <><strong>Then pick a fresh recipe without the trigger.</strong> Use the protein table below.</>,
+          <><strong>Ask your vet first.</strong>{" "}Ear, skin and gut problems in Frenchies have many causes besides food.</>,
+          <><strong>Run the trial for 8 weeks.</strong>{" "}Feed only the vet-chosen diet; no treats or flavored chews.</>,
+          <><strong>Reintroduce foods one at a time.</strong>{" "}Watch each for up to 14 days.</>,
+          <><strong>Then pick a fresh recipe without the trigger.</strong>{" "}Use the protein table below.</>,
         ]}
       />
       <P>
-        Our <A href="/articles/dog-food-allergy-elimination-diet">elimination diet guide</A> covers each step. For grain worries, see <A href="/articles/grain-free-dog-food-and-dcm">grain-free food and DCM</A>.
+        Our <A href="/articles/dog-food-allergy-elimination-diet">elimination diet guide</A>{" "}covers each step. For grain worries, see <A href="/articles/grain-free-dog-food-and-dcm">grain-free food and DCM</A>.
       </P>
 
       <H2 id="proteins">Which proteins are most likely to trigger a Frenchie&apos;s food allergy?</H2>
@@ -241,7 +241,7 @@ export function Body() {
         note="Mueller, Olivry & Prélaud (2016), BMC Veterinary Research. Dogs can react to more than one food."
       />
       <P>
-        If your Frenchie reacts to beef or chicken, look for recipes led by turkey, pork or fish. Compare <A href={dietPath("novel-protein")}>novel-protein</A> and <A href={dietPath("single-protein")}>single-protein</A> options, and <A href={comparePath("the-farmers-dog-vs-ollie")}>The Farmer&apos;s Dog vs Ollie</A>.
+        If your Frenchie reacts to beef or chicken, look for recipes led by turkey, pork or fish. Compare <A href={dietPath("novel-protein")}>novel-protein</A>{" "}and <A href={dietPath("single-protein")}>single-protein</A>{" "}options, and <A href={comparePath("the-farmers-dog-vs-ollie")}>The Farmer&apos;s Dog vs Ollie</A>.
       </P>
 
       <H2 id="cost">How much does fresh food cost for a French Bulldog?</H2>
@@ -261,7 +261,7 @@ export function Body() {
         note="From the price bases in our brand data (We Feed Raw plan starting price; Redbarn 5 lb bag one-time price). Other brands quote per meal without calories, so we can't compute a comparable figure."
       />
       <P>
-        For the subscription brands, see our cost breakdowns for <A href="/articles/how-much-does-the-farmers-dog-cost">The Farmer&apos;s Dog</A> and <A href="/articles/how-much-does-ollie-cost">Ollie</A>, or cut cost with a <A href="/articles/fresh-dog-food-topper-vs-full-meal">fresh topper</A>.
+        For the subscription brands, see our cost breakdowns for <A href="/articles/how-much-does-the-farmers-dog-cost">The Farmer&apos;s Dog</A>{" "}and <A href="/articles/how-much-does-ollie-cost">Ollie</A>, or cut cost with a <A href="/articles/fresh-dog-food-topper-vs-full-meal">fresh topper</A>.
       </P>
 
       <H2 id="switch">How do you switch a French Bulldog to fresh food?</H2>
@@ -269,13 +269,13 @@ export function Body() {
         Gradually, over about 10 days, mixing by calories rather than cups. Diarrhoea already affects 7.5% of Frenchies in vet records (<Ext href={VC2018}>O&apos;Neill et al., 2018</Ext>), so a slow switch is worth the patience. Follow our <A href="/articles/how-to-switch-dog-to-fresh-food">10-day plan</A>.
       </P>
       <Callout>
-        <strong>Puppies and seniors:</strong> choose a recipe for growth or all life stages for puppies (see <A href="/articles/fresh-food-for-puppies">fresh food for puppies</A>), and recheck calories for older Frenchies (see <A href="/articles/senior-dog-nutrition">senior dog nutrition</A>).
+        <strong>Puppies and seniors:</strong>{" "}choose a recipe for growth or all life stages for puppies (see <A href="/articles/fresh-food-for-puppies">fresh food for puppies</A>), and recheck calories for older Frenchies (see <A href="/articles/senior-dog-nutrition">senior dog nutrition</A>).
       </Callout>
 
       <ArticleBrandCard slug={TFD.slug} />
 
       <P>
-        See every brand compared on our <A href={bestForPath("french-bulldog")}>French Bulldog hub</A> and in our <A href="/">2026 ranking</A>. Have a bigger dog too? See our <A href="/articles/best-fresh-dog-food-for-german-shepherds">German Shepherd food guide</A>.
+        See every brand compared on our <A href={bestForPath("french-bulldog")}>French Bulldog hub</A>{" "}and in our <A href="/">2026 ranking</A>. Have a bigger dog too? See our <A href="/articles/best-fresh-dog-food-for-german-shepherds">German Shepherd food guide</A>.
       </P>
     </>
   );

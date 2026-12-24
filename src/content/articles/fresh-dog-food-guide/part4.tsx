@@ -52,7 +52,7 @@ export function Part4() {
         Our full analysis is in <A href="/articles/is-raw-dog-food-safe">is raw dog food safe?</A>
       </P>
       <Callout>
-        <strong>Who should avoid raw food in the home:</strong> households with small children, older adults, pregnant people or anyone with a weakened immune system, as the WSAVA lists. Puppies too, because an unbalanced diet can cause skeletal problems in growing dogs.
+        <strong>Who should avoid raw food in the home:</strong>{" "}households with small children, older adults, pregnant people or anyone with a weakened immune system, as the WSAVA lists. Puppies too, because an unbalanced diet can cause skeletal problems in growing dogs.
       </Callout>
 
       <H2 id="bird-flu">Can raw dog food carry bird flu?</H2>
@@ -83,7 +83,7 @@ export function Part4() {
       />
       <P>
         The FDA describes non-hereditary DCM as a complex condition that may involve genetics, underlying illness and diet, and says some dogs fully or partially recovered with a diet change and veterinary care (<Ext href={SRC.fdaDcmQa}>FDA Q&amp;A</Ext>).
-        Signs to watch for are decreased energy, coughing, difficulty breathing and collapse. Our <A href="/articles/grain-free-dog-food-and-dcm">grain-free and DCM guide</A> covers what to do, and the <A href={dietPath("dcm-concerns")}>DCM concerns page</A> lists the ingredients involved.
+        Signs to watch for are decreased energy, coughing, difficulty breathing and collapse. Our <A href="/articles/grain-free-dog-food-and-dcm">grain-free and DCM guide</A>{" "}covers what to do, and the <A href={dietPath("dcm-concerns")}>DCM concerns page</A>{" "}lists the ingredients involved.
       </P>
 
       <H2 id="storage">How long does fresh dog food last?</H2>
@@ -123,7 +123,7 @@ export function Part4() {
         note="Freeze-drying statement from the WSAVA raw diet toolkit; canning as a virus-inactivating step from the FDA's H5N1 update."
       />
       <P>
-        If you want fresh-style food without the freezer, look for a cooked shelf-stable format: baked, <A href="/articles/unkibble-fresh-dry-dog-food">fresh-dry (UnKibble-style)</A> or canned. If a freeze-dried or air-dried product is raw, treat it with raw-meat hygiene. See <A href={dietPath("freeze-dried")}>freeze-dried</A>, <A href={dietPath("air-dried")}>air-dried</A> and <A href="/articles/fresh-vs-kibble">fresh vs kibble</A>.
+        If you want fresh-style food without the freezer, look for a cooked shelf-stable format: baked, <A href="/articles/unkibble-fresh-dry-dog-food">fresh-dry (UnKibble-style)</A>{" "}or canned. If a freeze-dried or air-dried product is raw, treat it with raw-meat hygiene. See <A href={dietPath("freeze-dried")}>freeze-dried</A>, <A href={dietPath("air-dried")}>air-dried</A>{" "}and <A href="/articles/fresh-vs-kibble">fresh vs kibble</A>.
       </P>
 
       <H2 id="vs-canned">How is fresh dog food different from canned wet food?</H2>
@@ -200,7 +200,7 @@ export function Part4() {
         ]}
       />
       <P>
-        Our brand reviews answer most of these for each brand, and our <A href="/">2026 ranking</A> scores all seven with a <A href="/how-we-rank">published method</A>. For specific dogs, start with our guides to <A href={bestForPath("picky-eater")}>picky eaters</A>, <A href={bestForPath("puppy")}>puppies</A> and <A href={bestForPath("senior-dog")}>senior dogs</A>, or browse ingredients like <A href={ingredientPath("peas")}>peas</A>.
+        Our brand reviews answer most of these for each brand, and our <A href="/">2026 ranking</A>{" "}scores all seven with a <A href="/how-we-rank">published method</A>. For specific dogs, start with our guides to <A href={bestForPath("picky-eater")}>picky eaters</A>, <A href={bestForPath("puppy")}>puppies</A>{" "}and <A href={bestForPath("senior-dog")}>senior dogs</A>, or browse ingredients like <A href={ingredientPath("peas")}>peas</A>.
       </P>
 
       <H2 id="method">How did we research this guide?</H2>

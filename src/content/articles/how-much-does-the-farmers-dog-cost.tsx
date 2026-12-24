@@ -126,7 +126,7 @@ export function Body() {
         More than for an adult of the same size, because growing dogs need more calories. Petful&apos;s testing found about $4 to $11 a day for small-breed puppies, with medium puppies reaching $18.54 a day at peak growth, before prices settle toward adult levels at around 6 to 8 months (<Ext href={PETFUL}>Petful</Ext>).
       </P>
       <P>
-        The brand says its fresh recipes suit all life stages, from puppies to seniors (<Ext href={TFD_FAQ}>The Farmer&apos;s Dog FAQ</Ext>). See <A href="/articles/fresh-food-for-puppies">fresh food for puppies</A> for growth calories.
+        The brand says its fresh recipes suit all life stages, from puppies to seniors (<Ext href={TFD_FAQ}>The Farmer&apos;s Dog FAQ</Ext>). See <A href="/articles/fresh-food-for-puppies">fresh food for puppies</A>{" "}for growth calories.
       </P>
 
       <H2 id="billing">How is The Farmer&apos;s Dog billed?</H2>
@@ -134,7 +134,7 @@ export function Body() {
         Per shipment, not per calendar month. Plans start at about $2 a day, deliveries cover 1 week to 2 months of food, and shipping is free; you can change, delay or cancel online (<Ext href={TFD_FAQ}>The Farmer&apos;s Dog FAQ</Ext>).
       </P>
       <Callout>
-        <strong>Why a charge can look high:</strong> a small dog&apos;s box can hold weeks of food, so one charge may cover more than a month. Divide by the days of food in the box to see your real daily cost.
+        <strong>Why a charge can look high:</strong>{" "}a small dog&apos;s box can hold weeks of food, so one charge may cover more than a month. Divide by the days of food in the box to see your real daily cost.
       </Callout>
 
       <ArticleBrandCard slug="the-farmers-dog" />
@@ -155,28 +155,28 @@ export function Body() {
         note="Read from each brand's own pages on November 13, 2026. Starting prices are for the smallest dogs; your quote depends on your dog."
       />
       <P>
-        For head-to-head detail, see <A href={comparePath("the-farmers-dog-vs-ollie")}>The Farmer&apos;s Dog vs Ollie</A>, <A href={comparePath("the-farmers-dog-vs-spot-and-tango")}>vs Spot &amp; Tango</A> and <A href={comparePath("the-farmers-dog-vs-the-pets-table")}>vs The Pets Table</A>.
+        For head-to-head detail, see <A href={comparePath("the-farmers-dog-vs-ollie")}>The Farmer&apos;s Dog vs Ollie</A>, <A href={comparePath("the-farmers-dog-vs-spot-and-tango")}>vs Spot &amp; Tango</A>{" "}and <A href={comparePath("the-farmers-dog-vs-the-pets-table")}>vs The Pets Table</A>.
       </P>
 
       <H2 id="save">How can you make The Farmer&apos;s Dog cheaper?</H2>
       <List
         items={[
-          <><strong>Use the first-box discount.</strong> The brand&apos;s site advertised 50% off the first box when we checked; Petful saw the same discount on Walmart.com.</>,
-          <><strong>Feed it as a topper.</strong> Replace about 25% of your dog&apos;s calories with fresh food and the fresh bill drops to about a quarter. See <A key="t" href="/articles/fresh-dog-food-topper-vs-full-meal">topper vs full fresh</A>.</>,
-          <><strong>Consider Instant Fresh.</strong> It&apos;s the brand&apos;s shelf-stable, add-water line for adult and senior dogs (<Ext key="w" href={TFD_FAQ}>The Farmer&apos;s Dog FAQ</Ext>); we&apos;ve found it listed at Walmart. Compare its cost per day with your fresh quote before switching.</>,
-          <><strong>Keep portions exact.</strong> The plan is priced to your dog&apos;s calories, so an overweight dog brought to a healthy weight may need a smaller plan.</>,
+          <><strong>Use the first-box discount.</strong>{" "}The brand&apos;s site advertised 50% off the first box when we checked; Petful saw the same discount on Walmart.com.</>,
+          <><strong>Feed it as a topper.</strong>{" "}Replace about 25% of your dog&apos;s calories with fresh food and the fresh bill drops to about a quarter. See <A key="t" href="/articles/fresh-dog-food-topper-vs-full-meal">topper vs full fresh</A>.</>,
+          <><strong>Consider Instant Fresh.</strong>{" "}It&apos;s the brand&apos;s shelf-stable, add-water line for adult and senior dogs (<Ext key="w" href={TFD_FAQ}>The Farmer&apos;s Dog FAQ</Ext>); we&apos;ve found it listed at Walmart. Compare its cost per day with your fresh quote before switching.</>,
+          <><strong>Keep portions exact.</strong>{" "}The plan is priced to your dog&apos;s calories, so an overweight dog brought to a healthy weight may need a smaller plan.</>,
         ]}
       />
 
       <H2 id="worth-it">Is The Farmer&apos;s Dog worth the price?</H2>
       <P>
-        For small dogs, picky eaters and owners who want exact portions, usually yes: it&apos;s our top-ranked brand at 9.7/10. For a large dog on a budget, a topper or a cheaper format may make more sense. Read our full <A href="/reviews/the-farmers-dog">The Farmer&apos;s Dog review</A> and <A href="/articles/is-fresh-dog-food-worth-it">is fresh dog food worth it?</A>
+        For small dogs, picky eaters and owners who want exact portions, usually yes: it&apos;s our top-ranked brand at 9.7/10. For a large dog on a budget, a topper or a cheaper format may make more sense. Read our full <A href="/reviews/the-farmers-dog">The Farmer&apos;s Dog review</A>{" "}and <A href="/articles/is-fresh-dog-food-worth-it">is fresh dog food worth it?</A>
       </P>
 
       <ArticleBrandCard slug="spot-and-tango" />
 
       <P>
-        See every brand ranked in our <A href="/">2026 ranking</A>, or the <A href="/brands/the-farmers-dog">recipes and nutrition</A> behind The Farmer&apos;s Dog.
+        See every brand ranked in our <A href="/">2026 ranking</A>, or the <A href="/brands/the-farmers-dog">recipes and nutrition</A>{" "}behind The Farmer&apos;s Dog.
       </P>
     </>
   );

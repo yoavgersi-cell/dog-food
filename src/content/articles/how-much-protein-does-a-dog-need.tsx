@@ -95,7 +95,7 @@ export function Body() {
         note="Dry-matter percentages assume a food with 4,000 kcal per kg of dry matter; the per-1,000 kcal figure works for any food."
       />
       <P>
-        These are floors, not targets. Most complete foods supply more, and our <A href="/how-we-rank">ranking rubric</A> scores protein per 1,000 kcal against these minimums. See the label rules in <A href="/articles/how-to-read-a-dog-food-label">how to read a dog food label</A>.
+        These are floors, not targets. Most complete foods supply more, and our <A href="/how-we-rank">ranking rubric</A>{" "}scores protein per 1,000 kcal against these minimums. See the label rules in <A href="/articles/how-to-read-a-dog-food-label">how to read a dog food label</A>.
       </P>
 
       <H2 id="why-per-1000">Why measure protein per 1,000 kcal?</H2>
@@ -160,7 +160,7 @@ export function Body() {
         note={`Read from the brands' recipe pages, November 12, 2026. Sundays kcal/kg calculated from its stated kcal per cup and cup weight. AAFCO minimums: ${AAFCO.adult.proteinPer1000} g (adult), ${AAFCO.growth.proteinPer1000} g (growth).`}
       />
       <P>
-        Guaranteed analysis is a minimum, so the true figure can be higher. For more options, see <A href={dietPath("high-protein")}>high-protein dog food</A> and our <A href="/articles/unkibble-fresh-dry-dog-food">UnKibble review</A>.
+        Guaranteed analysis is a minimum, so the true figure can be higher. For more options, see <A href={dietPath("high-protein")}>high-protein dog food</A>{" "}and our <A href="/articles/unkibble-fresh-dry-dog-food">UnKibble review</A>.
       </P>
 
       <H2 id="seniors">Do senior dogs need less protein?</H2>
@@ -168,10 +168,10 @@ export function Body() {
         Not as a rule. Seniors often need fewer calories, so protein per 1,000 kcal matters more: a smaller portion still has to cover the same protein. Cut protein only if your vet advises it for a condition such as kidney disease.
       </P>
       <Callout>
-        <strong>Check muscle, not just the scale.</strong> The WSAVA asks vets to record a muscle condition score alongside body condition, noting that muscle loss is greater in sick dogs and that spotting &ldquo;mild muscle wasting&rdquo; early helps (<Ext href={WSAVA_ASSESS}>WSAVA, 2011</Ext>). Ask for it at your dog&apos;s next check-up.
+        <strong>Check muscle, not just the scale.</strong>{" "}The WSAVA asks vets to record a muscle condition score alongside body condition, noting that muscle loss is greater in sick dogs and that spotting &ldquo;mild muscle wasting&rdquo; early helps (<Ext href={WSAVA_ASSESS}>WSAVA, 2011</Ext>). Ask for it at your dog&apos;s next check-up.
       </Callout>
       <P>
-        Our <A href="/articles/senior-dog-nutrition">senior dog nutrition guide</A> covers calories and joints, and our <A href={bestForPath("senior-dog")}>senior dog picks</A> list lower-calorie, higher-protein options.
+        Our <A href="/articles/senior-dog-nutrition">senior dog nutrition guide</A>{" "}covers calories and joints, and our <A href={bestForPath("senior-dog")}>senior dog picks</A>{" "}list lower-calorie, higher-protein options.
       </P>
 
       <H2 id="too-much">Can a dog eat too much protein?</H2>
@@ -182,7 +182,7 @@ export function Body() {
       <ArticleBrandCard slug="we-feed-raw" />
 
       <P>
-        Compare brands on protein, price and format in our <A href="/">2026 ranking</A>, or see <A href="/articles/fresh-vs-kibble">fresh vs kibble</A> for how processing differs.
+        Compare brands on protein, price and format in our <A href="/">2026 ranking</A>, or see <A href="/articles/fresh-vs-kibble">fresh vs kibble</A>{" "}for how processing differs.
       </P>
     </>
   );

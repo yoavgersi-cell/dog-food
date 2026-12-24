@@ -97,7 +97,7 @@ export function Body() {
         note="A half plan still needs another food for the other half of each meal, so the real saving is smaller than this column."
       />
       <P>
-        Notice the large-dog half plan: $41 a week against $69 for a full plan, the biggest gap of the three. For big dogs on a budget, mixing is where Ollie makes the most sense. Our <A href="/articles/fresh-dog-food-topper-vs-full-meal">topper vs full fresh guide</A> shows how to split the calories.
+        Notice the large-dog half plan: $41 a week against $69 for a full plan, the biggest gap of the three. For big dogs on a budget, mixing is where Ollie makes the most sense. Our <A href="/articles/fresh-dog-food-topper-vs-full-meal">topper vs full fresh guide</A>{" "}shows how to split the calories.
       </P>
 
       <H2 id="per-day">How much is Ollie per day and per meal?</H2>
@@ -105,7 +105,7 @@ export function Body() {
         Ollie says its plans start from $1.57 per meal on a full plan and $1.00 on a half plan, start under $4 a day for small dogs, and average around $8 a day for full plans for larger dogs (<Ext href={OLLIE_COST}>Ollie</Ext>).
       </P>
       <Callout>
-        <strong>Starting price, not your price.</strong> These figures are entry points by size band. A very active 50 lb dog and a lazy 50 lb senior get different quotes, so run Ollie&apos;s quiz for your dog before budgeting.
+        <strong>Starting price, not your price.</strong>{" "}These figures are entry points by size band. A very active 50 lb dog and a lazy 50 lb senior get different quotes, so run Ollie&apos;s quiz for your dog before budgeting.
       </Callout>
 
       <ArticleBrandCard slug="ollie" />
@@ -125,7 +125,7 @@ export function Body() {
         note="Weight bands differ between the two sources. See our full breakdown of The Farmer's Dog cost for week and month figures."
       />
       <P>
-        For the full picture, read <A href="/articles/how-much-does-the-farmers-dog-cost">how much The Farmer&apos;s Dog costs</A> and our head-to-head <A href={comparePath("the-farmers-dog-vs-ollie")}>The Farmer&apos;s Dog vs Ollie</A>.
+        For the full picture, read <A href="/articles/how-much-does-the-farmers-dog-cost">how much The Farmer&apos;s Dog costs</A>{" "}and our head-to-head <A href={comparePath("the-farmers-dog-vs-ollie")}>The Farmer&apos;s Dog vs Ollie</A>.
       </P>
 
       <H2 id="vs-kibble-raw">How does Ollie&apos;s cost compare with kibble and raw food?</H2>
@@ -143,14 +143,14 @@ export function Body() {
         note="Ranges as published by Ollie (a fresh food seller), May 2025. Your own costs depend on your dog's calories and the products you choose."
       />
       <P>
-        Ollie&apos;s price also covers things you&apos;d otherwise do yourself: portions set to your dog&apos;s calories, an app to change deliveries and plans, and what it calls Health Screenings, check-ins on stool quality and weight progress (<Ext href={OLLIE_COST}>Ollie</Ext>). If you&apos;re weighing raw instead, read <A href="/articles/is-raw-dog-food-safe">is raw dog food safe?</A> first.
+        Ollie&apos;s price also covers things you&apos;d otherwise do yourself: portions set to your dog&apos;s calories, an app to change deliveries and plans, and what it calls Health Screenings, check-ins on stool quality and weight progress (<Ext href={OLLIE_COST}>Ollie</Ext>). If you&apos;re weighing raw instead, read <A href="/articles/is-raw-dog-food-safe">is raw dog food safe?</A>{" "}first.
       </P>
 
       <H2 id="cheaper">How can you make Ollie cheaper?</H2>
       <List
         items={[
-          <><strong>Use a half plan or mix in baked food.</strong> Ollie lets you combine fresh with its baked line in one plan; the baked food also sells at Petco.com, where a 2 lb bag was listed at {fmtPrice(BAKED_2LB.price)} in our November 2026 check.</>,
-          <><strong>Keep your dog lean.</strong> Plans are priced to your dog&apos;s calories, so a dog at a healthy weight needs a smaller plan.</>,
+          <><strong>Use a half plan or mix in baked food.</strong>{" "}Ollie lets you combine fresh with its baked line in one plan; the baked food also sells at Petco.com, where a 2 lb bag was listed at {fmtPrice(BAKED_2LB.price)} in our November 2026 check.</>,
+          <><strong>Keep your dog lean.</strong>{" "}Plans are priced to your dog&apos;s calories, so a dog at a healthy weight needs a smaller plan.</>,
         ]}
       />
 
@@ -159,7 +159,7 @@ export function Body() {
         For owners who want fresh food with flexibility, usually yes: Ollie scores 9.4/10 in our ranking, second only to The Farmer&apos;s Dog, and its half and mixed plans make it the easier fresh brand to fit a budget. Ollie lists beef, chicken, turkey, pork and lamb recipes (<Ext href={OLLIE_COST}>Ollie</Ext>).
       </P>
       <P>
-        Read our full <A href="/reviews/ollie">Ollie review</A>, the <A href="/brands/ollie">recipes and nutrition</A> behind it, or <A href="/articles/is-fresh-dog-food-worth-it">is fresh dog food worth it?</A>
+        Read our full <A href="/reviews/ollie">Ollie review</A>, the <A href="/brands/ollie">recipes and nutrition</A>{" "}behind it, or <A href="/articles/is-fresh-dog-food-worth-it">is fresh dog food worth it?</A>
       </P>
 
       <ArticleBrandCard slug="the-farmers-dog" />

@@ -100,7 +100,7 @@ export function Body() {
 
       <H2 id="calories">Why does fat matter so much for calories?</H2>
       <P>
-        Because a gram of fat carries about 8.5 kcal, against about 3.5 kcal for protein or carbohydrate, using the modified Atwater factors standard for pet food. A small change in fat moves a food&apos;s calories a lot, including added fish oil; see our <A href="/articles/omega-3-for-dogs">omega-3 for dogs</A> guide for EPA and DHA doses.
+        Because a gram of fat carries about 8.5 kcal, against about 3.5 kcal for protein or carbohydrate, using the modified Atwater factors standard for pet food. A small change in fat moves a food&apos;s calories a lot, including added fish oil; see our <A href="/articles/omega-3-for-dogs">omega-3 for dogs</A>{" "}guide for EPA and DHA doses.
       </P>
       <P>
         Sundays shows this on its own labels, listing calories per cup by source (<Ext href={SUN_BEEF}>Sundays</Ext>):
@@ -123,7 +123,7 @@ export function Body() {
 
       <H2 id="per-1000">How do you compare fat between foods?</H2>
       <P>
-        Convert the label to grams per 1,000 kcal: fat % x 10,000 / kcal per kg. That removes the effect of water, so fresh, dried and kibble foods compare fairly. Our <A href="/articles/how-to-read-a-dog-food-label">label guide</A> covers the method, and <A href="/articles/how-much-protein-does-a-dog-need">protein per 1,000 kcal</A> uses the same formula.
+        Convert the label to grams per 1,000 kcal: fat % x 10,000 / kcal per kg. That removes the effect of water, so fresh, dried and kibble foods compare fairly. Our <A href="/articles/how-to-read-a-dog-food-label">label guide</A>{" "}covers the method, and <A href="/articles/how-much-protein-does-a-dog-need">protein per 1,000 kcal</A>{" "}uses the same formula.
       </P>
 
       <H2 id="real-foods">How much fat is in real dog foods?</H2>
@@ -147,26 +147,26 @@ export function Body() {
 
       <H2 id="too-much">When is fat too much for a dog?</H2>
       <P>
-        When it adds calories your dog doesn&apos;t burn. Overfeeding is already the norm: 59% of dogs were classified as overweight or obese in the 2022 APOP survey (<Ext href={APOP_2022}>APOP</Ext>). Rich food makes small portion errors costlier; use a <A href="/articles/body-condition-score-dog">body condition score</A> check to see where your dog stands.
+        When it adds calories your dog doesn&apos;t burn. Overfeeding is already the norm: 59% of dogs were classified as overweight or obese in the 2022 APOP survey (<Ext href={APOP_2022}>APOP</Ext>). Rich food makes small portion errors costlier; use a <A href="/articles/body-condition-score-dog">body condition score</A>{" "}check to see where your dog stands.
       </P>
       <P>
         For a 50 lb adult on about {fmt(k50)} kcal a day, a scoop just 10% too big adds about {fmt(k50 * 0.1)} kcal daily. The WSAVA notes real needs vary by up to 50% either side of formula estimates, and advises adjusting every 2 weeks at first (<Ext href={WSAVA_FAQ}>WSAVA</Ext>).
       </P>
       <Callout>
-        <strong>Medical conditions are different.</strong> If your dog has had pancreatitis or has another condition affecting fat digestion, your vet will set a fat limit. Follow it, and don&apos;t switch away from a prescribed diet without your vet.
+        <strong>Medical conditions are different.</strong>{" "}If your dog has had pancreatitis or has another condition affecting fat digestion, your vet will set a fat limit. Follow it, and don&apos;t switch away from a prescribed diet without your vet.
       </Callout>
 
       <H2 id="lower-fat">How do you lower the fat in your dog&apos;s diet?</H2>
       <List
         items={[
-          <><strong>Pick a leaner recipe in the same brand.</strong> Compare fat per 1,000 kcal; poultry and fish recipes were leaner than beef in the foods above.</>,
-          <><strong>Measure every meal.</strong> Use the brand&apos;s scoop or a kitchen scale; see <A key="h" href="/articles/how-much-fresh-food-to-feed-a-dog">how much to feed</A>.</>,
-          <><strong>Count treats and toppers.</strong> The WSAVA says treats should stay under about 10% of daily calories (<Ext key="w" href={WSAVA_FAQ}>WSAVA</Ext>).</>,
-          <><strong>Skip fatty table scraps.</strong> Fatty leftovers are the easiest way to add fat and calories without noticing.</>,
+          <><strong>Pick a leaner recipe in the same brand.</strong>{" "}Compare fat per 1,000 kcal; poultry and fish recipes were leaner than beef in the foods above.</>,
+          <><strong>Measure every meal.</strong>{" "}Use the brand&apos;s scoop or a kitchen scale; see <A key="h" href="/articles/how-much-fresh-food-to-feed-a-dog">how much to feed</A>.</>,
+          <><strong>Count treats and toppers.</strong>{" "}The WSAVA says treats should stay under about 10% of daily calories (<Ext key="w" href={WSAVA_FAQ}>WSAVA</Ext>).</>,
+          <><strong>Skip fatty table scraps.</strong>{" "}Fatty leftovers are the easiest way to add fat and calories without noticing.</>,
         ]}
       />
       <P>
-        For weight goals, see <A href="/articles/dog-food-for-weight-loss">weight management</A> and our <A href="/articles/senior-dog-nutrition">senior dog guide</A>, as older dogs often need fewer calories.
+        For weight goals, see <A href="/articles/dog-food-for-weight-loss">weight management</A>{" "}and our <A href="/articles/senior-dog-nutrition">senior dog guide</A>, as older dogs often need fewer calories.
       </P>
 
       <ArticleBrandCard slug="the-farmers-dog" />

@@ -101,7 +101,7 @@ export function Body() {
         note="Sources: Fox et al. (2026); Hielm-Björkman et al. (2012). Green-lipped mussel is another marine source."
       />
       <P>
-        Fat is calorie-dense: at the 8.5 kcal per gram used on pet food labels, 5 g of any oil adds about {fmt(5 * FAT_KCAL_PER_G)} kcal. See <A href="/articles/fat-in-dog-food">fat in dog food</A> for how that fits a daily budget.
+        Fat is calorie-dense: at the 8.5 kcal per gram used on pet food labels, 5 g of any oil adds about {fmt(5 * FAT_KCAL_PER_G)} kcal. See <A href="/articles/fat-in-dog-food">fat in dog food</A>{" "}for how that fits a daily budget.
       </P>
 
       <H2 id="need">Do dogs need omega-3 in their food?</H2>
@@ -120,7 +120,7 @@ export function Body() {
         note="All as quoted by Fox, Imai et al. (2026). BW^0.75 is metabolic body weight: kg raised to the power 0.75."
       />
       <P>
-        Puppies are different: DHA matters during development, which is why FEDIAF sets a growth minimum. See <A href="/articles/fresh-food-for-puppies">fresh food for puppies</A> and the <A href={bestForPath("large-breed-puppy")}>large-breed puppy hub</A>.
+        Puppies are different: DHA matters during development, which is why FEDIAF sets a growth minimum. See <A href="/articles/fresh-food-for-puppies">fresh food for puppies</A>{" "}and the <A href={bestForPath("large-breed-puppy")}>large-breed puppy hub</A>.
       </P>
 
       <H2 id="dose">How much fish oil can a dog safely have?</H2>
@@ -159,7 +159,7 @@ export function Body() {
         note="Our calculation: daily mg divided by calories from our calculator (1.6 x resting energy for a neutered adult). An active dog eats more food, so the same mg/kg^0.75 is fewer mg per 1,000 kcal."
       />
       <P>
-        Our <A href="/articles/how-much-protein-does-a-dog-need">protein per 1,000 kcal guide</A> uses the same method for protein.
+        Our <A href="/articles/how-much-protein-does-a-dog-need">protein per 1,000 kcal guide</A>{" "}uses the same method for protein.
       </P>
 
       <H2 id="skin">Does fish oil help dogs with itchy skin?</H2>
@@ -168,9 +168,9 @@ export function Body() {
       </P>
       <List
         items={[
-          <><strong>Coat quality:</strong> fatty acids in supplements or enriched diets can improve coat gloss and skin lipids, according to the same guidelines.</>,
-          <><strong>No best formula:</strong> the guidelines found no evidence that any one combination, dose or ratio works better; enriched diets usually supply more than supplements.</>,
-          <><strong>Rule out food allergy properly:</strong> follow our <A key="e" href="/articles/dog-food-allergy-elimination-diet">elimination diet guide</A>, and see <A key="s" href={dietPath("skin-and-coat")}>skin and coat diets</A>.</>,
+          <><strong>Coat quality:</strong>{" "}fatty acids in supplements or enriched diets can improve coat gloss and skin lipids, according to the same guidelines.</>,
+          <><strong>No best formula:</strong>{" "}the guidelines found no evidence that any one combination, dose or ratio works better; enriched diets usually supply more than supplements.</>,
+          <><strong>Rule out food allergy properly:</strong>{" "}follow our <A key="e" href="/articles/dog-food-allergy-elimination-diet">elimination diet guide</A>, and see <A key="s" href={dietPath("skin-and-coat")}>skin and coat diets</A>.</>,
         ]}
       />
 
@@ -191,7 +191,7 @@ export function Body() {
         note="Carlisle et al. was open-label with no placebo group and was funded by the supplement maker; pain gains were mainly in small and medium dogs."
       />
       <P>
-        The 2012 authors suggest fish oil as one part of multimodal pain relief, especially for dogs that can&apos;t take anti-inflammatory drugs. Keeping a dog lean has better support; see <A href={dietPath("joint-health")}>joint health diets</A> and our <A href="/articles/body-condition-score-dog">body condition guide</A>.
+        The 2012 authors suggest fish oil as one part of multimodal pain relief, especially for dogs that can&apos;t take anti-inflammatory drugs. Keeping a dog lean has better support; see <A href={dietPath("joint-health")}>joint health diets</A>{" "}and our <A href="/articles/body-condition-score-dog">body condition guide</A>.
       </P>
 
       <H2 id="too-much">Can a dog get too much omega-3?</H2>
@@ -218,9 +218,9 @@ export function Body() {
       </P>
       <List
         items={[
-          <><strong>Format matters, but data is thin.</strong> The study tested room-temperature kibble, not frozen or freeze-dried food; ask brands how they protect added oils. See <A key="z" href="/articles/freeze-dried-vs-air-dried-vs-fresh-frozen-dog-food">freeze-dried vs air-dried vs fresh-frozen</A>.</>,
-          <><strong>Antioxidants matter.</strong> Look for mixed tocopherols (<A key="v" href={ingredientPath("vitamin-e")}>vitamin E</A>) near the oil on the ingredient list.</>,
-          <><strong>Supplements are oils too.</strong> The same oxidation applies once a bottle is opened, so keep it closed and cool.</>,
+          <><strong>Format matters, but data is thin.</strong>{" "}The study tested room-temperature kibble, not frozen or freeze-dried food; ask brands how they protect added oils. See <A key="z" href="/articles/freeze-dried-vs-air-dried-vs-fresh-frozen-dog-food">freeze-dried vs air-dried vs fresh-frozen</A>.</>,
+          <><strong>Antioxidants matter.</strong>{" "}Look for mixed tocopherols (<A key="v" href={ingredientPath("vitamin-e")}>vitamin E</A>) near the oil on the ingredient list.</>,
+          <><strong>Supplements are oils too.</strong>{" "}The same oxidation applies once a bottle is opened, so keep it closed and cool.</>,
         ]}
       />
 
@@ -243,7 +243,7 @@ export function Body() {
         note="Checked on each brand's own recipe page on 2026-12-24. Ask a brand for EPA+DHA per 1,000 kcal before relying on its food for a target dose."
       />
       <P>
-        Compare all seven in our <A href="/">2026 ranking</A>, or see <A href={ingredientPath("omega-3-epa-and-dha")}>omega-3 dog foods</A> and <A href={ingredientPath("green-lipped-mussel")}>green-lipped mussel</A>.
+        Compare all seven in our <A href="/">2026 ranking</A>, or see <A href={ingredientPath("omega-3-epa-and-dha")}>omega-3 dog foods</A>{" "}and <A href={ingredientPath("green-lipped-mussel")}>green-lipped mussel</A>.
       </P>
 
       <H2 id="capsules">How many fish oil capsules is that for my dog?</H2>
@@ -264,9 +264,9 @@ export function Body() {
       </P>
       <List
         items={[
-          <><strong>Round down, not up,</strong> when a dose falls between capsules, and give it with a meal.</>,
-          <><strong>Liquid oils</strong> make small doses easier to measure than capsules for small dogs; check the EPA+DHA per ml.</>,
-          <><strong>Tell your vet</strong> the total, food plus supplement, before any procedure.</>,
+          <><strong>Round down, not up,</strong>{" "}when a dose falls between capsules, and give it with a meal.</>,
+          <><strong>Liquid oils</strong>{" "}make small doses easier to measure than capsules for small dogs; check the EPA+DHA per ml.</>,
+          <><strong>Tell your vet</strong>{" "}the total, food plus supplement, before any procedure.</>,
         ]}
       />
 
@@ -276,16 +276,16 @@ export function Body() {
       </P>
       <List
         items={[
-          <><strong>Ask the brand</strong> for EPA+DHA per 1,000 kcal, so you know the starting point.</>,
-          <><strong>Introduce slowly</strong> over about a week, like any diet change; see our <A key="sw" href="/articles/how-to-switch-dog-to-fresh-food">10-day switch plan</A>.</>,
-          <><strong>Re-weigh every 2 weeks</strong> and adjust portions; see <A key="hm" href="/articles/how-much-fresh-food-to-feed-a-dog">how much fresh food to feed</A>.</>,
+          <><strong>Ask the brand</strong>{" "}for EPA+DHA per 1,000 kcal, so you know the starting point.</>,
+          <><strong>Introduce slowly</strong>{" "}over about a week, like any diet change; see our <A key="sw" href="/articles/how-to-switch-dog-to-fresh-food">10-day switch plan</A>.</>,
+          <><strong>Re-weigh every 2 weeks</strong>{" "}and adjust portions; see <A key="hm" href="/articles/how-much-fresh-food-to-feed-a-dog">how much fresh food to feed</A>.</>,
         ]}
       />
 
       <ArticleBrandCard slug="maxbone" />
 
       <P>
-        For breeds with skin-related risks, see our <A href="/articles/best-fresh-dog-food-for-pitbulls">pit bull guide</A> and <A href="/articles/best-fresh-dog-food-for-french-bulldogs">French Bulldog guide</A>; for older dogs, <A href="/articles/senior-dog-nutrition">senior dog nutrition</A>.
+        For breeds with skin-related risks, see our <A href="/articles/best-fresh-dog-food-for-pitbulls">pit bull guide</A>{" "}and <A href="/articles/best-fresh-dog-food-for-french-bulldogs">French Bulldog guide</A>; for older dogs, <A href="/articles/senior-dog-nutrition">senior dog nutrition</A>.
       </P>
     </>
   );

@@ -48,7 +48,7 @@ export function Part1() {
       />
       <P>
         The format decides two practical things: whether you need freezer space, and whether the food has been through a cooking step. The second matters for safety, which we cover in Part 4.
-        If freezer space is the deal-breaker, the pantry formats are the ones to look at; see <A href={dietPath("freeze-dried")}>freeze-dried</A> and <A href={dietPath("air-dried")}>air-dried</A> food.
+        If freezer space is the deal-breaker, the pantry formats are the ones to look at; see <A href={dietPath("freeze-dried")}>freeze-dried</A>{" "}and <A href={dietPath("air-dried")}>air-dried</A>{" "}food.
       </P>
 
       <H2 id="cooked-or-raw">Is fresh dog food cooked or raw?</H2>
@@ -81,7 +81,7 @@ export function Part1() {
       />
       <P>
         The water is why fresh labels can look low in protein. A food that&apos;s 70% water and 11% protein as fed is about 37% protein once you remove the water, well above most kibble.
-        Our <A href="/articles/fresh-vs-kibble">fresh vs kibble guide</A> walks through that conversion and everything else that changes for your dog after a switch.
+        Our <A href="/articles/fresh-vs-kibble">fresh vs kibble guide</A>{" "}walks through that conversion and everything else that changes for your dog after a switch.
       </P>
 
       <H2 id="healthier">Is fresh dog food healthier than kibble?</H2>
@@ -108,7 +108,7 @@ export function Part1() {
         And pre-portioned packs make it much easier to keep a dog lean. In the Association for Pet Obesity Prevention&apos;s 2022 survey, vets rated 59% of US dogs overweight or obese (<Ext href={SRC.apop2022}>APOP, 2022</Ext>).
       </P>
       <Callout>
-        <strong>Our read:</strong> &ldquo;more digestible, more palatable and easier to portion&rdquo; is well supported. &ldquo;Healthier&rdquo; is not yet proven. A complete kibble fed at the right calories is still a sound diet, and we say so even though we review fresh brands.
+        <strong>Our read:</strong>{" "}&ldquo;more digestible, more palatable and easier to portion&rdquo; is well supported. &ldquo;Healthier&rdquo; is not yet proven. A complete kibble fed at the right calories is still a sound diet, and we say so even though we review fresh brands.
       </Callout>
 
       <H2 id="vets">Do vets recommend fresh dog food?</H2>
@@ -129,7 +129,7 @@ export function Part1() {
       </P>
       <P>
         It&apos;s a safety and handling standard, not a nutrition score. A human-grade food can still be unbalanced, and a feed-grade food can be complete. Treat it as one point in a brand&apos;s favour, not the reason to buy.
-        See <A href={dietPath("human-grade")}>human-grade dog food</A> and our <A href="/articles/how-to-read-a-dog-food-label">label guide</A> for the full definition.
+        See <A href={dietPath("human-grade")}>human-grade dog food</A>{" "}and our <A href="/articles/how-to-read-a-dog-food-label">label guide</A>{" "}for the full definition.
       </P>
 
       <H2 id="complete">Is fresh dog food complete and balanced?</H2>
@@ -161,12 +161,12 @@ export function Part1() {
       </P>
       <P>
         The question matters because of the FDA&apos;s investigation into diet and canine dilated cardiomyopathy (DCM). In the cases it analysed, more than 90% of foods were labelled grain-free and 93% contained peas and/or lentils (<Ext href={SRC.fdaDcm}>FDA</Ext>).
-        The FDA hasn&apos;t found that these diets cause DCM and recalled none, but the pattern points at <A href={ingredientPath("peas")}>peas</A>, <A href={ingredientPath("lentils")}>lentils</A> and other pulses high on the ingredient list, not at the absence of grain.
+        The FDA hasn&apos;t found that these diets cause DCM and recalled none, but the pattern points at <A href={ingredientPath("peas")}>peas</A>, <A href={ingredientPath("lentils")}>lentils</A>{" "}and other pulses high on the ingredient list, not at the absence of grain.
         We cover it in Part 4 and in depth in <A href="/articles/grain-free-dog-food-and-dcm">grain-free dog food and DCM</A>.
       </P>
       <List
         items={[
-          <>No medical reason to avoid grain? A <A key="gi" href={dietPath("grain-inclusive")}>grain-inclusive recipe</A> sidesteps the question.</>,
+          <>No medical reason to avoid grain? A <A key="gi" href={dietPath("grain-inclusive")}>grain-inclusive recipe</A>{" "}sidesteps the question.</>,
           "Feeding grain-free already? Check where pulses sit in the ingredient list and mention the diet to your vet.",
           "Suspect a grain allergy? Confirm it with your vet before choosing a food on that basis; an elimination diet is the usual way to test.",
         ]}
