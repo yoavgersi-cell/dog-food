@@ -168,7 +168,7 @@ export function Body() {
         note="Summarized from the WSAVA Global Nutrition Toolkit, 'Selecting the best food for your pet' (2021)."
       />
       <P>
-        Calorie content matters more than it looks: the WSAVA notes calorie information is only required on pet food labels in the US. Our reviews record calories per kg where brands publish them; see <A href="/reviews/spot-and-tango">Spot &amp; Tango</A> and <A href="/reviews/redbarn">Redbarn</A>.
+        Calorie content matters more than it looks: the WSAVA notes calorie information is only required on pet food labels in the US. Our reviews record calories per kg where brands publish them; see <A href="/reviews/spot-and-tango">Spot &amp; Tango</A>{" "}and <A href="/reviews/redbarn">Redbarn</A>.
       </P>
 
       <H2 id="life-stages">What do &ldquo;adult maintenance&rdquo; and &ldquo;all life stages&rdquo; mean?</H2>
@@ -188,7 +188,7 @@ export function Body() {
         note="AAFCO Dog Food Nutrient Profiles (dry-matter figures assume 4,000 kcal per kg). FDA notes adult foods contain lower levels of some nutrients to avoid unnecessary excesses."
       />
       <P>
-        An adult-maintenance food is not complete for a puppy. The WSAVA likewise notes that diets labeled for all life stages are formulated for reproduction and growth (<Ext href={WSAVA_SELECT}>WSAVA</Ext>). See our <A href="/articles/fresh-food-for-puppies">puppy guide</A> for calorie needs by age.
+        An adult-maintenance food is not complete for a puppy. The WSAVA likewise notes that diets labeled for all life stages are formulated for reproduction and growth (<Ext href={WSAVA_SELECT}>WSAVA</Ext>). See our <A href="/articles/fresh-food-for-puppies">puppy guide</A>{" "}for calorie needs by age.
       </P>
 
       <H2 id="large-breed">Why does &ldquo;growth of large size dogs&rdquo; matter?</H2>
@@ -205,7 +205,7 @@ export function Body() {
         ])}
       />
       <P>
-        Our breed guides apply this check to <A href="/articles/best-fresh-dog-food-for-german-shepherds">German Shepherds</A> and <A href="/articles/best-fresh-dog-food-for-labs">Labs</A>. See also our <A href={bestForPath("large-breed-puppy")}>large-breed puppy guide</A>.
+        Our breed guides apply this check to <A href="/articles/best-fresh-dog-food-for-german-shepherds">German Shepherds</A>{" "}and <A href="/articles/best-fresh-dog-food-for-labs">Labs</A>. See also our <A href={bestForPath("large-breed-puppy")}>large-breed puppy guide</A>.
       </P>
 
       <H2 id="treats">Do treats, toppers and supplements need an AAFCO statement?</H2>
@@ -213,7 +213,7 @@ export function Body() {
         Not a &ldquo;complete and balanced&rdquo; one. FDA notes that treats, snacks and supplements typically aren&apos;t intended as a sole diet (<Ext href={FDA_CB}>FDA</Ext>). The WSAVA advises that foods labeled for intermittent or supplemental feeding should make up 10% or less of the diet unless a vet directs otherwise (<Ext href={WSAVA_SELECT}>WSAVA</Ext>).
       </P>
       <P>
-        If you use fresh food as a topper on a complete base, see our <A href="/articles/fresh-dog-food-topper-vs-full-meal">topper guide</A> to split calories so the topper stays inside the day&apos;s total.
+        If you use fresh food as a topper on a complete base, see our <A href="/articles/fresh-dog-food-topper-vs-full-meal">topper guide</A>{" "}to split calories so the topper stays inside the day&apos;s total.
       </P>
 
       <H2 id="dry-matter">How do you compare nutrients once the statement checks out?</H2>
@@ -230,21 +230,21 @@ export function Body() {
         note="Guaranteed-analysis minimums from each brand's label (verified in our brand data). Both clear AAFCO's adult minimum of 18% protein on a dry-matter basis."
       />
       <P>
-        Per 1,000 kcal is even fairer across formats; our <A href="/articles/how-to-read-a-dog-food-label">label guide</A> and <A href="/articles/how-much-protein-does-a-dog-need">protein guide</A> show the method.
+        Per 1,000 kcal is even fairer across formats; our <A href="/articles/how-to-read-a-dog-food-label">label guide</A>{" "}and <A href="/articles/how-much-protein-does-a-dog-need">protein guide</A>{" "}show the method.
       </P>
 
       <H2 id="checklist">How do you read an AAFCO statement in 30 seconds?</H2>
       <List
         items={[
-          <><strong>Find &ldquo;complete and balanced&rdquo;.</strong> No claim means it isn&apos;t meant as a sole diet.</>,
-          <><strong>Check the life stage.</strong> Adult maintenance isn&apos;t enough for a puppy or a pregnant dog.</>,
-          <><strong>Check large-size growth for big-breed puppies.</strong> Look for &ldquo;including growth of large size dogs (70 lb or more as an adult)&rdquo;.</>,
-          <><strong>Note the route.</strong> Feeding trial or formulation; if neither is named, ask the company.</>,
-          <><strong>Then compare nutrients and calories.</strong> The statement is a minimum bar, not a ranking.</>,
+          <><strong>Find &ldquo;complete and balanced&rdquo;.</strong>{" "}No claim means it isn&apos;t meant as a sole diet.</>,
+          <><strong>Check the life stage.</strong>{" "}Adult maintenance isn&apos;t enough for a puppy or a pregnant dog.</>,
+          <><strong>Check large-size growth for big-breed puppies.</strong>{" "}Look for &ldquo;including growth of large size dogs (70 lb or more as an adult)&rdquo;.</>,
+          <><strong>Note the route.</strong>{" "}Feeding trial or formulation; if neither is named, ask the company.</>,
+          <><strong>Then compare nutrients and calories.</strong>{" "}The statement is a minimum bar, not a ranking.</>,
         ]}
       />
       <Callout>
-        <strong>Prescription diets are different.</strong> Therapeutic diets are fed under veterinary supervision; follow your vet&apos;s plan rather than the label checklist.
+        <strong>Prescription diets are different.</strong>{" "}Therapeutic diets are fed under veterinary supervision; follow your vet&apos;s plan rather than the label checklist.
       </Callout>
 
       <ArticleBrandCard slug="ollie" />

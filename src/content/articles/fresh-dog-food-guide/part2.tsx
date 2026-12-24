@@ -29,7 +29,7 @@ export function Part2() {
       <H2 id="cost-overview">How much does fresh dog food cost?</H2>
       <P>
         It depends almost entirely on how many calories your dog needs. For The Farmer&apos;s Dog, Petful&apos;s February 2026 survey testing found prices from about <strong>{usd(PETFUL_LOW)} to {usd(PETFUL_HIGH)} a day</strong>, from small dogs to giant breeds (<Ext href={SRC.petfulCost}>Petful, 2026</Ext>).
-        That is roughly {usd(PETFUL_LOW * 30)} to {usd(PETFUL_HIGH * 30)} for a 30-day month. Brand by brand: <A href="/articles/how-much-does-the-farmers-dog-cost">how much The Farmer&apos;s Dog costs</A> and <A href="/articles/how-much-does-ollie-cost">how much Ollie costs</A>.
+        That is roughly {usd(PETFUL_LOW * 30)} to {usd(PETFUL_HIGH * 30)} for a 30-day month. Brand by brand: <A href="/articles/how-much-does-the-farmers-dog-cost">how much The Farmer&apos;s Dog costs</A>{" "}and <A href="/articles/how-much-does-ollie-cost">how much Ollie costs</A>.
       </P>
       <P>
         The spread looks extreme, but it follows a simple rule: you pay per calorie, and calories rise more slowly than body weight. Energy needs scale with weight to the power of 0.75, so a dog four times heavier needs only about 2.8 times the food.
@@ -52,10 +52,10 @@ export function Part2() {
       <P>Four costs stack up that kibble doesn&apos;t carry, or carries far less of:</P>
       <List
         items={[
-          <><strong>You&apos;re buying water.</strong> At around 70% moisture, fresh food weighs two to three times as much as kibble for the same calories, and every pound has to be made, packed, frozen and shipped.</>,
-          <><strong>Cold shipping.</strong> Frozen food travels in insulated boxes with coolant, direct to your door, usually in smaller and more frequent orders than a sack of kibble.</>,
-          <><strong>Ingredients and handling.</strong> Whole meats and vegetables, often under human-food handling rules for human-grade claims, cost more than rendered meals and dry starches.</>,
-          <><strong>Per-dog portioning.</strong> Each pack is sized to one dog&apos;s calorie target, which is labour a bag of kibble doesn&apos;t need.</>,
+          <><strong>You&apos;re buying water.</strong>{" "}At around 70% moisture, fresh food weighs two to three times as much as kibble for the same calories, and every pound has to be made, packed, frozen and shipped.</>,
+          <><strong>Cold shipping.</strong>{" "}Frozen food travels in insulated boxes with coolant, direct to your door, usually in smaller and more frequent orders than a sack of kibble.</>,
+          <><strong>Ingredients and handling.</strong>{" "}Whole meats and vegetables, often under human-food handling rules for human-grade claims, cost more than rendered meals and dry starches.</>,
+          <><strong>Per-dog portioning.</strong>{" "}Each pack is sized to one dog&apos;s calorie target, which is labour a bag of kibble doesn&apos;t need.</>,
         ]}
       />
       <P>
@@ -96,7 +96,7 @@ export function Part2() {
         note="Trial and starter prices usually apply to the first order only; subscription plans are then priced to your dog. Prices change often."
       />
       <Callout>
-        <strong>Read the renewal terms.</strong> Several of the harshest reviews we read were from owners surprised by a full-price second box after a cheap trial, because the trial rolled into a subscription. Set a reminder for the renewal date, or pause the plan, before the first box arrives.
+        <strong>Read the renewal terms.</strong>{" "}Several of the harshest reviews we read were from owners surprised by a full-price second box after a cheap trial, because the trial rolled into a subscription. Set a reminder for the renewal date, or pause the plan, before the first box arrives.
       </Callout>
 
       <H2 id="cheaper">How can you make fresh dog food cheaper?</H2>
@@ -104,16 +104,16 @@ export function Part2() {
       <List
         ordered
         items={[
-          <><strong>Feed it as a topper.</strong> Replace about 25% of your dog&apos;s calories with fresh food and cut the kibble by the same number of calories. You keep most of the taste for about a quarter of the cost. See <A href={dietPath("fresh-topper")}>fresh toppers</A>.</>,
-          <><strong>Go half and half.</strong> A 50/50 mix halves the fresh bill; our <A href={dietPath("mixed-feeding")}>mixed feeding guide</A> covers the calorie split.</>,
-          <><strong>Use the shelf-stable lines.</strong> Baked, air-dried and fresh-dry formats from the same brands often cost less per calorie than frozen fresh and save freezer space.</>,
-          <><strong>Compare per 1,000 kcal, not per box.</strong> It&apos;s the only fair comparison across formats and pack sizes.</>,
-          <><strong>Keep your dog lean.</strong> An overweight dog eats more calories than it needs; bringing it to a healthy weight cuts the bill and helps the dog.</>,
-          <><strong>Watch intro pricing.</strong> Judge a plan on its ongoing price, not the first box.</>,
+          <><strong>Feed it as a topper.</strong>{" "}Replace about 25% of your dog&apos;s calories with fresh food and cut the kibble by the same number of calories. You keep most of the taste for about a quarter of the cost. See <A href={dietPath("fresh-topper")}>fresh toppers</A>.</>,
+          <><strong>Go half and half.</strong>{" "}A 50/50 mix halves the fresh bill; our <A href={dietPath("mixed-feeding")}>mixed feeding guide</A>{" "}covers the calorie split.</>,
+          <><strong>Use the shelf-stable lines.</strong>{" "}Baked, air-dried and fresh-dry formats from the same brands often cost less per calorie than frozen fresh and save freezer space.</>,
+          <><strong>Compare per 1,000 kcal, not per box.</strong>{" "}It&apos;s the only fair comparison across formats and pack sizes.</>,
+          <><strong>Keep your dog lean.</strong>{" "}An overweight dog eats more calories than it needs; bringing it to a healthy weight cuts the bill and helps the dog.</>,
+          <><strong>Watch intro pricing.</strong>{" "}Judge a plan on its ongoing price, not the first box.</>,
         ]}
       />
       <P>
-        If you&apos;re still deciding whether fresh is worth paying for at all, our <A href="/articles/is-fresh-dog-food-worth-it">is fresh dog food worth it?</A> guide works through it by dog size and situation.
+        If you&apos;re still deciding whether fresh is worth paying for at all, our <A href="/articles/is-fresh-dog-food-worth-it">is fresh dog food worth it?</A>{" "}guide works through it by dog size and situation.
       </P>
 
       <H2 id="best">What is the best fresh dog food in 2026?</H2>
@@ -126,7 +126,7 @@ export function Part2() {
         ))}
       </div>
       <P>
-        Torn between the top two? <A href={comparePath("the-farmers-dog-vs-ollie")}>The Farmer&apos;s Dog vs Ollie</A> breaks it down. No freezer space? <A href={comparePath("ollie-vs-spot-and-tango")}>Ollie vs Spot &amp; Tango</A> covers the fridge-free option. All seven brands are in our <A href="/">full 2026 ranking</A>.
+        Torn between the top two? <A href={comparePath("the-farmers-dog-vs-ollie")}>The Farmer&apos;s Dog vs Ollie</A>{" "}breaks it down. No freezer space? <A href={comparePath("ollie-vs-spot-and-tango")}>Ollie vs Spot &amp; Tango</A>{" "}covers the fridge-free option. All seven brands are in our <A href="/">full 2026 ranking</A>.
       </P>
 
       <H2 id="brands-compared">How do the main fresh dog food brands compare?</H2>
@@ -167,7 +167,7 @@ export function Part2() {
         The sharpest complaints are about cost, portion sizes, thawed deliveries, and trial boxes that renewed into full-price subscriptions.
       </P>
       <P>
-        You can read all of them, including every 1- and 2-star review, on our pages for <A href="/reviews/the-farmers-dog">The Farmer&apos;s Dog</A>, <A href="/reviews/ollie">Ollie</A>, <A href="/reviews/spot-and-tango">Spot &amp; Tango</A> and <A href="/reviews/the-pets-table">The Pets Table</A>.
+        You can read all of them, including every 1- and 2-star review, on our pages for <A href="/reviews/the-farmers-dog">The Farmer&apos;s Dog</A>, <A href="/reviews/ollie">Ollie</A>, <A href="/reviews/spot-and-tango">Spot &amp; Tango</A>{" "}and <A href="/reviews/the-pets-table">The Pets Table</A>.
       </P>
 
       <H2 id="stores">Can you buy fresh dog food in stores?</H2>
@@ -186,7 +186,7 @@ export function Part2() {
       />
       <P>
         The listings we captured didn&apos;t include Costco or Target, so check those stores directly. If buying in person matters, the retail-first brand in our list is <A href="/reviews/redbarn">Redbarn</A>, and Ollie&apos;s baked food and jerky are sold at Petco.com.
-        Our <A href="/#products">product carousels</A> list every product we track with its price and seller.
+        Our <A href="/#products">product carousels</A>{" "}list every product we track with its price and seller.
       </P>
 
       <H2 id="no-subscription">Can you get fresh dog food without a subscription?</H2>
@@ -204,7 +204,7 @@ export function Part2() {
       />
       <P>
         If you do subscribe, set the delivery interval to match how fast your dog eats and how much freezer you have, and note the cut-off before each charge. Several brands say they email a reminder before each charge, but reviews show it&apos;s easy to miss.
-        Our <A href={bestForPath("first-time-owner")}>first-time owner guide</A> covers which plans are easiest to manage.
+        Our <A href={bestForPath("first-time-owner")}>first-time owner guide</A>{" "}covers which plans are easiest to manage.
       </P>
     </>
   );

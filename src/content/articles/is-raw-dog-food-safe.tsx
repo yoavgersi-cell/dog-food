@@ -211,7 +211,7 @@ export function Body() {
         What about dogs? The FDA says dogs &ldquo;can also contract H5N1, although they usually exhibit mild clinical signs and low mortality compared to cats,&rdquo; and that H5N1 had not been detected in dogs in the United States, though fatal cases have occurred elsewhere.
       </P>
       <Callout>
-        <strong>Signs to watch for after feeding a recalled product</strong> (from the FDA recall notices): fever, lethargy, low appetite, red or inflamed eyes, eye or nose discharge, trouble breathing, and neurological signs such as tremors, stiff movements, seizures, poor coordination or blindness. Call your vet.
+        <strong>Signs to watch for after feeding a recalled product</strong>{" "}(from the FDA recall notices): fever, lethargy, low appetite, red or inflamed eyes, eye or nose discharge, trouble breathing, and neurological signs such as tremors, stiff movements, seizures, poor coordination or blindness. Call your vet.
       </Callout>
 
       <H2 id="freezing">Does freezing or freeze-drying make raw food safe?</H2>
@@ -223,7 +223,7 @@ export function Body() {
         Some raw brands use high-pressure processing (HPP) for this. If you buy raw, ask the brand directly whether every batch goes through a validated kill step, and for what pathogens.
       </P>
       <P>
-        This applies to <A href={dietPath("freeze-dried")}>freeze-dried raw</A> as much as frozen. It&apos;s more convenient, not automatically safer; see <A href="/articles/freeze-dried-vs-air-dried-vs-fresh-frozen-dog-food">freeze-dried vs air-dried vs fresh-frozen</A> for how the formats differ.
+        This applies to <A href={dietPath("freeze-dried")}>freeze-dried raw</A>{" "}as much as frozen. It&apos;s more convenient, not automatically safer; see <A href="/articles/freeze-dried-vs-air-dried-vs-fresh-frozen-dog-food">freeze-dried vs air-dried vs fresh-frozen</A>{" "}for how the formats differ.
       </P>
 
       <H2 id="benefits">Is raw food healthier than cooked food?</H2>
@@ -233,7 +233,7 @@ export function Body() {
       </P>
       <P>
         Gently cooked fresh food gives you most of what draws people to raw (real meat, little processing, high digestibility and taste) without the pathogen risk.
-        Our <A href="/articles/fresh-vs-kibble">fresh vs kibble guide</A> covers what the digestibility studies found.
+        Our <A href="/articles/fresh-vs-kibble">fresh vs kibble guide</A>{" "}covers what the digestibility studies found.
       </P>
 
       <H2 id="who-should-avoid">Which dogs and homes should avoid raw food?</H2>
@@ -262,7 +262,7 @@ export function Body() {
         <li>Pick up and bag stool promptly, and keep raw-fed dogs away from children&apos;s play areas.</li>
       </ol>
       <P>
-        Before you buy, ask three questions: does every batch go through a validated kill step such as HPP, does the brand test finished product for Salmonella and Listeria, and how has it addressed H5N1 under the FDA&apos;s 2025 requirement? We ask the same questions in our <A href="/reviews/we-feed-raw">We Feed Raw review</A> and on the <A href={dietPath("raw")}>raw dog food</A> guide.
+        Before you buy, ask three questions: does every batch go through a validated kill step such as HPP, does the brand test finished product for Salmonella and Listeria, and how has it addressed H5N1 under the FDA&apos;s 2025 requirement? We ask the same questions in our <A href="/reviews/we-feed-raw">We Feed Raw review</A>{" "}and on the <A href={dietPath("raw")}>raw dog food</A>{" "}guide.
       </P>
 
       <H2 id="alternatives">What&apos;s the safer alternative to raw?</H2>
@@ -271,8 +271,8 @@ export function Body() {
         It is what we recommend for homes with children, older adults or anyone immunocompromised.
       </P>
       <P>
-        Our top-rated cooked options are <A href="/reviews/the-farmers-dog">The Farmer&apos;s Dog</A> and <A href="/reviews/ollie">Ollie</A>; the <A href="/compare/the-farmers-dog-vs-ollie">head-to-head</A> covers the differences.
-        If freezer space is the issue, <A href="/reviews/spot-and-tango">Spot &amp; Tango</A> makes a shelf-stable cooked option. Every brand is scored in our <A href="/">2026 ranking</A> using our <A href="/how-we-rank">published method</A>, and our <A href="/articles/how-to-switch-dog-to-fresh-food">transition plan</A> covers the switch.
+        Our top-rated cooked options are <A href="/reviews/the-farmers-dog">The Farmer&apos;s Dog</A>{" "}and <A href="/reviews/ollie">Ollie</A>; the <A href="/compare/the-farmers-dog-vs-ollie">head-to-head</A>{" "}covers the differences.
+        If freezer space is the issue, <A href="/reviews/spot-and-tango">Spot &amp; Tango</A>{" "}makes a shelf-stable cooked option. Every brand is scored in our <A href="/">2026 ranking</A>{" "}using our <A href="/how-we-rank">published method</A>, and our <A href="/articles/how-to-switch-dog-to-fresh-food">transition plan</A>{" "}covers the switch.
       </P>
 
       <ArticleBrandCard slug="the-farmers-dog" />

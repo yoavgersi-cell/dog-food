@@ -94,7 +94,7 @@ export function Body() {
         note="Moisture examples: Spot & Tango UnKibble Beef + Barley (6% max) and Sundays Beef (15% max), from their recipe pages, read November 11, 2026."
       />
       <P>
-        Our hubs on <A href={dietPath("freeze-dried")}>freeze-dried</A>, <A href={dietPath("air-dried")}>air-dried</A> and <A href={dietPath("frozen")}>frozen</A> dog food list the brands in each format.
+        Our hubs on <A href={dietPath("freeze-dried")}>freeze-dried</A>, <A href={dietPath("air-dried")}>air-dried</A>{" "}and <A href={dietPath("frozen")}>frozen</A>{" "}dog food list the brands in each format.
       </P>
 
       <H2 id="raw">Is freeze-dried or air-dried dog food raw?</H2>
@@ -105,7 +105,7 @@ export function Body() {
         Some brands add a heat step. Spot &amp; Tango says it gently cooks its UnKibble ingredients before a low-temperature drying process (<Ext href={ST_FAQ}>Spot &amp; Tango</Ext>). Sundays says its air-drying &ldquo;includes a kill step that eliminates pathogens&rdquo; (<Ext href={SUNDAYS_BEEF}>Sundays</Ext>). Those are brand statements; ask any brand how its kill step is validated.
       </P>
       <Callout>
-        <strong>Rule of thumb:</strong> &ldquo;Freeze-dried&rdquo; and &ldquo;air-dried&rdquo; describe drying, not cooking. If the pack says raw, or doesn&apos;t say cooked, handle it like raw meat.
+        <strong>Rule of thumb:</strong>{" "}&ldquo;Freeze-dried&rdquo; and &ldquo;air-dried&rdquo; describe drying, not cooking. If the pack says raw, or doesn&apos;t say cooked, handle it like raw meat.
       </Callout>
 
       <H2 id="safety">How risky is raw dried or frozen dog food?</H2>
@@ -124,7 +124,7 @@ export function Body() {
         note="FDA Center for Veterinary Medicine study, as reported on its raw pet food fact page. Freeze-dried and air-dried foods weren't reported as separate groups."
       />
       <P>
-        For freeze-dried raw specifically, the evidence is thin. A 2020 study of 17 raw products in Thailand found freeze-dried samples had lower total bacteria than frozen ones, but it tested only two freeze-dried products and concluded drying &ldquo;may reduce, but not eradicate&rdquo; contamination (<Ext href={THAI_2020}>Veterinary World, 2020</Ext>). Our <A href="/articles/is-raw-dog-food-safe">raw food safety guide</A> covers handling.
+        For freeze-dried raw specifically, the evidence is thin. A 2020 study of 17 raw products in Thailand found freeze-dried samples had lower total bacteria than frozen ones, but it tested only two freeze-dried products and concluded drying &ldquo;may reduce, but not eradicate&rdquo; contamination (<Ext href={THAI_2020}>Veterinary World, 2020</Ext>). Our <A href="/articles/is-raw-dog-food-safe">raw food safety guide</A>{" "}covers handling.
       </P>
 
       <ArticleBrandCard slug="spot-and-tango" />
@@ -144,15 +144,15 @@ export function Body() {
         note={`Neutered adults: ${fmt(k25)} kcal (25 lb) and ${fmt(k50)} kcal (50 lb) a day, from 70 x kg^0.75 x 1.6. Sundays kcal/kg calculated from its 650 kcal per 120 g cup. Fresh-frozen uses an illustrative label.`}
       />
       <P>
-        Rehydrating freeze-dried food adds weight, not calories, so portion from the dry amount. See <A href="/articles/how-much-fresh-food-to-feed-a-dog">how much to feed</A> for other life stages.
+        Rehydrating freeze-dried food adds weight, not calories, so portion from the dry amount. See <A href="/articles/how-much-fresh-food-to-feed-a-dog">how much to feed</A>{" "}for other life stages.
       </P>
 
       <H2 id="storage">How should you store each type?</H2>
       <List
         items={[
-          <><strong>Dried (cooked):</strong> pantry. Spot &amp; Tango, for example, says 12 months unopened and eight weeks once open (<Ext key="f" href={ST_FAQ}>FAQ</Ext>).</>,
-          <><strong>Dried (raw):</strong> pantry, but handle like raw meat. Wash hands, bowls and surfaces after every meal.</>,
-          <><strong>Fresh-frozen:</strong> keep frozen, thaw in the fridge, and refrigerate or discard leftovers, as the CDC advises for frozen raw too (<Ext key="c" href={CDC_PDF}>CDC</Ext>).</>,
+          <><strong>Dried (cooked):</strong>{" "}pantry. Spot &amp; Tango, for example, says 12 months unopened and eight weeks once open (<Ext key="f" href={ST_FAQ}>FAQ</Ext>).</>,
+          <><strong>Dried (raw):</strong>{" "}pantry, but handle like raw meat. Wash hands, bowls and surfaces after every meal.</>,
+          <><strong>Fresh-frozen:</strong>{" "}keep frozen, thaw in the fridge, and refrigerate or discard leftovers, as the CDC advises for frozen raw too (<Ext key="c" href={CDC_PDF}>CDC</Ext>).</>,
         ]}
       />
 
@@ -172,13 +172,13 @@ export function Body() {
         ]}
       />
       <P>
-        Among the brands we review, <A href="/reviews/maxbone">Maxbone</A> sells freeze-dried food, <A href="/reviews/redbarn">Redbarn</A> and <A href="/reviews/the-pets-table">The Pets Table</A> sell air-dried lines, and <A href="/reviews/we-feed-raw">We Feed Raw</A> sells raw frozen and freeze-dried. For cooked dried food, see our <A href="/articles/unkibble-fresh-dry-dog-food">UnKibble review</A>; for fresh-frozen, start with the brand below.
+        Among the brands we review, <A href="/reviews/maxbone">Maxbone</A>{" "}sells freeze-dried food, <A href="/reviews/redbarn">Redbarn</A>{" "}and <A href="/reviews/the-pets-table">The Pets Table</A>{" "}sell air-dried lines, and <A href="/reviews/we-feed-raw">We Feed Raw</A>{" "}sells raw frozen and freeze-dried. For cooked dried food, see our <A href="/articles/unkibble-fresh-dry-dog-food">UnKibble review</A>; for fresh-frozen, start with the brand below.
       </P>
 
       <ArticleBrandCard slug="the-farmers-dog" />
 
       <P>
-        Comparing two brands across formats? Try <A href="/compare/spot-and-tango-vs-maxbone">Spot &amp; Tango vs Maxbone</A> or <A href="/compare/the-farmers-dog-vs-we-feed-raw">The Farmer&apos;s Dog vs We Feed Raw</A>, or see all seven in our <A href="/">2026 ranking</A>.
+        Comparing two brands across formats? Try <A href="/compare/spot-and-tango-vs-maxbone">Spot &amp; Tango vs Maxbone</A>{" "}or <A href="/compare/the-farmers-dog-vs-we-feed-raw">The Farmer&apos;s Dog vs We Feed Raw</A>, or see all seven in our <A href="/">2026 ranking</A>.
       </P>
     </>
   );

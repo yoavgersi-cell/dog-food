@@ -117,23 +117,23 @@ export function Body() {
 
       <H2 id="research">What does the research actually show about fresh dog food?</H2>
       <P>
-        The strongest study so far found fresh food is markedly more digestible than kibble. In 2021, a University of Illinois team published a trial in the <em>Journal of Animal Science</em> that fed 12 beagles four diets for four weeks each: an extruded kibble, a fresh refrigerated food and two fresh human-grade foods.
+        The strongest study so far found fresh food is markedly more digestible than kibble. In 2021, a University of Illinois team published a trial in the <em>Journal of Animal Science</em>{" "}that fed 12 beagles four diets for four weeks each: an extruded kibble, a fresh refrigerated food and two fresh human-grade foods.
       </P>
       <P>
-        On kibble, the dogs produced <strong>1.5-1.7x more stool</strong> than on the fresh refrigerated food, and <strong>2.0-2.9x more</strong> than on the human-grade fresh diets (<Ext href={ILLINOIS}>University of Illinois, 2021</Ext>).
+        On kibble, the dogs produced <strong>1.5-1.7x more stool</strong>{" "}than on the fresh refrigerated food, and <strong>2.0-2.9x more</strong>{" "}than on the human-grade fresh diets (<Ext href={ILLINOIS}>University of Illinois, 2021</Ext>).
         More of the food was absorbed and less came out the other end. Stool quality scores didn&apos;t differ between diets, and bloodwork stayed normal on all of them.
       </P>
       <Callout>
-        <strong>Read this with care.</strong> It was 12 dogs of one breed over a few weeks, and it was funded by a fresh-food company whose recipes were tested. It shows better digestibility. It does not show that fresh food makes dogs live longer or get sick less often. No study has shown that yet. For everything else that changes after a switch (water, stool, portion size, teeth), see <A href="/articles/fresh-vs-kibble">fresh food vs kibble</A>.
+        <strong>Read this with care.</strong>{" "}It was 12 dogs of one breed over a few weeks, and it was funded by a fresh-food company whose recipes were tested. It shows better digestibility. It does not show that fresh food makes dogs live longer or get sick less often. No study has shown that yet. For everything else that changes after a switch (water, stool, portion size, teeth), see <A href="/articles/fresh-vs-kibble">fresh food vs kibble</A>.
       </Callout>
 
       <H2 id="weight">Can fresh food help an overweight dog?</H2>
       <P>
-        Yes, mainly because the portions are measured for you. In the Association for Pet Obesity Prevention&apos;s 2022 survey, vets rated <strong>59% of dogs overweight or obese</strong> (37% overweight, 22% obese) on a 9-point body condition scale (<Ext href={APOP}>APOP, 2022</Ext>).
+        Yes, mainly because the portions are measured for you. In the Association for Pet Obesity Prevention&apos;s 2022 survey, vets rated <strong>59% of dogs overweight or obese</strong>{" "}(37% overweight, 22% obese) on a 9-point body condition scale (<Ext href={APOP}>APOP, 2022</Ext>).
       </P>
       <P>
         Most fresh subscriptions portion each pack to a daily calorie target set from your dog&apos;s weight and activity. That takes the guesswork out of scooping, which is where most extra calories sneak in.
-        If weight is your reason for switching, read <A href="/articles/dog-food-for-weight-loss">fresh food for weight loss</A> and our guide to <A href="/articles/how-much-fresh-food-to-feed-a-dog">how much fresh food to feed</A>.
+        If weight is your reason for switching, read <A href="/articles/dog-food-for-weight-loss">fresh food for weight loss</A>{" "}and our guide to <A href="/articles/how-much-fresh-food-to-feed-a-dog">how much fresh food to feed</A>.
       </P>
 
       <H2 id="cost">How much more does fresh dog food cost?</H2>
@@ -155,13 +155,13 @@ export function Body() {
         Box prices hide this because fresh food is around 70% water.
       </P>
       <P>
-        We&apos;re verifying each brand&apos;s current non-introductory prices against their own quote flows, and every <A href="/">ranking card</A> and brand page, such as <A href="/brands/the-farmers-dog">The Farmer&apos;s Dog specs &amp; prices</A>, will show cost per day at your dog&apos;s weight as soon as they&apos;re confirmed.
-        We won&apos;t publish a price we haven&apos;t checked. For published per-day prices by dog size, see <A href="/articles/how-much-does-the-farmers-dog-cost">The Farmer&apos;s Dog cost breakdown</A> and <A href="/articles/how-much-does-ollie-cost">Ollie cost per day, week and month</A>.
+        We&apos;re verifying each brand&apos;s current non-introductory prices against their own quote flows, and every <A href="/">ranking card</A>{" "}and brand page, such as <A href="/brands/the-farmers-dog">The Farmer&apos;s Dog specs &amp; prices</A>, will show cost per day at your dog&apos;s weight as soon as they&apos;re confirmed.
+        We won&apos;t publish a price we haven&apos;t checked. For published per-day prices by dog size, see <A href="/articles/how-much-does-the-farmers-dog-cost">The Farmer&apos;s Dog cost breakdown</A>{" "}and <A href="/articles/how-much-does-ollie-cost">Ollie cost per day, week and month</A>.
       </P>
 
       <H2 id="top-picks">Which fresh dog food is worth paying for?</H2>
       <P>
-        If you&apos;re going to pay for fresh food, these are the three we&apos;d choose first. They are the top three of our 2026 ranking, scored with the <A href="/how-we-rank">same published rubric</A> as every other brand.
+        If you&apos;re going to pay for fresh food, these are the three we&apos;d choose first. They are the top three of our 2026 ranking, scored with the <A href="/how-we-rank">same published rubric</A>{" "}as every other brand.
       </P>
       <div className="my-5 space-y-4">
         {top3.map((b, i) => (
@@ -169,7 +169,7 @@ export function Body() {
         ))}
       </div>
       <P>
-        Torn between the top two? <A href={comparePath("the-farmers-dog-vs-ollie")}>The Farmer&apos;s Dog vs Ollie</A> breaks it down. No freezer space? <A href={comparePath("ollie-vs-spot-and-tango")}>Ollie vs Spot &amp; Tango</A> covers the fridge-free option. All seven brands are in the <A href="/">full ranking</A>.
+        Torn between the top two? <A href={comparePath("the-farmers-dog-vs-ollie")}>The Farmer&apos;s Dog vs Ollie</A>{" "}breaks it down. No freezer space? <A href={comparePath("ollie-vs-spot-and-tango")}>Ollie vs Spot &amp; Tango</A>{" "}covers the fridge-free option. All seven brands are in the <A href="/">full ranking</A>.
       </P>
 
       <H2 id="who-benefits">Which dogs benefit most from fresh food?</H2>
@@ -191,7 +191,7 @@ export function Body() {
         Skip it, or wait, in three situations. First, if your vet has prescribed a therapeutic diet for kidney, liver, urinary or allergy problems. None of the brands we cover sell one.
       </P>
       <P>
-        Second, if the cost would push you to underfeed or to skip vet visits. A complete kibble plus regular checkups beats an unaffordable fresh plan. Third, if you have no freezer space: look at shelf-stable formats like <A href="/reviews/spot-and-tango">Spot &amp; Tango&apos;s UnKibble</A> or <A href={dietPath("freeze-dried")}>freeze-dried food</A> instead.
+        Second, if the cost would push you to underfeed or to skip vet visits. A complete kibble plus regular checkups beats an unaffordable fresh plan. Third, if you have no freezer space: look at shelf-stable formats like <A href="/reviews/spot-and-tango">Spot &amp; Tango&apos;s UnKibble</A>{" "}or <A href={dietPath("freeze-dried")}>freeze-dried food</A>{" "}instead.
       </P>
 
       <H2 id="topper">Can you get most of the benefit for less?</H2>
@@ -199,7 +199,7 @@ export function Body() {
         Yes. Feed fresh as a topper. Replace about 25% of your dog&apos;s calories with fresh food and cut the kibble by the same amount. For a 25 lb adult that&apos;s roughly {fmt(topperKcal)} kcal of fresh food a day out of {fmt(k25)}.
       </P>
       <P>
-        You keep most of the taste and some of the moisture, at about a quarter of the cost of going fully fresh. <A href="/reviews/the-pets-table">The Pets Table</A> sells a topper-only plan, our <A href="/articles/fresh-dog-food-topper-vs-full-meal">topper vs full fresh guide</A> shows how to split the calories, and our guides to <A href={dietPath("fresh-topper")}>fresh toppers</A> and <A href={dietPath("mixed-feeding")}>mixed feeding</A> walk through the math.
+        You keep most of the taste and some of the moisture, at about a quarter of the cost of going fully fresh. <A href="/reviews/the-pets-table">The Pets Table</A>{" "}sells a topper-only plan, our <A href="/articles/fresh-dog-food-topper-vs-full-meal">topper vs full fresh guide</A>{" "}shows how to split the calories, and our guides to <A href={dietPath("fresh-topper")}>fresh toppers</A>{" "}and <A href={dietPath("mixed-feeding")}>mixed feeding</A>{" "}walk through the math.
       </P>
       <ArticleBrandCard slug="the-pets-table" />
 

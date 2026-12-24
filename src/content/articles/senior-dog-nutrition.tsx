@@ -97,7 +97,7 @@ export function Body() {
         note="Our label guide shows how to read each line."
       />
       <P>
-        See <A href="/articles/how-to-read-a-dog-food-label">how to read a dog food label</A> for the calculations.
+        See <A href="/articles/how-to-read-a-dog-food-label">how to read a dog food label</A>{" "}for the calculations.
       </P>
 
       <H2 id="calories">How many calories does a senior dog need?</H2>
@@ -115,20 +115,20 @@ export function Body() {
         note="Resting energy = 70 x kg^0.75 (NRC, WSAVA). Estimates only: the WSAVA notes real needs vary by up to 50% either side of formula values."
       />
       <P>
-        Treat these as a starting point. The WSAVA advises adjusting the amount as needed, every 2 weeks at first (<Ext href={WSAVA_FAQ}>WSAVA</Ext>). Some seniors need more calories, not fewer, for example with a condition causing muscle loss (<Ext href={TFD_FEED}>The Farmer&apos;s Dog</Ext>). Our <A href="/articles/how-much-fresh-food-to-feed-a-dog">feeding guide</A> turns calories into portions.
+        Treat these as a starting point. The WSAVA advises adjusting the amount as needed, every 2 weeks at first (<Ext href={WSAVA_FAQ}>WSAVA</Ext>). Some seniors need more calories, not fewer, for example with a condition causing muscle loss (<Ext href={TFD_FEED}>The Farmer&apos;s Dog</Ext>). Our <A href="/articles/how-much-fresh-food-to-feed-a-dog">feeding guide</A>{" "}turns calories into portions.
       </P>
 
       <ArticleBrandCard slug="the-farmers-dog" />
 
       <H2 id="protein">Do senior dogs need more or less protein?</H2>
       <P>
-        Not less, for a healthy senior. With fewer calories in the bowl, each 1,000 kcal must carry at least the same protein, so protein per 1,000 kcal matters more with age. Our <A href="/articles/how-much-protein-does-a-dog-need">protein guide</A> shows how to compare foods.
+        Not less, for a healthy senior. With fewer calories in the bowl, each 1,000 kcal must carry at least the same protein, so protein per 1,000 kcal matters more with age. Our <A href="/articles/how-much-protein-does-a-dog-need">protein guide</A>{" "}shows how to compare foods.
       </P>
       <Callout>
-        <strong>Watch muscle as well as weight.</strong> The WSAVA chart notes muscle loss usually shows first along the spine, and that an overweight dog can still have significant muscle loss (<Ext href={WSAVA_MCS}>WSAVA MCS chart</Ext>). Ask your vet for a muscle condition score.
+        <strong>Watch muscle as well as weight.</strong>{" "}The WSAVA chart notes muscle loss usually shows first along the spine, and that an overweight dog can still have significant muscle loss (<Ext href={WSAVA_MCS}>WSAVA MCS chart</Ext>). Ask your vet for a muscle condition score.
       </Callout>
       <P>
-        Protein is reduced only for specific conditions, such as some kidney disease, and that&apos;s a vet-set plan. See <A href={dietPath("kidney-support")}>kidney support</A> and <A href={dietPath("lean-muscle")}>lean muscle</A>.
+        Protein is reduced only for specific conditions, such as some kidney disease, and that&apos;s a vet-set plan. See <A href={dietPath("kidney-support")}>kidney support</A>{" "}and <A href={dietPath("lean-muscle")}>lean muscle</A>.
       </P>
 
       <H2 id="weight">Why does weight matter more as dogs age?</H2>
@@ -136,7 +136,7 @@ export function Body() {
         Because extra weight adds load to ageing joints. Overweight is already common: 59% of dogs were overweight or obese in the 2022 APOP survey (<Ext href={APOP_2022}>APOP</Ext>). A veterinary nutritionist quoted by The Farmer&apos;s Dog says added weight can increase the pain arthritic dogs feel (<Ext href={TFD_FEED}>The Farmer&apos;s Dog</Ext>).
       </P>
       <P>
-        Fat is the densest source of calories, so a leaner recipe makes portions easier to control; see <A href="/articles/fat-in-dog-food">fat in dog food</A> and <A href="/articles/dog-food-for-weight-loss">weight management</A>.
+        Fat is the densest source of calories, so a leaner recipe makes portions easier to control; see <A href="/articles/fat-in-dog-food">fat in dog food</A>{" "}and <A href="/articles/dog-food-for-weight-loss">weight management</A>.
       </P>
 
       <H2 id="joints">What helps a senior dog&apos;s joints?</H2>
@@ -153,17 +153,17 @@ export function Body() {
         ]}
       />
       <P>
-        The omega-3 point comes from The Farmer&apos;s Dog&apos;s senior guide (<Ext href={TFD_BEST}>The Farmer&apos;s Dog</Ext>). See <A href={dietPath("joint-health")}>joint-health diets</A> for what to look for on a label, and our <A href="/articles/omega-3-for-dogs">omega-3 guide</A> for what joint studies found and the NRC safe upper limit.
+        The omega-3 point comes from The Farmer&apos;s Dog&apos;s senior guide (<Ext href={TFD_BEST}>The Farmer&apos;s Dog</Ext>). See <A href={dietPath("joint-health")}>joint-health diets</A>{" "}for what to look for on a label, and our <A href="/articles/omega-3-for-dogs">omega-3 guide</A>{" "}for what joint studies found and the NRC safe upper limit.
       </P>
 
       <H2 id="how-to-feed">How should you feed a senior dog day to day?</H2>
       <List
         items={[
-          <><strong>Measure every meal.</strong> Use a scale or the brand&apos;s portions; small errors add up at lower calories.</>,
-          <><strong>Keep treats under about 10%.</strong> That&apos;s the WSAVA limit for daily calories from treats (<Ext key="w" href={WSAVA_FAQ}>WSAVA</Ext>).</>,
-          <><strong>Offer smaller meals if appetite drops.</strong> Three or four a day can help; if not, see your vet (<Ext key="t" href={TFD_FEED}>The Farmer&apos;s Dog</Ext>).</>,
-          <><strong>Choose softer food for missing teeth.</strong> The Farmer&apos;s Dog notes fresh food is easier to chew than dry food (<Ext key="b" href={TFD_BEST}>source</Ext>); see <A key="f" href="/articles/fresh-vs-kibble">fresh vs kibble</A>.</>,
-          <><strong>Keep water fresh and available.</strong> Sudden heavy drinking is worth a vet check.</>,
+          <><strong>Measure every meal.</strong>{" "}Use a scale or the brand&apos;s portions; small errors add up at lower calories.</>,
+          <><strong>Keep treats under about 10%.</strong>{" "}That&apos;s the WSAVA limit for daily calories from treats (<Ext key="w" href={WSAVA_FAQ}>WSAVA</Ext>).</>,
+          <><strong>Offer smaller meals if appetite drops.</strong>{" "}Three or four a day can help; if not, see your vet (<Ext key="t" href={TFD_FEED}>The Farmer&apos;s Dog</Ext>).</>,
+          <><strong>Choose softer food for missing teeth.</strong>{" "}The Farmer&apos;s Dog notes fresh food is easier to chew than dry food (<Ext key="b" href={TFD_BEST}>source</Ext>); see <A key="f" href="/articles/fresh-vs-kibble">fresh vs kibble</A>.</>,
+          <><strong>Keep water fresh and available.</strong>{" "}Sudden heavy drinking is worth a vet check.</>,
         ]}
       />
       <P>
@@ -173,7 +173,7 @@ export function Body() {
       <ArticleBrandCard slug="ollie" />
 
       <P>
-        Comparing options for an older dog? See our <A href={bestForPath("senior-dog")}>best food for senior dogs</A> and the <A href="/">2026 ranking</A>.
+        Comparing options for an older dog? See our <A href={bestForPath("senior-dog")}>best food for senior dogs</A>{" "}and the <A href="/">2026 ranking</A>.
       </P>
     </>
   );

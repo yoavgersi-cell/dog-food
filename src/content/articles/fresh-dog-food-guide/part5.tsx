@@ -84,7 +84,7 @@ export function Part5() {
         <BrandProfile key={b.slug} b={b} />
       ))}
       <P>
-        Can&apos;t decide between two? We have a head-to-head page for every pairing, from <A href="/compare/the-farmers-dog-vs-ollie">The Farmer&apos;s Dog vs Ollie</A> to <A href="/compare/maxbone-vs-redbarn">Maxbone vs Redbarn</A>; see <A href="/compare">all comparisons</A>.
+        Can&apos;t decide between two? We have a head-to-head page for every pairing, from <A href="/compare/the-farmers-dog-vs-ollie">The Farmer&apos;s Dog vs Ollie</A>{" "}to <A href="/compare/maxbone-vs-redbarn">Maxbone vs Redbarn</A>; see <A href="/compare">all comparisons</A>.
       </P>
 
       <H2 id="subscription">How does a fresh dog food subscription work?</H2>
@@ -163,7 +163,7 @@ export function Part5() {
         Stay with a complete kibble if money or freezer space rules fresh out; your dog isn&apos;t missing a proven health benefit. Avoid raw food if anyone in your home is very young, old, pregnant or immunocompromised. And whatever you choose, feed by calories, weigh your dog, and keep your vet in the loop.
       </P>
       <Callout>
-        <strong>Next steps:</strong> check your dog&apos;s calories in the <A href="#how-much">feeding table</A>, compare the <A href="#best">top three brands</A>, then follow the <A href="/articles/how-to-switch-dog-to-fresh-food">10-day switching plan</A>. If you&apos;re unsure about cost, start with a <A href={dietPath("fresh-topper")}>topper</A>.
+        <strong>Next steps:</strong>{" "}check your dog&apos;s calories in the <A href="#how-much">feeding table</A>, compare the <A href="#best">top three brands</A>, then follow the <A href="/articles/how-to-switch-dog-to-fresh-food">10-day switching plan</A>. If you&apos;re unsure about cost, start with a <A href={dietPath("fresh-topper")}>topper</A>.
       </Callout>
     </>
   );

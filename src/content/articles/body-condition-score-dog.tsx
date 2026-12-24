@@ -100,9 +100,9 @@ export function Body() {
       </P>
       <List
         items={[
-          <><strong>Ribs (touch).</strong> Lay your flat hands on your dog&apos;s sides. At an ideal score you feel the ribs easily, under only a thin layer of fat.</>,
-          <><strong>Waist (look from above).</strong> Stand over your dog. You should see a waist narrowing behind the ribs.</>,
-          <><strong>Belly tuck (look from the side).</strong> The belly should rise from the chest toward the hind legs, not hang level or sag.</>,
+          <><strong>Ribs (touch).</strong>{" "}Lay your flat hands on your dog&apos;s sides. At an ideal score you feel the ribs easily, under only a thin layer of fat.</>,
+          <><strong>Waist (look from above).</strong>{" "}Stand over your dog. You should see a waist narrowing behind the ribs.</>,
+          <><strong>Belly tuck (look from the side).</strong>{" "}The belly should rise from the chest toward the hind legs, not hang level or sag.</>,
         ]}
       />
       <P>
@@ -146,7 +146,7 @@ export function Body() {
         No. Body condition measures fat; the muscle condition score measures muscle. The WSAVA notes the two aren&apos;t directly related, and an overweight dog can still have significant muscle loss (<Ext href={WSAVA_MCS}>WSAVA MCS chart</Ext>).
       </P>
       <Callout>
-        <strong>Where to feel for muscle:</strong> loss is usually first noticed along the spine; vets also check the shoulder blades, skull and hips. For older dogs, see our <A href="/articles/senior-dog-nutrition">senior dog nutrition guide</A>.
+        <strong>Where to feel for muscle:</strong>{" "}loss is usually first noticed along the spine; vets also check the shoulder blades, skull and hips. For older dogs, see our <A href="/articles/senior-dog-nutrition">senior dog nutrition guide</A>.
       </Callout>
 
       <H2 id="next-steps">What should you do if your dog scores 6 or more?</H2>
@@ -165,20 +165,20 @@ export function Body() {
       />
       <List
         items={[
-          <><strong>Measure every meal</strong> with a scale or pre-portioned packs; see <A key="f" href="/articles/how-much-fresh-food-to-feed-a-dog">how much to feed</A>.</>,
-          <><strong>Keep treats under about 10%</strong> of daily calories, the WSAVA limit (<Ext key="w" href={WSAVA_FAQ}>WSAVA</Ext>).</>,
-          <><strong>Pick a leaner recipe</strong> if needed; fat drives calories (see <A key="fat" href="/articles/fat-in-dog-food">fat in dog food</A>).</>,
-          <><strong>Re-check every 2 weeks at first.</strong> The WSAVA advises adjusting amounts every 2 weeks initially (<Ext key="w2" href={WSAVA_FAQ}>WSAVA</Ext>).</>,
+          <><strong>Measure every meal</strong>{" "}with a scale or pre-portioned packs; see <A key="f" href="/articles/how-much-fresh-food-to-feed-a-dog">how much to feed</A>.</>,
+          <><strong>Keep treats under about 10%</strong>{" "}of daily calories, the WSAVA limit (<Ext key="w" href={WSAVA_FAQ}>WSAVA</Ext>).</>,
+          <><strong>Pick a leaner recipe</strong>{" "}if needed; fat drives calories (see <A key="fat" href="/articles/fat-in-dog-food">fat in dog food</A>).</>,
+          <><strong>Re-check every 2 weeks at first.</strong>{" "}The WSAVA advises adjusting amounts every 2 weeks initially (<Ext key="w2" href={WSAVA_FAQ}>WSAVA</Ext>).</>,
         ]}
       />
       <P>
-        Our <A href="/articles/dog-food-for-weight-loss">weight-loss calorie guide</A> works through the math step by step. For food options, see <A href={dietPath("weight-management")}>weight management</A> and <A href={dietPath("low-fat")}>low-fat</A> diets.
+        Our <A href="/articles/dog-food-for-weight-loss">weight-loss calorie guide</A>{" "}works through the math step by step. For food options, see <A href={dietPath("weight-management")}>weight management</A>{" "}and <A href={dietPath("low-fat")}>low-fat</A>{" "}diets.
       </P>
 
       <ArticleBrandCard slug="spot-and-tango" />
 
       <P>
-        Comparing fresh plans with portioning built in? See our <A href="/">2026 ranking</A> and <A href="/how-we-rank">how we rank</A>.
+        Comparing fresh plans with portioning built in? See our <A href="/">2026 ranking</A>{" "}and <A href="/how-we-rank">how we rank</A>.
       </P>
     </>
   );

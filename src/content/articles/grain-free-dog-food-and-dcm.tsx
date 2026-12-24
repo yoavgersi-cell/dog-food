@@ -151,7 +151,7 @@ export function Body() {
         Reports surged after the July 2018 announcement and slowed after 2020.
       </P>
       <Callout>
-        <strong>Read these numbers in context.</strong> The FDA itself notes there are an estimated 77 million pet dogs in the US, most eating commercial food without developing DCM. It also saw reporting bias, for example among Golden Retriever owners after breed groups raised awareness, and it believes cases are underreported overall. A rising report count is a signal, not a rate.
+        <strong>Read these numbers in context.</strong>{" "}The FDA itself notes there are an estimated 77 million pet dogs in the US, most eating commercial food without developing DCM. It also saw reporting bias, for example among Golden Retriever owners after breed groups raised awareness, and it believes cases are underreported overall. A rising report count is a signal, not a rate.
       </Callout>
 
       <H2 id="diets">What did the reported diets have in common?</H2>
@@ -182,7 +182,7 @@ export function Body() {
       </P>
       <P>
         When the FDA&apos;s lab network tested grain-free and grain-containing foods, average protein, fat, taurine, methionine and cystine on a dry-matter basis were similar between the two groups.
-        Nearly all the grain-free products also exceeded AAFCO&apos;s 0.65% minimum for methionine plus cystine in adult dog food. Our <A href={ingredientPath("taurine")}>taurine guide</A> covers why many brands now add it anyway.
+        Nearly all the grain-free products also exceeded AAFCO&apos;s 0.65% minimum for methionine plus cystine in adult dog food. Our <A href={ingredientPath("taurine")}>taurine guide</A>{" "}covers why many brands now add it anyway.
       </P>
       <P>
         The FDA&apos;s current view is that non-hereditary DCM is &ldquo;a complex medical condition&rdquo; that may involve genetics, underlying illness and diet, including how ingredients are digested, sourced, processed and formulated (<Ext href={FDA_QA}>FDA Q&amp;A</Ext>).
@@ -213,7 +213,7 @@ export function Body() {
         ]}
       />
       <P>
-        If you do switch, do it gradually; our <A href="/articles/how-to-switch-dog-to-fresh-food">10-day switching plan</A> works for any food change. If you chose grain-free for a suspected allergy, an <A href="/articles/dog-food-allergy-elimination-diet">elimination diet</A> is the way to confirm which food is the problem.
+        If you do switch, do it gradually; our <A href="/articles/how-to-switch-dog-to-fresh-food">10-day switching plan</A>{" "}works for any food change. If you chose grain-free for a suspected allergy, an <A href="/articles/dog-food-allergy-elimination-diet">elimination diet</A>{" "}is the way to confirm which food is the problem.
       </P>
       <ArticleBrandCard slug="spot-and-tango" />
 
@@ -223,7 +223,7 @@ export function Body() {
         The FDA lists decreased energy, coughing, difficulty breathing and episodes of collapse. If you see them, contact your vet as soon as possible, and seek emergency care if the signs are severe and your vet isn&apos;t available (<Ext href={FDA_INVESTIGATION}>FDA</Ext>).
       </P>
       <P>
-        Your vet will ask for a full diet history, so note every food and treat your dog eats. See our <A href={dietPath("heart-health")}>heart health guide</A> and <A href={dietPath("dcm-concerns")}>DCM concerns page</A> for diet considerations.
+        Your vet will ask for a full diet history, so note every food and treat your dog eats. See our <A href={dietPath("heart-health")}>heart health guide</A>{" "}and <A href={dietPath("dcm-concerns")}>DCM concerns page</A>{" "}for diet considerations.
       </P>
 
       <H2 id="fresh-food">What does this mean if you feed fresh food?</H2>
@@ -234,7 +234,7 @@ export function Body() {
         Read the ingredient list on whatever you feed, and check its AAFCO statement and whether it passed feeding trials (<A href="/articles/how-to-read-a-dog-food-label">how to read a dog food label</A>). If you&apos;d rather avoid the question altogether, look at <A href={dietPath("grain-inclusive")}>grain-inclusive recipes</A>.
       </P>
       <P>
-        We list each brand&apos;s recipes and formats in our reviews, including <A href="/reviews/the-farmers-dog">The Farmer&apos;s Dog</A>, <A href="/reviews/ollie">Ollie</A> and <A href="/reviews/spot-and-tango">Spot &amp; Tango</A>, and score every brand with the same <A href="/how-we-rank">published method</A> in our <A href="/">2026 ranking</A>.
+        We list each brand&apos;s recipes and formats in our reviews, including <A href="/reviews/the-farmers-dog">The Farmer&apos;s Dog</A>, <A href="/reviews/ollie">Ollie</A>{" "}and <A href="/reviews/spot-and-tango">Spot &amp; Tango</A>, and score every brand with the same <A href="/how-we-rank">published method</A>{" "}in our <A href="/">2026 ranking</A>.
       </P>
 
       <ArticleBrandCard slug="the-farmers-dog" />

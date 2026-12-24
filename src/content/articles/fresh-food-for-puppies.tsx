@@ -124,7 +124,7 @@ export function Body() {
           ["Adult maintenance", "No", "Meets adult minimums only"],
           ["Intermittent or supplemental feeding only", "No, as a meal", "Toppers and treats; the WSAVA suggests 10% of the diet or less"],
         ]}
-        note={<>A statement can also say whether it was proven by feeding trials or formulated to meet the profile. Our <A href="/articles/how-to-read-a-dog-food-label">label guide</A> explains the difference, and <A href="/articles/aafco-statement-feeding-trials-vs-formulated">AAFCO statements decoded</A> checks 7 brands.</>}
+        note={<>A statement can also say whether it was proven by feeding trials or formulated to meet the profile. Our <A href="/articles/how-to-read-a-dog-food-label">label guide</A>{" "}explains the difference, and <A href="/articles/aafco-statement-feeding-trials-vs-formulated">AAFCO statements decoded</A>{" "}checks 7 brands.</>}
       />
 
       <H2 id="nutrients">How are a puppy&apos;s nutrient needs different from an adult&apos;s?</H2>
@@ -145,7 +145,7 @@ export function Body() {
         note="AAFCO Dog Food Nutrient Profiles. Dry-matter values assume 4,000 kcal/kg; per-1,000 kcal values are the fairer comparison across fresh and dry foods."
       />
       <P>
-        Fresh labels look low on protein because fresh food is mostly water. Convert to dry matter or per 1,000 kcal before you compare; <A href="/articles/fresh-vs-kibble">fresh vs kibble</A> shows the math.
+        Fresh labels look low on protein because fresh food is mostly water. Convert to dry matter or per 1,000 kcal before you compare; <A href="/articles/fresh-vs-kibble">fresh vs kibble</A>{" "}shows the math.
       </P>
 
       <H2 id="calories">How many calories does a puppy need?</H2>
@@ -164,7 +164,7 @@ export function Body() {
         note="Estimates from 70 x kg^0.75 x a life-stage factor, using the puppy's current weight. They are starting points: adjust every couple of weeks to body condition, not to the chart."
       />
       <P>
-        Puppies change weight fast, so recalculate as they grow. Divide the day&apos;s calories by the food&apos;s calories per gram to get the portion; our <A href="/articles/how-much-fresh-food-to-feed-a-dog">feeding guide</A> walks through it.
+        Puppies change weight fast, so recalculate as they grow. Divide the day&apos;s calories by the food&apos;s calories per gram to get the portion; our <A href="/articles/how-much-fresh-food-to-feed-a-dog">feeding guide</A>{" "}walks through it.
       </P>
 
       <H2 id="large-breed">Why do large-breed puppies need special care?</H2>
@@ -175,7 +175,7 @@ export function Body() {
         Calcium matters too. AAFCO&apos;s growth profile for dogs expected to reach 70 lb or more caps calcium at {AAFCO.largeBreedGrowthCaMaxDM}% on a dry-matter basis. So for a Lab, German Shepherd or Great Dane puppy, look for &ldquo;including growth of large size dogs&rdquo; on the label, measure every meal, and don&apos;t add calcium supplements.
       </P>
       <Callout>
-        <strong>Large-breed checklist:</strong> a statement that covers large-size growth, measured meals rather than a full bowl, a lean body condition (4 out of 9), and no added calcium. See our <A href={bestForPath("large-breed-puppy")}>large-breed puppy guide</A>. For a breed example with each brand&apos;s statement checked, see our <A href="/articles/best-fresh-dog-food-for-german-shepherds">German Shepherd food guide</A>.
+        <strong>Large-breed checklist:</strong>{" "}a statement that covers large-size growth, measured meals rather than a full bowl, a lean body condition (4 out of 9), and no added calcium. See our <A href={bestForPath("large-breed-puppy")}>large-breed puppy guide</A>. For a breed example with each brand&apos;s statement checked, see our <A href="/articles/best-fresh-dog-food-for-german-shepherds">German Shepherd food guide</A>.
       </Callout>
 
       <H2 id="small-breed">What about small-breed and toy puppies?</H2>
@@ -183,7 +183,7 @@ export function Body() {
         They eat tiny amounts in absolute terms but burn more energy per pound, so meals need to be regular and the food needs enough calories per bite. Feed several small meals a day rather than one or two, and keep the schedule consistent.
       </P>
       <P>
-        Small dogs are also where fresh food costs the least per day, because total calories are low. Our <A href={bestForPath("small-breed-puppy")}>small-breed puppy guide</A> has the numbers.
+        Small dogs are also where fresh food costs the least per day, because total calories are low. Our <A href={bestForPath("small-breed-puppy")}>small-breed puppy guide</A>{" "}has the numbers.
       </P>
       <ArticleBrandCard slug="spot-and-tango" />
 
@@ -193,7 +193,7 @@ export function Body() {
         We don&apos;t recommend it. The WSAVA warns that unbalanced diets are &ldquo;especially detrimental for puppies and kittens, that may suffer from painful skeletal disorders and pathological fractures,&rdquo; and that raw diets carry a high risk of bacterial contamination (<Ext href={WSAVA_RAW}>WSAVA</Ext>).
       </P>
       <P>
-        Puppies also live close to the floor, the bowl and young children. Gently cooked fresh food that is complete for growth avoids both problems; <A href="/articles/is-raw-dog-food-safe">is raw dog food safe?</A> covers the evidence.
+        Puppies also live close to the floor, the bowl and young children. Gently cooked fresh food that is complete for growth avoids both problems; <A href="/articles/is-raw-dog-food-safe">is raw dog food safe?</A>{" "}covers the evidence.
       </P>
 
       <H2 id="switch">How should you switch a puppy to fresh food?</H2>
@@ -201,7 +201,7 @@ export function Body() {
         Gradually. The WSAVA advises a slow transition over at least 3 days in healthy pets, longer in animals with health problems (<Ext href={WSAVA_FAQ}>WSAVA</Ext>). We prefer about 10 days for a move to fresh food, mixing by calories rather than by cups.
       </P>
       <P>
-        Keep the total calories at the puppy level throughout, and see our <A href="/articles/how-to-switch-dog-to-fresh-food">10-day switching plan</A> for the day-by-day split. A puppy with diarrhoea that lasts, vomiting or lethargy needs a vet, not a slower schedule.
+        Keep the total calories at the puppy level throughout, and see our <A href="/articles/how-to-switch-dog-to-fresh-food">10-day switching plan</A>{" "}for the day-by-day split. A puppy with diarrhoea that lasts, vomiting or lethargy needs a vet, not a slower schedule.
       </P>
 
       <H2 id="treats">How many treats can a puppy have?</H2>
@@ -214,8 +214,8 @@ export function Body() {
         Any brand whose recipe carries a growth or all-life-stages statement that fits your puppy&apos;s adult size. We&apos;re verifying each brand&apos;s statements recipe by recipe, so always confirm on the pack or the brand&apos;s recipe page before you order.
       </P>
       <P>
-        Start with our <A href={bestForPath("puppy")}>best food for puppies</A> guide and the brand reviews for <A href="/reviews/the-farmers-dog">The Farmer&apos;s Dog</A>, <A href="/reviews/ollie">Ollie</A> and <A href="/reviews/spot-and-tango">Spot &amp; Tango</A>.
-        Every brand is scored the same way in our <A href="/">2026 ranking</A> (<A href="/how-we-rank">how we rank</A>), and <A href="/articles/fresh-dog-food-guide">fresh dog food explained</A> covers the format itself.
+        Start with our <A href={bestForPath("puppy")}>best food for puppies</A>{" "}guide and the brand reviews for <A href="/reviews/the-farmers-dog">The Farmer&apos;s Dog</A>, <A href="/reviews/ollie">Ollie</A>{" "}and <A href="/reviews/spot-and-tango">Spot &amp; Tango</A>.
+        Every brand is scored the same way in our <A href="/">2026 ranking</A>{" "}(<A href="/how-we-rank">how we rank</A>), and <A href="/articles/fresh-dog-food-guide">fresh dog food explained</A>{" "}covers the format itself.
       </P>
 
       <ArticleBrandCard slug="the-farmers-dog" />

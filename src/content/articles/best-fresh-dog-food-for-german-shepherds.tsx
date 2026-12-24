@@ -121,7 +121,7 @@ export function Body() {
         note="Resting energy = 70 x kg^0.75; factors 1.6 (neutered adult), 1.4 (senior), 1.0 at target weight. Starting estimates: weigh your dog and adjust. Working and very active dogs need more."
       />
       <P>
-        Males and females differ by about {fmt(kcalPerDayForLb(MALE_LB) - kcalPerDayForLb(FEMALE_LB))} kcal a day at their medians, so don&apos;t feed a female by a male&apos;s chart. Our <A href="/articles/how-much-fresh-food-to-feed-a-dog">feeding guide</A> turns calories into portions.
+        Males and females differ by about {fmt(kcalPerDayForLb(MALE_LB) - kcalPerDayForLb(FEMALE_LB))} kcal a day at their medians, so don&apos;t feed a female by a male&apos;s chart. Our <A href="/articles/how-much-fresh-food-to-feed-a-dog">feeding guide</A>{" "}turns calories into portions.
       </P>
 
       <H2 id="health">What health problems should a German Shepherd&apos;s diet account for?</H2>
@@ -147,7 +147,7 @@ export function Body() {
         The study also found median longevity of 10.3 years, with musculoskeletal disorders (16.3%) and inability to stand (14.9%) the most common recorded causes of death. The authors note earlier reports of the breed&apos;s predisposition to inflammatory bowel disease and exocrine pancreatic insufficiency, both of which need a vet-led diet.
       </P>
       <Callout>
-        <strong>Gut problems need a diagnosis first.</strong> Ongoing diarrhoea or weight loss in a German Shepherd should go to your vet before any food change. See <A href={dietPath("sensitive-stomach")}>sensitive stomach</A> options once your vet has ruled out a medical cause.
+        <strong>Gut problems need a diagnosis first.</strong>{" "}Ongoing diarrhoea or weight loss in a German Shepherd should go to your vet before any food change. See <A href={dietPath("sensitive-stomach")}>sensitive stomach</A>{" "}options once your vet has ruled out a medical cause.
       </Callout>
 
       <TopProviders
@@ -170,7 +170,7 @@ export function Body() {
         note="From each brand's own AAFCO statement as recorded in our brand data (one representative statement per brand). Check the statement on the exact recipe you buy."
       />
       <P>
-        Redbarn&apos;s air-dried beef is formulated for all life stages <em>except</em> growth of large-size dogs, so it isn&apos;t a German Shepherd puppy food. See our <A href={bestForPath("large-breed-puppy")}>large-breed puppy guide</A> and <A href="/articles/fresh-food-for-puppies">fresh food for puppies</A>.
+        Redbarn&apos;s air-dried beef is formulated for all life stages <em>except</em>{" "}growth of large-size dogs, so it isn&apos;t a German Shepherd puppy food. See our <A href={bestForPath("large-breed-puppy")}>large-breed puppy guide</A>{" "}and <A href="/articles/fresh-food-for-puppies">fresh food for puppies</A>.
       </P>
 
       <H2 id="grams">How much fresh food should a German Shepherd eat a day?</H2>
@@ -206,7 +206,7 @@ export function Body() {
         note={`Guaranteed-analysis minimums from each brand's label. AAFCO adult minimums: ${AAFCO.adult.proteinPer1000} g protein, ${AAFCO.adult.fatPer1000} g fat per 1,000 kcal. Figures are for one representative recipe per brand; protein and fat alone don't confirm a food is complete.`}
       />
       <P>
-        All clear the protein minimum comfortably. For a German Shepherd carrying extra weight, fat per 1,000 kcal is the number to watch; see <A href="/articles/fat-in-dog-food">fat in dog food</A> and <A href="/articles/how-much-protein-does-a-dog-need">protein per 1,000 kcal</A>.
+        All clear the protein minimum comfortably. For a German Shepherd carrying extra weight, fat per 1,000 kcal is the number to watch; see <A href="/articles/fat-in-dog-food">fat in dog food</A>{" "}and <A href="/articles/how-much-protein-does-a-dog-need">protein per 1,000 kcal</A>.
       </P>
 
       <H2 id="weight">Why does weight control matter so much for German Shepherds?</H2>
@@ -215,10 +215,10 @@ export function Body() {
       </P>
       <List
         items={[
-          <><strong>Score body condition monthly.</strong> Ribs easy to feel, a visible waist; see our <A key="b" href="/articles/body-condition-score-dog">body condition guide</A>.</>,
-          <><strong>Feed to the target weight if needed.</strong> Our <A key="w" href="/articles/dog-food-for-weight-loss">weight-loss calorie guide</A> shows the math.</>,
-          <><strong>Count treats and chews.</strong> Big dogs get big chews; keep extras under about 10% of calories.</>,
-          <><strong>Ask about joint support.</strong> See <A key="j" href={dietPath("joint-health")}>joint-health diets</A> and talk to your vet.</>,
+          <><strong>Score body condition monthly.</strong>{" "}Ribs easy to feel, a visible waist; see our <A key="b" href="/articles/body-condition-score-dog">body condition guide</A>.</>,
+          <><strong>Feed to the target weight if needed.</strong>{" "}Our <A key="w" href="/articles/dog-food-for-weight-loss">weight-loss calorie guide</A>{" "}shows the math.</>,
+          <><strong>Count treats and chews.</strong>{" "}Big dogs get big chews; keep extras under about 10% of calories.</>,
+          <><strong>Ask about joint support.</strong>{" "}See <A key="j" href={dietPath("joint-health")}>joint-health diets</A>{" "}and talk to your vet.</>,
         ]}
       />
 
@@ -239,18 +239,18 @@ export function Body() {
         note="From the price bases in our brand data (We Feed Raw plan starting price; Redbarn 5 lb bag one-time price). Other brands quote per meal without calories, so we can't compute a comparable figure."
       />
       <P>
-        To cut cost, a <A href="/articles/fresh-dog-food-topper-vs-full-meal">fresh topper</A> on a complete base diet keeps some fresh food in the bowl for less. For subscription brands, see <A href="/articles/how-much-does-the-farmers-dog-cost">The Farmer&apos;s Dog</A> and <A href="/articles/how-much-does-ollie-cost">Ollie</A> cost breakdowns, or <A href={comparePath("the-farmers-dog-vs-ollie")}>The Farmer&apos;s Dog vs Ollie</A>.
+        To cut cost, a <A href="/articles/fresh-dog-food-topper-vs-full-meal">fresh topper</A>{" "}on a complete base diet keeps some fresh food in the bowl for less. For subscription brands, see <A href="/articles/how-much-does-the-farmers-dog-cost">The Farmer&apos;s Dog</A>{" "}and <A href="/articles/how-much-does-ollie-cost">Ollie</A>{" "}cost breakdowns, or <A href={comparePath("the-farmers-dog-vs-ollie")}>The Farmer&apos;s Dog vs Ollie</A>.
       </P>
 
       <H2 id="switch">How do you switch a German Shepherd to fresh food?</H2>
       <P>
-        Slowly, over about 10 days, mixing by calories rather than cups. With diarrhoea recorded in 5.24% of German Shepherds (<Ext href={VC_GSD}>O&apos;Neill et al., 2017</Ext>), a gradual switch is worth it. Follow our <A href="/articles/how-to-switch-dog-to-fresh-food">10-day plan</A>; if itchy skin or ear problems are the reason for switching, read our <A href="/articles/dog-food-allergy-elimination-diet">elimination diet guide</A> first.
+        Slowly, over about 10 days, mixing by calories rather than cups. With diarrhoea recorded in 5.24% of German Shepherds (<Ext href={VC_GSD}>O&apos;Neill et al., 2017</Ext>), a gradual switch is worth it. Follow our <A href="/articles/how-to-switch-dog-to-fresh-food">10-day plan</A>; if itchy skin or ear problems are the reason for switching, read our <A href="/articles/dog-food-allergy-elimination-diet">elimination diet guide</A>{" "}first.
       </P>
 
       <ArticleBrandCard slug="ollie" />
 
       <P>
-        See every brand compared on our <A href={bestForPath("german-shepherd")}>German Shepherd hub</A> and in our <A href="/">2026 ranking</A>. Older dogs: see <A href="/articles/senior-dog-nutrition">senior dog nutrition</A>. Another large breed: our <A href="/articles/best-fresh-dog-food-for-labs">Labrador food guide</A>.
+        See every brand compared on our <A href={bestForPath("german-shepherd")}>German Shepherd hub</A>{" "}and in our <A href="/">2026 ranking</A>. Older dogs: see <A href="/articles/senior-dog-nutrition">senior dog nutrition</A>. Another large breed: our <A href="/articles/best-fresh-dog-food-for-labs">Labrador food guide</A>.
       </P>
     </>
   );

@@ -170,14 +170,14 @@ export function Body() {
       </P>
       <List
         items={[
-          <><strong>Puppies:</strong> labelled for all life stages, including <A key="lp" href="/articles/fresh-food-for-puppies">large-breed growth</A>, by formulation.</>,
-          <><strong>Allergies:</strong> Cod + Salmon is grain- and poultry-free, but every recipe contains fish or fish oil. See <A key="fa" href={dietPath("food-allergies")}>food allergies</A>.</>,
-          <><strong>Weight or pancreatitis:</strong> it isn&apos;t a low-fat food. Pick Cod + Salmon (15% fat) over Beef (27%), and ask your vet first after pancreatitis.</>,
-          <><strong>Evidence:</strong> the &ldquo;50% more digestible than kibble&rdquo; claim cites an unpublished 2024 lab study, so we treat it as marketing.</>,
+          <><strong>Puppies:</strong>{" "}labelled for all life stages, including <A key="lp" href="/articles/fresh-food-for-puppies">large-breed growth</A>, by formulation.</>,
+          <><strong>Allergies:</strong>{" "}Cod + Salmon is grain- and poultry-free, but every recipe contains fish or fish oil. See <A key="fa" href={dietPath("food-allergies")}>food allergies</A>.</>,
+          <><strong>Weight or pancreatitis:</strong>{" "}it isn&apos;t a low-fat food. Pick Cod + Salmon (15% fat) over Beef (27%), and ask your vet first after pancreatitis.</>,
+          <><strong>Evidence:</strong>{" "}the &ldquo;50% more digestible than kibble&rdquo; claim cites an unpublished 2024 lab study, so we treat it as marketing.</>,
         ]}
       />
       <P>
-        Storage is the big practical win: no fridge, 12 months unopened and eight weeks once open (<Ext href={ST_FAQ}>FAQ</Ext>). That&apos;s why we recommend it for <A href={bestForPath("apartment-dog")}>apartment dogs</A> and anyone short on freezer space.
+        Storage is the big practical win: no fridge, 12 months unopened and eight weeks once open (<Ext href={ST_FAQ}>FAQ</Ext>). That&apos;s why we recommend it for <A href={bestForPath("apartment-dog")}>apartment dogs</A>{" "}and anyone short on freezer space.
       </P>
 
       <H2 id="comparisons">How does UnKibble compare with air-dried food, fresh food and kibble?</H2>
@@ -199,7 +199,7 @@ export function Body() {
       </P>
 
       <Callout>
-        <strong>Our take:</strong> UnKibble is the strongest option we&apos;ve found for whole-food ingredients without a freezer. Choose Cod + Salmon or Turkey if fat is a concern, use the scoop exactly, and switch over 7-10 days.
+        <strong>Our take:</strong>{" "}UnKibble is the strongest option we&apos;ve found for whole-food ingredients without a freezer. Choose Cod + Salmon or Turkey if fat is a concern, use the scoop exactly, and switch over 7-10 days.
       </Callout>
 
       <ArticleBrandCard slug="spot-and-tango" />

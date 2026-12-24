@@ -201,7 +201,7 @@ export function Body() {
         The 2021 trial&apos;s funding is reported by <Ext href={ILLINOIS_2021_FUNDING}>Veterinary Practice News</Ext>.
       </P>
       <Callout>
-        <strong>Our read:</strong> &ldquo;more digestible&rdquo; is well supported. &ldquo;Healthier&rdquo; is not yet proven. That is the standard we hold brand claims to in our <A href="/reviews/the-farmers-dog">Farmer&apos;s Dog review</A> and <A href="/reviews/ollie">Ollie review</A>.
+        <strong>Our read:</strong>{" "}&ldquo;more digestible&rdquo; is well supported. &ldquo;Healthier&rdquo; is not yet proven. That is the standard we hold brand claims to in our <A href="/reviews/the-farmers-dog">Farmer&apos;s Dog review</A>{" "}and <A href="/reviews/ollie">Ollie review</A>.
       </Callout>
 
       <H2 id="volume">Why does a fresh-food bowl look so much bigger?</H2>
@@ -223,7 +223,7 @@ export function Body() {
       />
       <P>
         Two things jump out. First, &ldquo;11% protein&rdquo; on a fresh label is not low: on a dry-matter basis it is {one(dryMatter(FRESH.protein, FRESH.moisture))}%, well above kibble&apos;s {one(dryMatter(KIBBLE.protein, KIBBLE.moisture))}% and far above AAFCO&apos;s adult minimum of {AAFCO.adult.proteinDM}% DM.
-        Our guide to <A href="/articles/how-to-read-a-dog-food-label">reading a dog food label</A> walks through that conversion.
+        Our guide to <A href="/articles/how-to-read-a-dog-food-label">reading a dog food label</A>{" "}walks through that conversion.
       </P>
       <P>
         Second, the fresh bowl weighs nearly {one(gramsFresh / gramsKibble)}x as much for the same energy. That is why you can&apos;t swap cups for cups. Convert by calories, using our <A href="/articles/how-much-fresh-food-to-feed-a-dog">fresh feeding guide</A>.
@@ -244,7 +244,7 @@ export function Body() {
         Expect smaller, firmer stools once your dog adjusts, and possibly a softer few days during the switch. Smaller volume is the digestibility finding above, showing up in your yard.
       </P>
       <P>
-        Switch over about 10 days, moving roughly a quarter of the calories at a time; our <A href="/articles/how-to-switch-dog-to-fresh-food">transition plan</A> lays out each day.
+        Switch over about 10 days, moving roughly a quarter of the calories at a time; our <A href="/articles/how-to-switch-dog-to-fresh-food">transition plan</A>{" "}lays out each day.
         Dogs with a history of stomach trouble should go slower; see <A href={dietPath("sensitive-stomach")}>fresh food for sensitive stomachs</A>.
       </P>
 
@@ -263,7 +263,7 @@ export function Body() {
         That is owner testimony, not a trial, and the reviews sit on the brands&apos; own profiles. Still, it matches what feeding trials can&apos;t easily measure: dogs choose taste and smell.
       </P>
       <P>
-        You can read every one of those reviews on our <A href="/reviews/spot-and-tango">Spot &amp; Tango</A> and <A href="/reviews/the-pets-table">The Pets Table</A> review pages. For a dog that walks away from its bowl, see our <A href={bestForPath("picky-eater")}>best food for picky eaters</A>.
+        You can read every one of those reviews on our <A href="/reviews/spot-and-tango">Spot &amp; Tango</A>{" "}and <A href="/reviews/the-pets-table">The Pets Table</A>{" "}review pages. For a dog that walks away from its bowl, see our <A href={bestForPath("picky-eater")}>best food for picky eaters</A>.
       </P>
 
       <H2 id="same">What stays the same whether you feed fresh or kibble?</H2>
@@ -271,7 +271,7 @@ export function Body() {
         Completeness and calories stay the same. A food is only complete and balanced if its AAFCO nutritional adequacy statement covers your dog&apos;s life stage, and that is true of a $5 bag and a $15 box alike.
       </P>
       <P>
-        Calories still decide weight. Vets rated <strong>59% of US dogs overweight or obese</strong> in the Association for Pet Obesity Prevention&apos;s 2022 survey (<Ext href={APOP}>APOP, 2022</Ext>), and overfeeding fresh food adds weight as surely as overfeeding kibble.
+        Calories still decide weight. Vets rated <strong>59% of US dogs overweight or obese</strong>{" "}in the Association for Pet Obesity Prevention&apos;s 2022 survey (<Ext href={APOP}>APOP, 2022</Ext>), and overfeeding fresh food adds weight as surely as overfeeding kibble.
         If weight is your goal, start with <A href="/articles/dog-food-for-weight-loss">fresh food for weight management</A>.
       </P>
 
@@ -281,7 +281,7 @@ export function Body() {
       </P>
       <P>
         The middle path works well: replace about 25% of calories with fresh food (<A href="/articles/fresh-dog-food-topper-vs-full-meal">fresh toppers</A>, <A href={dietPath("mixed-feeding")}>mixed feeding</A>).
-        For the cost question, read <A href="/articles/is-fresh-dog-food-worth-it">is fresh dog food worth it?</A> To pick a brand, start with our <A href="/">2026 ranking</A> or the head-to-head <A href={comparePath("the-farmers-dog-vs-ollie")}>The Farmer&apos;s Dog vs Ollie</A>, scored with our <A href="/how-we-rank">published rubric</A>.
+        For the cost question, read <A href="/articles/is-fresh-dog-food-worth-it">is fresh dog food worth it?</A>{" "}To pick a brand, start with our <A href="/">2026 ranking</A>{" "}or the head-to-head <A href={comparePath("the-farmers-dog-vs-ollie")}>The Farmer&apos;s Dog vs Ollie</A>, scored with our <A href="/how-we-rank">published rubric</A>.
       </P>
 
       <ArticleBrandCard slug="ollie" />

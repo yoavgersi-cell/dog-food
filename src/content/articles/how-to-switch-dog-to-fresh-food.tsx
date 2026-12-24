@@ -127,7 +127,7 @@ export function Body() {
         The study didn&apos;t test a gradual switch, so it can&apos;t tell us how much stepping down helps. But it shows the gut needs most of a week to adjust, which is exactly the window a gradual switch covers.
       </P>
       <Callout>
-        <strong>The short version:</strong> a gut needs about a week to re-settle after a diet change. Spreading the change over 10 days means it never has to absorb the whole jump at once.
+        <strong>The short version:</strong>{" "}a gut needs about a week to re-settle after a diet change. Spreading the change over 10 days means it never has to absorb the whole jump at once.
       </Callout>
 
       <H2 id="plan">What does a 10-day switch to fresh food look like?</H2>
@@ -155,7 +155,7 @@ export function Body() {
       </P>
       <P>
         In our example, the same 25% of calories is about {fmt(gramsFor(k25 * 0.25, KIBBLE_KCAL_PER_KG))} g of kibble but {fmt(gramsFor(k25 * 0.25, FRESH_KCAL_PER_KG))} g of fresh food. That&apos;s why the fresh portion looks so big, and why a pre-portioned plan helps.
-        Our <A href="/articles/how-much-fresh-food-to-feed-a-dog">feeding guide</A> shows how to set the daily total, and <A href="/articles/fresh-vs-kibble">fresh vs kibble</A> explains the water difference.
+        Our <A href="/articles/how-much-fresh-food-to-feed-a-dog">feeding guide</A>{" "}shows how to set the daily total, and <A href="/articles/fresh-vs-kibble">fresh vs kibble</A>{" "}explains the water difference.
       </P>
       <Table
         caption="Daily calories by body weight, neutered adult dogs"
@@ -189,7 +189,7 @@ export function Body() {
         Never swap out a prescription diet without your vet&apos;s agreement.
       </P>
       <P>
-        For dogs with delicate digestion, see <A href={dietPath("sensitive-stomach")}>fresh food for sensitive stomachs</A>. If your vet suspects a food allergy, follow their <A href="/articles/dog-food-allergy-elimination-diet">elimination diet plan</A> instead of a routine switch. For older dogs, our <A href="/articles/senior-dog-nutrition">senior dog guide</A> covers lower calorie needs.
+        For dogs with delicate digestion, see <A href={dietPath("sensitive-stomach")}>fresh food for sensitive stomachs</A>. If your vet suspects a food allergy, follow their <A href="/articles/dog-food-allergy-elimination-diet">elimination diet plan</A>{" "}instead of a routine switch. For older dogs, our <A href="/articles/senior-dog-nutrition">senior dog guide</A>{" "}covers lower calorie needs.
       </P>
 
       <H2 id="puppies">How should puppies switch to fresh food?</H2>
@@ -197,7 +197,7 @@ export function Body() {
         The same gradual pattern works, with two extra checks. First, the fresh food must be complete for growth: its AAFCO statement should say &ldquo;growth&rdquo; or &ldquo;all life stages&rdquo;, not adult maintenance only (<A href="/articles/how-to-read-a-dog-food-label">how to read the label</A>).
       </P>
       <P>
-        Second, puppies need far more calories per pound than adults, so total daily calories must stay at the puppy level throughout. See our <A href="/articles/fresh-food-for-puppies">guide to fresh food for puppies</A> for the growth rules and calorie numbers.
+        Second, puppies need far more calories per pound than adults, so total daily calories must stay at the puppy level throughout. See our <A href="/articles/fresh-food-for-puppies">guide to fresh food for puppies</A>{" "}for the growth rules and calorie numbers.
       </P>
 
       <H2 id="picky">What if your dog won&apos;t eat the fresh food?</H2>
@@ -205,7 +205,7 @@ export function Body() {
         Picky eating is one of the most common reasons owners try fresh food in the first place. If yours hesitates, keep the share of new food small for longer and let acceptance set the pace.
       </P>
       <P>
-        AAHA suggests simple flavour helpers for dogs during a switch, such as a little low-salt chicken or beef broth (<Ext href={AAHA}>AAHA, 2021</Ext>). Our <A href={bestForPath("picky-eater")}>picky eater guide</A> covers which brands fussy dogs tend to prefer.
+        AAHA suggests simple flavour helpers for dogs during a switch, such as a little low-salt chicken or beef broth (<Ext href={AAHA}>AAHA, 2021</Ext>). Our <A href={bestForPath("picky-eater")}>picky eater guide</A>{" "}covers which brands fussy dogs tend to prefer.
       </P>
 
       <H2 id="handling">How should you thaw and store fresh food during the switch?</H2>
@@ -214,7 +214,7 @@ export function Body() {
         Those are the FDA&apos;s standard pet food handling steps, and it advises following them &ldquo;no matter what type of pet food you feed&rdquo; (<Ext href={FDA_HANDLING}>FDA</Ext>).
       </P>
       <P>
-        Wash bowls after each meal and your hands after handling the food. If you&apos;re considering raw rather than cooked fresh food, read <A href="/articles/is-raw-dog-food-safe">is raw dog food safe?</A> first.
+        Wash bowls after each meal and your hands after handling the food. If you&apos;re considering raw rather than cooked fresh food, read <A href="/articles/is-raw-dog-food-safe">is raw dog food safe?</A>{" "}first.
       </P>
 
       <H2 id="after">What happens after the switch?</H2>
@@ -222,8 +222,8 @@ export function Body() {
         Weigh your dog and check its body condition two to four weeks in. If it&apos;s gaining or losing, adjust the daily calories in small steps and re-check after a couple of weeks. Fresh plans portion to a starting estimate, not a guarantee.
       </P>
       <P>
-        You don&apos;t have to go 100% fresh. Many owners stop at a <A href="/articles/fresh-dog-food-topper-vs-full-meal">fresh topper</A> or a <A href={dietPath("mixed-feeding")}>mixed plan</A> to control cost; <A href="/articles/is-fresh-dog-food-worth-it">is fresh dog food worth it?</A> covers the trade-off.
-        To choose a brand, start with our <A href="/">2026 ranking</A> or <A href="/compare/the-farmers-dog-vs-ollie">The Farmer&apos;s Dog vs Ollie</A>.
+        You don&apos;t have to go 100% fresh. Many owners stop at a <A href="/articles/fresh-dog-food-topper-vs-full-meal">fresh topper</A>{" "}or a <A href={dietPath("mixed-feeding")}>mixed plan</A>{" "}to control cost; <A href="/articles/is-fresh-dog-food-worth-it">is fresh dog food worth it?</A>{" "}covers the trade-off.
+        To choose a brand, start with our <A href="/">2026 ranking</A>{" "}or <A href="/compare/the-farmers-dog-vs-ollie">The Farmer&apos;s Dog vs Ollie</A>.
       </P>
 
       <ArticleBrandCard slug="ollie" />

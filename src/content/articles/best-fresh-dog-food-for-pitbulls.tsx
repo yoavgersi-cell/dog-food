@@ -129,7 +129,7 @@ export function Body() {
         note={`UK vet records put the median Staffordshire Bull Terrier at ${SBT_KG} kg (${SBT_LB} lb), above the AKC range; that figure includes every dog with a weight recorded, not just ideal-weight adults (Pegram et al., 2020).`}
       />
       <P>
-        For a mix, use your own dog&apos;s weight at a healthy body condition, not the breed range. Our <A href="/articles/body-condition-score-dog">body condition guide</A> shows how to check.
+        For a mix, use your own dog&apos;s weight at a healthy body condition, not the breed range. Our <A href="/articles/body-condition-score-dog">body condition guide</A>{" "}shows how to check.
       </P>
 
       <H2 id="calories">How many calories does a pit bull need?</H2>
@@ -149,7 +149,7 @@ export function Body() {
         note="Resting energy = 70 x kg^0.75; factors 1.6 (neutered adult), 2.0 (active), 1.4 (senior), 1.0 at target weight. Starting estimates: weigh your dog and adjust."
       />
       <P>
-        A 50 lb and a 60 lb dog differ by about {fmt(kcalPerDayForLb(60) - kcalPerDayForLb(50))} kcal a day, so a pit bull&apos;s own weight matters more than its label. Our <A href="/articles/how-much-fresh-food-to-feed-a-dog">feeding guide</A> turns calories into portions.
+        A 50 lb and a 60 lb dog differ by about {fmt(kcalPerDayForLb(60) - kcalPerDayForLb(50))} kcal a day, so a pit bull&apos;s own weight matters more than its label. Our <A href="/articles/how-much-fresh-food-to-feed-a-dog">feeding guide</A>{" "}turns calories into portions.
       </P>
 
       <H2 id="health">What health problems should a pit bull&apos;s diet account for?</H2>
@@ -189,10 +189,10 @@ export function Body() {
       </P>
       <List
         items={[
-          <><strong>See your vet first.</strong> Fleas, mites and infections cause itch too; the study notes Staffies have a known predisposition to juvenile-onset demodicosis.</>,
-          <><strong>Test food properly.</strong> If your vet suspects a food allergy, a single new protein for about 8 weeks is the only reliable test; see our <A key="e" href="/articles/dog-food-allergy-elimination-diet">elimination diet guide</A>.</>,
-          <><strong>Look at the fat.</strong> Omega-3s (EPA and DHA) from fish oil support the skin barrier; see our <A key="o" href="/articles/omega-3-for-dogs">omega-3 dosing guide</A>, <A key="f" href="/articles/fat-in-dog-food">fat in dog food</A> and <A key="s" href={dietPath("skin-and-coat")}>skin and coat diets</A>.</>,
-          <><strong>Keep one food at a time.</strong> Rotating proteins makes a later elimination trial harder; see <A key="a" href={dietPath("allergies")}>diets for dogs with allergies</A>.</>,
+          <><strong>See your vet first.</strong>{" "}Fleas, mites and infections cause itch too; the study notes Staffies have a known predisposition to juvenile-onset demodicosis.</>,
+          <><strong>Test food properly.</strong>{" "}If your vet suspects a food allergy, a single new protein for about 8 weeks is the only reliable test; see our <A key="e" href="/articles/dog-food-allergy-elimination-diet">elimination diet guide</A>.</>,
+          <><strong>Look at the fat.</strong>{" "}Omega-3s (EPA and DHA) from fish oil support the skin barrier; see our <A key="o" href="/articles/omega-3-for-dogs">omega-3 dosing guide</A>, <A key="f" href="/articles/fat-in-dog-food">fat in dog food</A>{" "}and <A key="s" href={dietPath("skin-and-coat")}>skin and coat diets</A>.</>,
+          <><strong>Keep one food at a time.</strong>{" "}Rotating proteins makes a later elimination trial harder; see <A key="a" href={dietPath("allergies")}>diets for dogs with allergies</A>.</>,
         ]}
       />
 
@@ -207,7 +207,7 @@ export function Body() {
         note="From each brand's own AAFCO statement as recorded in our brand data (one representative statement per brand). 'All life stages' without large-size growth is fine for puppies expected to stay under 70 lb. Check the statement on the exact recipe you buy."
       />
       <P>
-        See our <A href="/articles/fresh-food-for-puppies">fresh food for puppies</A> guide and, for big puppies, the <A href={bestForPath("large-breed-puppy")}>large-breed puppy hub</A>.
+        See our <A href="/articles/fresh-food-for-puppies">fresh food for puppies</A>{" "}guide and, for big puppies, the <A href={bestForPath("large-breed-puppy")}>large-breed puppy hub</A>.
       </P>
 
       <H2 id="grams">How much fresh food should a pit bull eat a day?</H2>
@@ -227,7 +227,7 @@ export function Body() {
         note="Calories per kg from each brand's own label (verified in our brand data). The Farmer's Dog and Ollie don't publish calories per kg on public pages, so their packs are portioned for you."
       />
       <Callout>
-        <strong>Muscle hides fat:</strong> a pit bull can look fit while carrying extra weight. Feel for ribs every 2 weeks rather than judging by eye, and cut portions by about 10% if you can&apos;t feel them easily.
+        <strong>Muscle hides fat:</strong>{" "}a pit bull can look fit while carrying extra weight. Feel for ribs every 2 weeks rather than judging by eye, and cut portions by about 10% if you can&apos;t feel them easily.
       </Callout>
 
       <H2 id="protein-fat">How much protein and fat should a pit bull&apos;s food have?</H2>
@@ -244,7 +244,7 @@ export function Body() {
         note="Guaranteed-analysis minimums from each brand's label; one representative recipe per brand. Protein and fat alone don't confirm a food is complete."
       />
       <P>
-        See <A href="/articles/how-much-protein-does-a-dog-need">how much protein a dog needs</A> and our <A href={dietPath("weight-management")}>weight management</A> diets.
+        See <A href="/articles/how-much-protein-does-a-dog-need">how much protein a dog needs</A>{" "}and our <A href={dietPath("weight-management")}>weight management</A>{" "}diets.
       </P>
 
       <H2 id="seizures">Should a pit bull with seizures eat a special diet?</H2>
@@ -269,7 +269,7 @@ export function Body() {
         note="From the price bases in our brand data (We Feed Raw plan starting price; Redbarn 5 lb bag one-time price). Other brands quote per meal without calories, so we can't compute a comparable figure."
       />
       <P>
-        To cut cost, a <A href="/articles/fresh-dog-food-topper-vs-full-meal">fresh topper</A> keeps some fresh food in the bowl. See <A href="/articles/how-much-does-the-farmers-dog-cost">The Farmer&apos;s Dog</A> and <A href="/articles/how-much-does-ollie-cost">Ollie</A> cost breakdowns, or <A href={comparePath("the-farmers-dog-vs-ollie")}>The Farmer&apos;s Dog vs Ollie</A>.
+        To cut cost, a <A href="/articles/fresh-dog-food-topper-vs-full-meal">fresh topper</A>{" "}keeps some fresh food in the bowl. See <A href="/articles/how-much-does-the-farmers-dog-cost">The Farmer&apos;s Dog</A>{" "}and <A href="/articles/how-much-does-ollie-cost">Ollie</A>{" "}cost breakdowns, or <A href={comparePath("the-farmers-dog-vs-ollie")}>The Farmer&apos;s Dog vs Ollie</A>.
       </P>
 
       <H2 id="switch">How do you switch a pit bull to fresh food?</H2>
@@ -280,7 +280,7 @@ export function Body() {
       <ArticleBrandCard slug="ollie" />
 
       <P>
-        See every brand compared on our <A href={bestForPath("american-pit-bull-terrier")}>Pit Bull hub</A>, the <A href={bestForPath("american-staffordshire-terrier")}>AmStaff</A> and <A href={bestForPath("staffordshire-bull-terrier")}>Staffie</A> hubs, our <A href="/">2026 ranking</A>, and our <A href="/articles/best-fresh-dog-food-for-labs">Lab guide</A> for another breed that gains weight easily.
+        See every brand compared on our <A href={bestForPath("american-pit-bull-terrier")}>Pit Bull hub</A>, the <A href={bestForPath("american-staffordshire-terrier")}>AmStaff</A>{" "}and <A href={bestForPath("staffordshire-bull-terrier")}>Staffie</A>{" "}hubs, our <A href="/">2026 ranking</A>, and our <A href="/articles/best-fresh-dog-food-for-labs">Lab guide</A>{" "}for another breed that gains weight easily.
       </P>
     </>
   );

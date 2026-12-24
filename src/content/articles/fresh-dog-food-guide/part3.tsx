@@ -32,7 +32,7 @@ export function Part3() {
         note={`Examples use illustrative labels: fresh food at ${fmt(FRESH_KCAL_PER_KG)} kcal/kg and kibble at ${fmt(KIBBLE_KCAL_PER_KG)} kcal/kg. Use the calorie figure on your own food.`}
       />
       <P>
-        Treat the result as a starting point. Weigh your dog and check its body condition two to four weeks in, then adjust in small steps. Our <A href="/articles/how-much-fresh-food-to-feed-a-dog">fresh feeding guide</A> covers breeds and special cases in more detail.
+        Treat the result as a starting point. Weigh your dog and check its body condition two to four weeks in, then adjust in small steps. Our <A href="/articles/how-much-fresh-food-to-feed-a-dog">fresh feeding guide</A>{" "}covers breeds and special cases in more detail.
       </P>
 
       <H2 id="calculator">How do you calculate your dog&apos;s calories?</H2>
@@ -83,7 +83,7 @@ export function Part3() {
         If you add fresh food on top without reducing the kibble, you&apos;re adding a quarter more calories every day, which is how dogs gain weight on &ldquo;healthy&rdquo; toppers.
       </P>
       <P>
-        Make sure the base food is complete. If the kibble carries the AAFCO statement and the fresh food is a small topper, the diet stays balanced. See <A href={dietPath("mixed-feeding")}>mixed feeding</A> and <A href={dietPath("fresh-topper")}>fresh toppers</A>.
+        Make sure the base food is complete. If the kibble carries the AAFCO statement and the fresh food is a small topper, the diet stays balanced. See <A href={dietPath("mixed-feeding")}>mixed feeding</A>{" "}and <A href={dietPath("fresh-topper")}>fresh toppers</A>.
       </P>
 
       <H2 id="puppies">Is fresh dog food good for puppies?</H2>
@@ -104,7 +104,7 @@ export function Part3() {
       <P>
         Puppies need about {LIFE_STAGE_FACTORS["puppy-young"].factor} times their resting energy under 4 months and {LIFE_STAGE_FACTORS["puppy-older"].factor} times from 4 to 12 months.
         For large breeds, the WSAVA advises portion-controlled feeding for slow weight gain and a body condition score of 4 out of 9, to avoid joint and skeletal problems, and no free feeding (<Ext href={SRC.wsavaFaq}>WSAVA</Ext>).
-        Our <A href="/articles/fresh-food-for-puppies">fresh food for puppies</A> guide has the full picture.
+        Our <A href="/articles/fresh-food-for-puppies">fresh food for puppies</A>{" "}guide has the full picture.
       </P>
 
       <H2 id="seniors">Is fresh dog food good for senior dogs?</H2>
@@ -113,7 +113,7 @@ export function Part3() {
       </P>
       <P>
         Calories usually need to come down. Using the standard factors, a less active senior (x{LIFE_STAGE_FACTORS.senior.factor}) needs about {seniorPct}% fewer calories than a neutered adult (x{LIFE_STAGE_FACTORS["neutered-adult"].factor}) of the same weight.
-        Fresh plans adjust to updated weight and activity, so tell the brand when your dog slows down. Our <A href={bestForPath("senior-dog")}>senior dog guide</A> covers it.
+        Fresh plans adjust to updated weight and activity, so tell the brand when your dog slows down. Our <A href={bestForPath("senior-dog")}>senior dog guide</A>{" "}covers it.
       </P>
       <P>
         Older dogs are also more likely to have kidney, liver or heart conditions. If your vet has prescribed a therapeutic diet, keep it; none of the fresh brands we cover sells a prescription diet.
@@ -134,7 +134,7 @@ export function Part3() {
       </P>
       <P>
         Large dogs are where cost bites. A 100 lb dog needs about {fmt(kcalPerDayForLb(100))} kcal a day, so a full fresh diet is a serious expense; a topper or mixed plan is often the realistic option. Large-breed puppies also need the calcium cap and measured meals described above.
-        See <A href={bestForPath("small-breed")}>small dogs</A> and <A href={bestForPath("large-breed")}>large dogs</A>.
+        See <A href={bestForPath("small-breed")}>small dogs</A>{" "}and <A href={bestForPath("large-breed")}>large dogs</A>.
       </P>
 
       <H2 id="poop">Will fresh dog food change my dog&apos;s poop?</H2>
@@ -158,7 +158,7 @@ export function Part3() {
         Keep treats and toppers to about 10% of daily calories. The WSAVA says foods meant for intermittent or complementary feeding should make up 10% of the diet or less (<Ext href={SRC.wsavaSelect}>WSAVA, 2021</Ext>). For a 25 lb dog that&apos;s about {fmt(k25 * 0.1)} kcal a day.
       </P>
       <Callout>
-        <strong>Count the extras.</strong> Training treats, chews and table scraps add up fast, and they come on top of a carefully portioned fresh plan. If your dog is gaining weight, look at the extras before you cut the meals.
+        <strong>Count the extras.</strong>{" "}Training treats, chews and table scraps add up fast, and they come on top of a carefully portioned fresh plan. If your dog is gaining weight, look at the extras before you cut the meals.
       </Callout>
     </>
   );

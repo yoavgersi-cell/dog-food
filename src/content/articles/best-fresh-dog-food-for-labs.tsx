@@ -116,7 +116,7 @@ export function Body() {
         note="Resting energy = 70 x kg^0.75; factors 1.6 (neutered adult), 1.4 (senior), 1.0 at target weight. Starting estimates: weigh your dog and adjust. Working gundogs need more."
       />
       <P>
-        Males and females differ by about {fmt(kcalPerDayForLb(MALE_LB) - kcalPerDayForLb(FEMALE_LB))} kcal a day at their averages. Our <A href="/articles/how-much-fresh-food-to-feed-a-dog">feeding guide</A> turns calories into portions.
+        Males and females differ by about {fmt(kcalPerDayForLb(MALE_LB) - kcalPerDayForLb(FEMALE_LB))} kcal a day at their averages. Our <A href="/articles/how-much-fresh-food-to-feed-a-dog">feeding guide</A>{" "}turns calories into portions.
       </P>
 
       <H2 id="health">What health problems should a Lab&apos;s diet account for?</H2>
@@ -166,7 +166,7 @@ export function Body() {
         note="McGreevy et al. (2018). Associations, not proof that neutering causes weight gain."
       />
       <P>
-        Our calculator already uses a lower factor for neutered adults (1.6 x resting energy, against 1.8 for intact adults). After neutering, re-weigh your Lab every 2 weeks and check body condition; see our <A href="/articles/body-condition-score-dog">body condition guide</A> and <A href="/articles/dog-food-for-weight-loss">weight-loss calorie guide</A>.
+        Our calculator already uses a lower factor for neutered adults (1.6 x resting energy, against 1.8 for intact adults). After neutering, re-weigh your Lab every 2 weeks and check body condition; see our <A href="/articles/body-condition-score-dog">body condition guide</A>{" "}and <A href="/articles/dog-food-for-weight-loss">weight-loss calorie guide</A>.
       </P>
 
       <H2 id="puppies">Which fresh foods are safe for Labrador puppies?</H2>
@@ -180,7 +180,7 @@ export function Body() {
         note="From each brand's own AAFCO statement as recorded in our brand data (one representative statement per brand). Check the statement on the exact recipe you buy."
       />
       <P>
-        See our <A href={bestForPath("large-breed-puppy")}>large-breed puppy guide</A> and <A href="/articles/fresh-food-for-puppies">fresh food for puppies</A>.
+        See our <A href={bestForPath("large-breed-puppy")}>large-breed puppy guide</A>{" "}and <A href="/articles/fresh-food-for-puppies">fresh food for puppies</A>.
       </P>
 
       <H2 id="grams">How much fresh food should a Lab eat a day?</H2>
@@ -199,7 +199,7 @@ export function Body() {
         note="Calories per kg from each brand's own label (verified in our brand data). The Farmer's Dog and Ollie don't publish calories per kg on public pages, so their packs are portioned for you."
       />
       <Callout>
-        <strong>Labs and scoops:</strong> with a dense food, a 10% overpour for an average male adds about {fmt(kcalPerDayForLb(MALE_LB) * 0.1)} kcal a day. Weigh food in grams or use pre-portioned packs.
+        <strong>Labs and scoops:</strong>{" "}with a dense food, a 10% overpour for an average male adds about {fmt(kcalPerDayForLb(MALE_LB) * 0.1)} kcal a day. Weigh food in grams or use pre-portioned packs.
       </Callout>
 
       <H2 id="protein-fat">How much protein and fat should a Lab&apos;s food have?</H2>
@@ -216,7 +216,7 @@ export function Body() {
         note={`Guaranteed-analysis minimums from each brand's label; one representative recipe per brand. Protein and fat alone don't confirm a food is complete.`}
       />
       <P>
-        See <A href="/articles/fat-in-dog-food">fat in dog food</A>, <A href="/articles/how-much-protein-does-a-dog-need">protein per 1,000 kcal</A> and <A href={dietPath("weight-management")}>weight management</A> diets.
+        See <A href="/articles/fat-in-dog-food">fat in dog food</A>, <A href="/articles/how-much-protein-does-a-dog-need">protein per 1,000 kcal</A>{" "}and <A href={dietPath("weight-management")}>weight management</A>{" "}diets.
       </P>
 
       <H2 id="chocolate">Do chocolate Labs need a different diet?</H2>
@@ -225,9 +225,9 @@ export function Body() {
       </P>
       <List
         items={[
-          <><strong>Check ears and skin often.</strong> Recurrent problems are worth a vet visit before any food change.</>,
-          <><strong>Rule food in or out properly.</strong> If your vet suspects food allergy, follow our <A key="e" href="/articles/dog-food-allergy-elimination-diet">elimination diet guide</A>.</>,
-          <><strong>Keep the same calorie discipline.</strong> Coat colour doesn&apos;t change calorie needs.</>,
+          <><strong>Check ears and skin often.</strong>{" "}Recurrent problems are worth a vet visit before any food change.</>,
+          <><strong>Rule food in or out properly.</strong>{" "}If your vet suspects food allergy, follow our <A key="e" href="/articles/dog-food-allergy-elimination-diet">elimination diet guide</A>.</>,
+          <><strong>Keep the same calorie discipline.</strong>{" "}Coat colour doesn&apos;t change calorie needs.</>,
         ]}
       />
 
@@ -248,7 +248,7 @@ export function Body() {
         note="From the price bases in our brand data (We Feed Raw plan starting price; Redbarn 5 lb bag one-time price). Other brands quote per meal without calories, so we can't compute a comparable figure."
       />
       <P>
-        To cut cost, a <A href="/articles/fresh-dog-food-topper-vs-full-meal">fresh topper</A> keeps some fresh food in the bowl. See <A href="/articles/how-much-does-the-farmers-dog-cost">The Farmer&apos;s Dog</A> and <A href="/articles/how-much-does-ollie-cost">Ollie</A> cost breakdowns, or <A href={comparePath("the-farmers-dog-vs-ollie")}>The Farmer&apos;s Dog vs Ollie</A>.
+        To cut cost, a <A href="/articles/fresh-dog-food-topper-vs-full-meal">fresh topper</A>{" "}keeps some fresh food in the bowl. See <A href="/articles/how-much-does-the-farmers-dog-cost">The Farmer&apos;s Dog</A>{" "}and <A href="/articles/how-much-does-ollie-cost">Ollie</A>{" "}cost breakdowns, or <A href={comparePath("the-farmers-dog-vs-ollie")}>The Farmer&apos;s Dog vs Ollie</A>.
       </P>
 
       <H2 id="switch">How do you switch a Lab to fresh food?</H2>
@@ -259,7 +259,7 @@ export function Body() {
       <ArticleBrandCard slug="ollie" />
 
       <P>
-        See every brand compared on our <A href={bestForPath("labrador-retriever")}>Labrador hub</A>, in our <A href="/">2026 ranking</A>, and our <A href="/articles/best-fresh-dog-food-for-german-shepherds">German Shepherd guide</A> for another large breed, or our <A href="/articles/best-fresh-dog-food-for-pitbulls">pit bull guide</A> for a muscular medium breed.
+        See every brand compared on our <A href={bestForPath("labrador-retriever")}>Labrador hub</A>, in our <A href="/">2026 ranking</A>, and our <A href="/articles/best-fresh-dog-food-for-german-shepherds">German Shepherd guide</A>{" "}for another large breed, or our <A href="/articles/best-fresh-dog-food-for-pitbulls">pit bull guide</A>{" "}for a muscular medium breed.
       </P>
     </>
   );
