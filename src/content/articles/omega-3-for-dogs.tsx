@@ -285,7 +285,7 @@ export function Body() {
       <ArticleBrandCard slug="maxbone" />
 
       <P>
-        For breeds with skin-related risks, see our <A href="/articles/best-fresh-dog-food-for-pitbulls">pit bull guide</A>{" "}and <A href="/articles/best-fresh-dog-food-for-french-bulldogs">French Bulldog guide</A>; for older dogs, <A href="/articles/senior-dog-nutrition">senior dog nutrition</A>.
+        For breeds with skin-related risks, see our <A href="/articles/best-fresh-dog-food-for-golden-retrievers">Golden Retriever guide</A>, <A href="/articles/best-fresh-dog-food-for-pitbulls">pit bull guide</A>{" "}and <A href="/articles/best-fresh-dog-food-for-french-bulldogs">French Bulldog guide</A>; for older dogs, <A href="/articles/senior-dog-nutrition">senior dog nutrition</A>.
       </P>
     </>
   );
