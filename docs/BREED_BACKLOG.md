@@ -52,9 +52,9 @@ Re-check the order when Search Console data for breed queries is available
 
 - [x] French Bulldog - `best-fresh-dog-food-for-french-bulldogs` (2026-11-30)
 - [x] German Shepherd - `best-fresh-dog-food-for-german-shepherds` (2026-12-07)
-- [ ] Golden Retriever - `best-fresh-dog-food-for-golden-retrievers` (blocked 2026-12-14: no reachable Golden-specific vet study; needs journals.plos.org for Kent et al. 2018; host allowed 2026-12-21, so Golden is next)
+- [x] Golden Retriever - `best-fresh-dog-food-for-golden-retrievers` (2026-12-28; GRLS + UC Davis papers read via NCBI PMC API)
 - [x] Labrador Retriever - `best-fresh-dog-food-for-labs` (2026-12-14, written ahead of Golden)
-- [x] Pit Bull (American Pit Bull Terrier) - `best-fresh-dog-food-for-pitbulls` (2026-12-21, PR awaiting owner approval)
+- [x] Pit Bull (American Pit Bull Terrier) - `best-fresh-dog-food-for-pitbulls` (2026-12-21)
 - [ ] Siberian Husky - `best-fresh-dog-food-for-huskies`
 - [ ] Goldendoodle - `best-fresh-dog-food-for-goldendoodles`
 - [ ] Dachshund - `best-fresh-dog-food-for-dachshunds`
