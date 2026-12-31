@@ -225,7 +225,7 @@ export function Body() {
         note="From each brand's own AAFCO statement as recorded in our brand data (one representative statement per brand). Check the statement on the exact recipe you buy."
       />
       <P>
-        Timing of neutering matters too: surgery at 6 months or younger was linked to about 4 times the risk of joint injury, so discuss timing with your vet. See our <A href={bestForPath("large-breed-puppy")}>large-breed puppy guide</A>{" "}and <A href="/articles/fresh-food-for-puppies">fresh food for puppies</A>.
+        Timing of neutering matters too: surgery at 6 months or younger was linked to about 4 times the risk of joint injury, so discuss timing with your vet. See our <A href={bestForPath("large-breed-puppy")}>large-breed puppy guide</A>, <A href="/articles/calcium-phosphorus-ratio-dog-food">calcium to phosphorus ratio guide</A>{" "}and <A href="/articles/fresh-food-for-puppies">fresh food for puppies</A>.
       </P>
 
       <H2 id="grams">How much fresh food should a Golden eat a day?</H2>

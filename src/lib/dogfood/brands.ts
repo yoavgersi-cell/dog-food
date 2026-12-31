@@ -383,9 +383,10 @@ export const BRANDS: Brand[] = [
       fatMinPct: 30,
       fiberMaxPct: 5,
       moistureMaxPct: 8,
+      calciumPct: 1.3, // label: Calcium 1.3% (Min); phosphorus not published
       kcalPerKg: 4200,
       source: "https://maxbone.com/products/freeze-dried-raw-beef-recipe",
-      checked: "2026-11-16",
+      checked: "2026-12-31",
     },
     price: null, // $34 per bag, but the bag weight is inconsistent on the brand's own pages (1 lb vs 590 g)
     aafcoStatement: "Our recipes are complete and balanced for all life stages according to the nutritional levels established by AAFCO.",
@@ -478,9 +479,11 @@ export const BRANDS: Brand[] = [
       fatMinPct: 25,
       fiberMaxPct: 6,
       moistureMaxPct: 12,
+      calciumPct: 1.2, // label: Calcium 1.20%
+      phosphorusPct: 1.0, // label: Phosphorus 1%
       kcalPerKg: 4702,
       source: "https://redbarn.com/products/air-dried-beef-recipe-dog-food",
-      checked: "2026-11-16",
+      checked: "2026-12-31",
     },
     price: {
       usdPer1000kcal: 7.59,
