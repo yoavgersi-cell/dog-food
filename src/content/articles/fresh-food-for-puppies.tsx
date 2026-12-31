@@ -172,7 +172,7 @@ export function Body() {
         Because growing too fast is a real risk for them. The WSAVA advises that large-breed growing puppies should be fed &ldquo;in a portion controlled manner to ensure a slow rate of weight gain and a body condition score of 4 out of 9,&rdquo; to avoid joint and skeletal problems linked to fast growth, and should not be free-fed (<Ext href={WSAVA_FAQ}>WSAVA</Ext>).
       </P>
       <P>
-        Calcium matters too. AAFCO&apos;s growth profile for dogs expected to reach 70 lb or more caps calcium at {AAFCO.largeBreedGrowthCaMaxDM}% on a dry-matter basis. So for a Lab, German Shepherd or Great Dane puppy, look for &ldquo;including growth of large size dogs&rdquo; on the label, measure every meal, and don&apos;t add calcium supplements.
+        Calcium matters too. AAFCO&apos;s growth profile for dogs expected to reach 70 lb or more caps calcium at {AAFCO.largeBreedGrowthCaMaxDM}% on a dry-matter basis; our <A href="/articles/calcium-phosphorus-ratio-dog-food">calcium to phosphorus ratio guide</A>{" "}shows the full limits per 1,000 kcal. So for a Lab, German Shepherd or Great Dane puppy, look for &ldquo;including growth of large size dogs&rdquo; on the label, measure every meal, and don&apos;t add calcium supplements.
       </P>
       <Callout>
         <strong>Large-breed checklist:</strong>{" "}a statement that covers large-size growth, measured meals rather than a full bowl, a lean body condition (4 out of 9), and no added calcium. See our <A href={bestForPath("large-breed-puppy")}>large-breed puppy guide</A>. For a breed example with each brand&apos;s statement checked, see our <A href="/articles/best-fresh-dog-food-for-german-shepherds">German Shepherd food guide</A>.

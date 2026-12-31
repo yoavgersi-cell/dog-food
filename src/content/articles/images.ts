@@ -28,6 +28,8 @@ const ALT: Record<string, string> = {
   "best-fresh-dog-food-for-labs": "A yellow Labrador retriever sitting on a light wood kitchen floor beside a white bowl of fresh dog food with chicken, carrots and green beans, a kitchen scale on the counter behind",
   "aafco-statement-feeding-trials-vs-formulated": "Hands holding a plain fresh dog food pouch to read the back label at a wooden table beside a bowl of fresh food, a border collie resting its chin on the table",
   "omega-3-for-dogs": "A small glass bottle of golden fish oil and a few soft capsules beside a white bowl of fresh dog food with salmon and green beans on a light wood counter, a border collie resting its chin on the counter",
+  "calcium-phosphorus-ratio-dog-food": "A yellow Labrador puppy sitting beside a white ceramic bowl of fresh puppy food on a light wood floor, with a glass dish of eggshells and a kitchen scale on the counter behind",
+  "best-fresh-dog-food-for-golden-retrievers": "A lean adult golden retriever sitting beside a white ceramic bowl of fresh dog food with meat, carrots and peas on a light wood kitchen floor in soft morning light",
   "fat-in-dog-food": "A bowl of fresh dog food beside a small glass jug of golden oil and a teaspoon on a wooden counter, a border collie resting its chin on the counter",
 };
 

@@ -193,7 +193,7 @@ export function Body() {
 
       <H2 id="large-breed">Why does &ldquo;growth of large size dogs&rdquo; matter?</H2>
       <P>
-        Because puppies expected to weigh 70 lb or more as adults have a calcium cap: no more than {AAFCO.largeBreedGrowthCaMaxDM}% of dry matter under AAFCO. A statement that names large-size growth tells you the recipe was built for that.
+        Because puppies expected to weigh 70 lb or more as adults have a calcium cap: no more than {AAFCO.largeBreedGrowthCaMaxDM}% of dry matter under AAFCO (see our <A href="/articles/calcium-phosphorus-ratio-dog-food">calcium and phosphorus guide</A>). A statement that names large-size growth tells you the recipe was built for that.
       </P>
       <Table
         caption="Large-breed growth wording in the 7 brands' statements"
